@@ -1,0 +1,27 @@
+# Signing keys & local secrets (NEVER commit)
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+secrets.properties
+local.properties
+google-services.json
+
+# Gradle & IDE build artifacts
+.gradle/
+.kotlin/
+build/
+app/build/
+.idea/
+*.iml
+captures/
+.cxx/
+
+# Outputs & OS metadata
+*.apk
+*.aab
+*.ap_
+.DS_Store
+Thumbs.db

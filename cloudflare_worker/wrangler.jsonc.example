@@ -1,0 +1,19 @@
+{
+  "name": "vexel-tg-bot",
+  "main": "worker.js",
+  "compatibility_date": "2026-01-01",
+  "observability": {
+    "enabled": true
+  },
+  "kv_namespaces": [
+    {
+      "binding": "STATS_KV",
+      "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+    }
+  ]
+}
+// After creating your KV namespace, set required secrets with:
+// npx wrangler secret put TG_BOT_TOKEN
+// npx wrangler secret put OWNER_CHAT_ID
+// npx wrangler secret put NTFY_CHAT_INBOX
+// npx wrangler secret put NTFY_REPLY_PREFIX
