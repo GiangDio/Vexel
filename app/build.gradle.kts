@@ -26,8 +26,8 @@ android {
         applicationId = "com.vexel.downloader"
         minSdk = 26
         targetSdk = 35
-        versionCode = 137
-        versionName = "1.0.0 newversion"
+        versionCode = 138
+        versionName = "1.0.0"
 
         ndk {
             abiFilters += listOf("arm64-v8a", "x86_64")

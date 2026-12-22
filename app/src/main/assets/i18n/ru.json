@@ -1,0 +1,1240 @@
+{
+  "exact": {
+    "+ Tạo": "+ Создать",
+    "+5 phút": "+5 мин",
+    "-5 phút": "-5 мин",
+    "10 thanh kéo": "10 ползунков",
+    "2 chiều": "Двусторонний",
+    "250 Hz – 5000 Hz · 3 profile nén (10/80/-12, 10/100/-12, 15/120/-8)": "250 Гц – 5000 Гц · 3 профиля компрессии (10/80/-12, 10/100/-12, 15/120/-8)",
+    "3 thanh cơ bản": "3 базовых ползунка",
+    "30 giây cuối sẽ giảm dần âm lượng cho êm tai rồi tự tạm dừng nhạc, sau đó khôi phục lại mức âm lượng cũ của máy.": "За последние 30 секунд громкость плавно снизится, музыка поставится на паузу, а прежний уровень громкости восстановится.",
+    "30–60 tuổi": "30–60 лет",
+    "< 30 tuổi": "< 30 лет",
+    "> 60 tuổi": "> 60 лет",
+    "Admin · Tắt": "Админ · Выкл",
+    "Album này đã được tải trước đó. Chọn ảnh bên dưới để tải lại.": "Этот альбом уже загружался. Выберите фото ниже для повторной загрузки.",
+    "Album ảnh": "Фотоальбом",
+    "An toàn cho loa phổ thông": "Безопасно для обычных динамиков",
+    "Bass thông minh theo âm lượng": "Умный бас по громкости",
+    "Biểu đồ âm thanh": "Аудиографик",
+    "Bài sau": "Следующий трек",
+    "Bài tiếp theo": "Далее",
+    "Bài trước": "Предыдущий трек",
+    "Bình luận": "Комментарии",
+    "Bù thính lực": "Коррекция слуха",
+    "Bù âm lượng (MMS0)": "Компенсация громкости (MMS0)",
+    "Bản cập nhật mới": "Новое обновление",
+    "Bản test chẩn đoán âm thanh": "Тестовый звук для диагностики",
+    "Bấm bật đúng dòng này trong Cài đặt": "Включите именно этот пункт в Настройках",
+    "Bấm dấu 3 chấm ở góc trên bên phải, sau đó chọn Cho phép cài đặt bị hạn chế": "Нажмите ⋮ в правом верхнем углу и выберите «Разрешить настройки с ограничениями»",
+    "Bật (MODL 10 nấc: tăng bass/air khi nhỏ, hạ bass khi lớn)": "Вкл (MODL 10 ступеней: больше баса на низкой громкости, меньше на высокой)",
+    "Bật hiệu ứng Thủy tinh quang học (GPU)": "Эффект оптического стекла (GPU)",
+    "Bật tắt nhanh trên thanh thông báo hoặc Widget màn hình chính": "Быстрое переключение в шторке уведомлений или через виджет",
+    "Bật, tắt hoặc đổi nhanh chế độ Harman Kardon ngay từ thanh thông báo hoặc ngoài màn hình chính mà không cần mở ứng dụng.": "Включайте и переключайте режимы Harman Kardon прямо из шторки уведомлений или с рабочего стола.",
+    "Bắt đầu": "Начать",
+    "Bắt đầu đẩy nước / bụi": "Начать очистку от воды и пыли",
+    "Bỏ": "Убрать",
+    "Bỏ chọn": "Снять выбор",
+    "Bỏ chọn hết": "Снять всё",
+    "Bỏ ghim": "Открепить",
+    "Bỏ qua": "Пропустить",
+    "Bộ nhớ trong": "Внутренняя память",
+    "Caption tùy chỉnh": "Своя подпись",
+    "Caption • Chạm để chép": "Подпись • Нажмите для копирования",
+    "Chi tiết": "Детали",
+    "Chi tiết thanh thoát": "Воздушная детализация",
+    "Chia sẻ": "Поделиться",
+    "Chia sẻ cấu hình": "Поделиться профилем",
+    "Chia sẻ cấu hình âm thanh": "Поделиться звуковым профилем",
+    "Chia sẻ video": "Поделиться видео",
+    "Cho phép Vexel hiển thị toàn bộ ảnh, video và Ảnh động có sẵn trong máy và hỗ trợ xóa trực tiếp.": "Разрешите Vexel доступ ко всем фото, видео и живым фото на устройстве с возможностью их удаления.",
+    "Cho phép vuốt xóa hẳn Vexel khỏi đa nhiệm mà chỉnh âm vẫn hoạt động bình thường, không cần mở ứng dụng khi nghe nhạc hay xem phim. Đổi lại bạn cần ghép nối Gỡ lỗi không dây và bấm Bắt đầu lại sau mỗi lần khởi động lại máy.": "Позволяет смахнуть Vexel из недавних приложений без отключения звука. Требует подключения через «Отладку по Wi-Fi» и повторного запуска после перезагрузки.",
+    "Chuyển đổi video thành Ảnh động": "Преобразовать видео в живое фото",
+    "Chuỗi MOVI: nền MBC0 5 băng tần kết hợp nén tổng SBC0 kéo rõ thoại và hiệu ứng phim.": "Цепь MOVI: 5-полосный MBC0 и компрессор SBC0 для чётких диалогов и эффектов в кино.",
+    "Chuỗi NORM: MBC0 5 băng tần, EQ động MMS0 và giới hạn đỉnh LMT0 -1.0 dB.": "Цепь NORM: 5-полосный MBC0, динамический EQ MMS0 и лимитер LMT0 -1.0 dB.",
+    "Chuỗi VEM0: EQ 5 tầng Biquad và cửa sổ nén thoại 250–5000 Hz giúp lời nói tách biệt.": "Цепь VEM0: 5-каскадный Biquad EQ и голосовой компрессор 250–5000 Гц для разборчивости речи.",
+    "Chú ý tiếng ca sĩ: thích sát tai rõ lời hay hòa đều vào nhạc?": "Вокал: ближе и отчётливее или ровнее в миксе?",
+    "Chưa bật": "Выключено",
+    "Chưa bật Wi-Fi. Hãy bật Wi-Fi và Gỡ lỗi không dây rồi thử lại.": "Wi-Fi выключен. Включите Wi-Fi и «Отладку по Wi-Fi», затем повторите.",
+    "Chưa chọn file": "Файл не выбран",
+    "Chưa cài đặt chạy nền": "Фоновая работа не настроена",
+    "Chưa có bình luận nào.": "Пока нет комментариев.",
+    "Chưa có caption nào được lưu": "Нет сохранённых подписей",
+    "Chưa có cấu hình cho bộ lọc này.": "Нет профилей для этого фильтра.",
+    "Chưa có hình ảnh nào": "Нет изображений",
+    "Chưa có mục yêu thích nào": "Нет избранного",
+    "Chưa có phản hồi mới.": "Новых ответов пока нет.",
+    "Chưa có video hoặc ảnh nào được tải.": "Ещё нет загруженных фото или видео.",
+    "Chưa có video nào": "Нет видео",
+    "Chưa có Ảnh động nào trên máy": "На устройстве нет живых фото",
+    "Chưa cấu hình máy chủ": "Сервер не настроен",
+    "Chưa ghép nối Gỡ lỗi không dây": "Отладка по Wi-Fi не подключена",
+    "Chưa kích hoạt": "Не активировано",
+    "Chạm để nghe": "Нажмите для прослушивания",
+    "Chạy bằng Root": "Запуск через Root",
+    "Chạy lại": "Перезапустить",
+    "Chạy nền cơ bản": "Базовый фоновый режим",
+    "Chạy nền nâng cao (Shizuku)": "Расширенный фоновый режим (Shizuku)",
+    "Chạy nền và Thông báo": "Фон и уведомления",
+    "Chất lượng 1080p Full HD": "Качество 1080p Full HD",
+    "Chất lượng 720p HD (Nhẹ máy)": "Качество 720p HD (меньше размер)",
+    "Chất lượng cao nhất": "Максимальное качество",
+    "Chất lượng tải": "Качество загрузки",
+    "Chế độ Cơ bản (Khuyên dùng)": "Базовый режим (рекомендуется)",
+    "Chế độ Nâng cao (Shizuku)": "Расширенный режим (Shizuku)",
+    "Chế độ hiển thị": "Режим отображения",
+    "Chế độ sáng": "Светлая тема",
+    "Chế độ tối": "Тёмная тема",
+    "Chỉ hashtag": "Только хэштеги",
+    "Chỉ tải âm thanh (MP3)": "Только аудио (MP3)",
+    "Chỉ tải âm thanh (Nhạc nền nhẹ)": "Только аудио (лёгкая дорожка)",
+    "Chỉ ảnh tĩnh": "Только фото",
+    "Chỉnh sửa Ảnh động": "Редактор живых фото",
+    "Chỉnh âm": "Звук",
+    "Chỉnh âm Harman Kardon": "Настройка Harman Kardon",
+    "Chỉnh âm chi tiết": "Детальный эквалайзер",
+    "Chọn 1 Video": "Выбрать 1 видео",
+    "Chọn 1 hoặc nhiều video để cắt, chỉnh tốc độ, khung & xuất Ảnh động": "Выберите одно или несколько видео для обрезки, скорости, кадра и экспорта живого фото",
+    "Chọn Cho phép hoặc Không hạn chế pin cho Vexel": "Выберите «Разрешить» или «Без ограничений» батареи для Vexel",
+    "Chọn Ghép nối bằng mã rồi nhập 6 số lên thông báo": "Выберите подключение по коду и введите 6 цифр в уведомление",
+    "Chọn Hàng Loạt": "Выбрать несколько",
+    "Chọn chất lượng tải": "Выберите качество",
+    "Chọn file": "Выбрать файл",
+    "Chọn file ghi âm, nhạc hoặc video có sẵn trên máy để lọc ù nền, chuẩn hóa âm lượng và xuất ra file mới rõ nét trong Music/Vexel.": "Выберите запись, музыку или видео для шумоподавления и нормализации в Music/Vexel.",
+    "Chọn hết": "Выбрать все",
+    "Chọn kiểu nhạc và thanh kéo": "Выбор стиля и ползунков",
+    "Chọn nhiều": "Выбрать несколько",
+    "Chọn nhạc": "Выбрать трек",
+    "Chọn tất cả": "Выбрать все",
+    "Chọn Âm thanh A hay hơn": "Звук A лучше",
+    "Chọn Âm thanh B hay hơn": "Звук B лучше",
+    "Chọn ảnh bìa": "Выбрать обложку",
+    "Chụp Ảnh động": "Создать живое фото",
+    "Cài đặt": "Настройки",
+    "Cài đặt chạy nền": "Фоновая работа",
+    "Cài đặt ngay": "Настроить",
+    "Cài đặt nhanh, không cần bật Tùy chọn nhà phát triển hay Gỡ lỗi không dây nên hoàn toàn an toàn với ứng dụng ngân hàng. Tuy nhiên bạn cần giữ Vexel trong đa nhiệm (không vuốt xóa), vì trên nhiều dòng máy việc vuốt tắt ứng dụng sẽ làm mất hiệu ứng chỉnh âm.": "Быстрая настройка без режима разработчика и отладки по Wi-Fi — полностью безопасно для банковских приложений. Не смахивайте Vexel из недавних приложений, иначе эффект звука может отключиться.",
+    "Cài đặt xuất Ảnh động": "Параметры экспорта живых фото",
+    "Các phương thức khởi chạy khác": "Другие способы запуска",
+    "Cân bằng": "Баланс",
+    "Cân bằng (0 dB)": "По центру (0 дБ)",
+    "Cân bằng loa Trái / Phải": "Баланс левый / правый",
+    "Cân bằng tự nhiên": "Естественный баланс",
+    "Cân đều hai loa, nghe nhạc và xem phim rõ lời.": "Ровный баланс каналов для музыки и чётких диалогов.",
+    "Công cụ kiểm tra và vệ sinh loa": "Проверка и очистка динамиков",
+    "Cơ bản": "Базовый",
+    "Cơn mưa băng giá": "Cơn mưa băng giá",
+    "Cả hai": "Оба",
+    "Cải thiện hiệu năng và sửa lỗi.": "Повышена производительность и исправлены ошибки.",
+    "Cảm ơn bạn đã ghé ủng hộ Yiang.": "Спасибо за поддержку Yiang.",
+    "Cảm ơn bạn đã sử dụng Vexel. Bạn có thể quét mã QR hoặc xem một quảng cáo ngắn tự nguyện để ủng hộ tác giả.": "Спасибо, что пользуетесь Vexel! Отсканируйте QR-код или посмотрите короткую рекламу, чтобы поддержать автора.",
+    "Cảm ơn bạn đã ủng hộ Yiang.": "Спасибо за поддержку Yiang.",
+    "Cấp quyền": "Выдать доступ",
+    "Cấp quyền ngay": "Разрешить",
+    "Cấp quyền đọc Ảnh & Video trên máy": "Доступ к фото и видео",
+    "Cần bật chế độ Nâng cao (Shizuku) để kích hoạt trên thiết bị này": "На этом устройстве требуется расширенный режим (Shizuku)",
+    "Cần cấp quyền ghi âm để hiển thị sóng nhạc trực tiếp": "Для визуализатора звука требуется разрешение на запись аудио",
+    "Cần đăng nhập xác minh": "Требуется вход для проверки",
+    "Cắt tiếng ù quạt/gió nền, lọc nhiễu FFT và làm sáng lời bài giảng hoặc cuộc họp.": "Убирает гул вентилятора и ветра с помощью FFT-фильтра, осветляя голос в лекциях и записях.",
+    "Cắt xén": "Обрезка",
+    "Cổ điển": "Классика",
+    "Cổng": "Порт",
+    "Cổng 5 số (vd: 39349)": "5-значный порт (напр. 39349)",
+    "Cổng hoặc mã ghép nối 6 số không hợp lệ.": "Неверный порт или 6-значный код подключения.",
+    "Cổng kết nối không hợp lệ (1-65535).": "Недопустимый порт (1–65535).",
+    "Cộng đồng": "Сообщество",
+    "Cửa sổ thoại (VEM0)": "Речевое окно (VEM0)",
+    "Danh sách nhạc": "Плейлист",
+    "Dán": "Вставить",
+    "Dán link Douyin, TikTok, Bilibili, Facebook, YouTube, Instagram...": "Вставьте ссылку Douyin, TikTok, Bilibili, Facebook, YouTube, Instagram...",
+    "Dán liên kết": "Вставить ссылку",
+    "Dán mã cấu hình bắt đầu bằng VXEQ1- để áp dụng ngay 10 dải tần, Preamp và cân bằng loa.": "Вставьте код с префиксом VXEQ1-, чтобы применить 10 полос, Preamp и баланс.",
+    "Dưới 30 tuổi": "До 30 лет",
+    "Dịch lại": "Перевести снова",
+    "Dịch vụ Shizuku đang hoạt động": "Служба Shizuku активна",
+    "Dừng": "Стоп",
+    "Dừng quét": "Остановить",
+    "EQ 7 băng tần": "7-полосный EQ",
+    "EQ giọng 5 tầng": "5-каскадный вокальный EQ",
+    "FFmpeg đang tách MP3 320kbps...": "FFmpeg извлекает MP3 320 кбит/с...",
+    "File đầu vào trống hoặc không hợp lệ": "Пустой или повреждённый входной файл",
+    "Ghim Widget ra màn hình chính": "Добавить виджет на экран",
+    "Ghép": "Соединить",
+    "Ghép nối không dây": "Беспроводное подключение",
+    "Ghép nối thành công! Đang kết nối...": "Успешно! Подключение...",
+    "Ghép nối thất bại. Kiểm tra lại mã 6 số và cổng.": "Ошибка подключения. Проверьте 6-значный код и порт.",
+    "Ghép nối thất bại. Vui lòng kiểm tra lại mã 6 số và cổng.": "Сбой подключения. Проверьте 6-значный код и порт.",
+    "Ghép nối xong! Hãy tắt/bật lại Gỡ lỗi không dây 1 lần hoặc nhập 5 số cổng kết nối ở dưới.": "Готово! Перезапустите «Отладку по Wi-Fi» один раз или введите 5-значный порт ниже.",
+    "Giao diện": "Оформление",
+    "Giao diện (Sáng / Tối)": "Тема (Светлая / Тёмная)",
+    "Giảm dần 30s cuối rồi tự tạm dừng": "Плавное затухание за 30 с до паузы",
+    "Giảm tạp âm nhẹ, thêm độ ấm trầm 120 Hz và chuẩn hóa độ lớn êm tai.": "Мягкое шумоподавление, тёплый низ на 120 Гц и комфортная нормализация.",
+    "Giọng hát": "Вокал",
+    "Giọng hát (Vocal)": "Вокал (Vocal)",
+    "Giọng hát nổi bật": "Выраженный вокал",
+    "Giọng hát sáng rõ": "Чистый яркий вокал",
+    "Giọng hát trong trẻo": "Прозрачный вокал",
+    "Giọng nói": "Речь",
+    "Giới hạn đỉnh (LMT0)": "Лимитер пиков (LMT0)",
+    "Giữ app trong đa nhiệm để tránh mất tiếng": "Удерживайте приложение в недавних, чтобы звук не пропадал",
+    "Giữ hiệu ứng khi đóng ứng dụng và sau khi mở lại máy": "Сохранять эффекты после закрытия и перезагрузки",
+    "Giữ nguyên chất lượng gốc (Lossless)": "Без сжатия (Lossless)",
+    "Giữ nguyên đáp tuyến gốc": "Исходная АЧХ",
+    "Giữ nhấn vào bất kỳ ảnh hoặc video nào để chọn nhiều và xóa trực tiếp khỏi máy.": "Удерживайте любое фото или видео, чтобы выбрать несколько и удалить с устройства.",
+    "Giữ tiếng trống chắc và giọng hát ấm, mở to ít rè.": "Плотный ударный бас и тёплый вокал без искажений на высокой громкости.",
+    "Giữ và kéo ngang thanh Dock để xem hiệu ứng giọt kính": "Удерживайте и проведите по доку для просмотра эффекта стекла",
+    "Gu của tôi": "Мой вкус",
+    "Góp ý": "Отзыв",
+    "Góp ý và báo lỗi": "Отзывы и отчёты об ошибках",
+    "Gặp lỗi khi tải? Gửi báo lỗi ngay": "Ошибка загрузки? Отправить отчёт",
+    "Gốc": "Оригинал",
+    "Gỡ lỗi USB": "Отладка по USB",
+    "Gỡ lỗi không dây": "Отладка по Wi-Fi",
+    "Gửi": "Отправить",
+    "Gửi ngay": "Отправить",
+    "Gửi nhật ký chẩn đoán ngay": "Отправить журнал диагностики",
+    "Gửi thất bại, kiểm tra mạng rồi thử lại": "Не удалось отправить. Проверьте сеть.",
+    "Hiển thị và Giao diện": "Экран и интерфейс",
+    "Hiện Caption tùy chỉnh trên Dock": "Показывать подпись на панели Dock",
+    "Hiện tạm chưa có quảng cáo khả dụng. Cảm ơn tấm lòng của bạn.": "Сейчас нет доступной рекламы. Спасибо за желание поддержать!",
+    "Hiệu ứng âm thanh": "Звуковые эффекты",
+    "Hoàn tác": "Отменить",
+    "Hãng điện thoại": "Бренд устройства",
+    "Hãy bật 'Cho phép từ nguồn này' để cài bản cập nhật Vexel": "Включите «Разрешение из этого источника» для установки обновления Vexel",
+    "Hãy bật Wi-Fi và Gỡ lỗi không dây trước khi bấm Bắt đầu.": "Включите Wi-Fi и «Отладку по Wi-Fi» перед началом.",
+    "Hãy chọn ít nhất 1 video trước": "Сначала выберите хотя бы 1 видео",
+    "Hãy chọn ít nhất 1 ảnh!": "Выберите хотя бы 1 фото!",
+    "Hãy dán 1 hoặc nhiều link Douyin, TikTok, Bilibili": "Вставьте одну или несколько ссылок Douyin, TikTok, Bilibili",
+    "Hình ảnh": "Изображения",
+    "Hướng dẫn": "Инструкция",
+    "Hướng dẫn bật Quyền truy cập thông báo": "Как включить доступ к уведомлениям",
+    "Hướng dẫn bật Tự khởi chạy": "Как включить автозапуск",
+    "Hướng dẫn cú pháp biến": "Справка по переменным",
+    "Hẹn giờ tắt nhạc": "Таймер сна",
+    "Hết thời gian chờ ghép nối.": "Время ожидания подключения истекло.",
+    "Hệ thống và Tài khoản": "Система и аккаунт",
+    "Hỗ trợ MP3, M4A, WAV, AMR, MP4...": "Поддержка MP3, M4A, WAV, AMR, MP4...",
+    "Hủy": "Отмена",
+    "Hủy giờ": "Сбросить таймер",
+    "Hủy tải": "Отменить загрузку",
+    "Khuôn caption (cú pháp biến)": "Шаблон подписи (переменные)",
+    "Khuếch đại tổng (Preamp)": "Предусиление (Preamp)",
+    "Khác": "Другое",
+    "Khóa dịch Gemini": "Ключ перевода Gemini",
+    "Không cập nhật được": "Не удалось обновить",
+    "Không dây": "По Wi-Fi",
+    "Không ghim được": "Не удалось закрепить",
+    "Không gửi được bình luận lúc này": "Не удалось отправить комментарий",
+    "Không gửi được, kiểm tra lại mạng rồi thử lại.": "Ошибка отправки. Проверьте подключение к сети.",
+    "Không hạn chế pin": "Без ограничений",
+    "Không khởi tạo được bộ tải video": "Не удалось запустить загрузчик видео",
+    "Không kết nối được máy chủ": "Нет связи с сервером",
+    "Không kết nối được máy chủ QC (kiểm tra mạng hoặc tắt DNS chặn quảng cáo).": "Нет связи с сервером рекламы (проверьте сеть или отключите блокирующий DNS).",
+    "Không kết nối được máy chủ, kiểm tra mạng rồi thử lại": "Нет связи с сервером. Проверьте сеть и повторите.",
+    "Không kết nối được máy chủ, đang hiển thị cấu hình sẵn có.": "Нет связи с сервером, показаны локальные профили.",
+    "Không lấy được": "Не удалось получить",
+    "Không lấy được dữ liệu từ link này. Thử mở Xác minh trình duyệt.": "Не удалось получить данные по ссылке. Откройте проверку в браузере.",
+    "Không lấy được dữ liệu.": "Не удалось получить данные.",
+    "Không mở được tệp này trong Album": "Не удалось открыть файл в галерее",
+    "Không thể ghi dữ liệu nhạc": "Не удалось записать аудиофайл",
+    "Không thể ghi dữ liệu vào MediaStore": "Не удалось сохранить в MediaStore",
+    "Không thể lưu nhạc vào Music/Vexel": "Не удалось сохранить аудио в Music/Vexel",
+    "Không thể mở quảng cáo lúc này.": "Сейчас невозможно открыть рекламу.",
+    "Không thể tải âm thanh từ liên kết này.": "Не удалось скачать аудио по этой ссылке.",
+    "Không thể tải ảnh từ liên kết này.": "Не удалось скачать фото по этой ссылке.",
+    "Không tìm thấy luồng tải. Hãy mở Xác minh trình duyệt rồi thử lại.": "Поток не найден. Пройдите проверку в браузере и повторите.",
+    "Không tìm thấy đường dẫn media hợp lệ.": "Не найден корректный путь к медиа.",
+    "Không tìm thấy ứng dụng Album trên máy": "Приложение «Галерея» не найдено",
+    "Không tải được luồng video": "Не удалось загрузить видеопоток",
+    "Không tải được tệp video": "Не удалось скачать видеофайл",
+    "Không tải được tệp âm thanh": "Не удалось скачать аудиофайл",
+    "Không tự phân tích được link này. Thử mở trong Vexel để xác minh.": "Не удалось разобрать ссылку автоматически. Откройте её в Vexel для проверки.",
+    "Không tự tìm thấy cổng. Bật Gỡ lỗi không dây hoặc nhập cổng 5 số.": "Порт не найден. Включите «Отладку по Wi-Fi» или введите 5-значный порт.",
+    "Không tự tìm thấy cổng. Hãy mở Gỡ lỗi không dây hoặc nhập cổng 5 số.": "Порт не найден. Откройте «Отладку по Wi-Fi» или введите 5-значный порт.",
+    "Không xóa được": "Не удалось удалить",
+    "Không xóa được bình luận": "Не удалось удалить комментарий",
+    "Không xử lý được định dạng file này": "Этот формат файла не поддерживается",
+    "Không đọc được file đã chọn": "Не удалось прочитать выбранный файл",
+    "Không đồng bộ được lượt thích": "Не удалось синхронизировать лайки",
+    "Khử tạp âm, kích tiếng file nhạc & thu âm": "Шумоподавление и усиление аудиозаписей",
+    "Kiểm tra cập nhật": "Проверить обновления",
+    "Kiểm tra phản hồi": "Проверить ответы",
+    "Kiểu điều hướng": "Тип навигации",
+    "Kéo lên xuống từng cột để tinh chỉnh chính xác": "Двигайте ползунки вверх и вниз для точной настройки",
+    "Kéo thanh thông báo xuống, bấm Sửa ô nhanh rồi kéo ô Harman Kardon lên": "Откройте шторку, нажмите «Изменить» и перетащите плитку Harman Kardon вверх",
+    "Kích âm lượng tối đa": "Максимальное усиление",
+    "Kết nối": "Подключить",
+    "Kết nối gián đoạn — thử mở trong Vexel.": "Соединение прервано — попробуйте открыть в Vexel.",
+    "Loa Phải": "Правый",
+    "Loa Trái": "Левый",
+    "Loa ngoài": "Динамик",
+    "Luôn hỏi": "Спрашивать всегда",
+    "Làm lại": "Повторить",
+    "Làm mới": "Обновить",
+    "Làm rõ giọng nói & Lọc ồn": "Чёткость речи и шумоподавление",
+    "Lưu": "Сохранить",
+    "Lưu cấu hình EQ": "Сохранить профиль EQ",
+    "Lưu mã QR": "Сохранить QR-код",
+    "Lưu ngay": "Сохранить",
+    "Lưu ý: Cần đăng nhập tài khoản douyin để có thể quét trang cá nhân": "Примечание: для сканирования профиля нужен вход в аккаунт Douyin",
+    "Lưu ý: Nếu bạn đăng Ảnh động lên TikTok, TikTok sẽ chỉ nhận 4s và Ảnh động có tỉ lệ khung hình 9:16.": "Примечание: TikTok принимает живые фото длительностью до 4 с и в формате 9:16.",
+    "Lượt cuối: thích sôi động bùng nổ hay mộc mạc tự nhiên?": "Финал: мощный драйв или естественное живое звучание?",
+    "Lật": "Отразить",
+    "Lọc ồn & Ấm dày (Podcast / Nhạc)": "Шумоподавление и тепло (Подкасты / Музыка)",
+    "Lọc ồn ghi âm": "Очистка записей",
+    "Lọc ồn và kích tiếng file ghi âm": "Шумоподавление и усиление диктофона",
+    "Lực bass tối đa (gần mức gốc Mi 10S)": "Максимальный бас (близко к стоку Mi 10S)",
+    "Màu Gradient 1 (Trượt chọn màu)": "Цвет градиента 1",
+    "Màu Gradient 2 (Trượt chọn màu)": "Цвет градиента 2",
+    "Màu khung:": "Цвет рамки:",
+    "Màu nhấn & Hình khối": "Акцент и форма",
+    "Màu nhấn chủ đạo": "Основной акцент",
+    "Màu thủy tinh quang học (Trắng / Đen / Gradient)": "Цвет стекла (Белый / Чёрный / Градиент)",
+    "Màu, bo góc, Dock": "Цвета, углы, панель Dock",
+    "Máy có Root nhưng không khởi chạy được bộ xử lý âm thanh.": "Устройство с Root, но аудиопроцессор не запустился.",
+    "Mã 6 số": "6-значный код",
+    "Mã EQ không hợp lệ": "Неверный код EQ",
+    "Mã QR / Xem QC ›": "QR-код / Реклама ›",
+    "Mã QR ủng hộ Yiang": "QR-код для поддержки Yiang",
+    "Mã QR, quảng cáo": "QR-код, реклама",
+    "Mã chưa hợp lệ, hãy kiểm tra lại chuỗi VXEQ1-...": "Неверный код, проверьте строку VXEQ1-...",
+    "Mã quản trị không hợp lệ": "Неверный код администратора",
+    "Mô tả chi tiết lỗi bạn gặp phải (có thể đính kèm tối đa 5 ảnh và 1 video dưới 50 MB).": "Опишите ошибку подробно (можно прикрепить до 5 фото и 1 видео до 50 МБ).",
+    "Mô tả chi tiết lỗi bạn gặp phải để cải thiện ứng dụng": "Опишите проблему, чтобы помочь улучшить приложение",
+    "Mô tả ngắn (tùy chọn)": "Краткое описание (необязательно)",
+    "Mặc định": "По умолчанию",
+    "Mọi chế độ": "Все режимы",
+    "Mời Yiang một ly cà phê": "Угостить Yiang кофе",
+    "Mở": "Открыть",
+    "Mở Caption tùy chỉnh": "Открыть редактор подписей",
+    "Mở Gỡ lỗi không dây, sau đó chọn Ghép nối thiết bị bằng mã ghép nối": "Откройте «Отладку по Wi-Fi» и выберите «Подключить устройство с помощью кода»",
+    "Mở app": "Открыть",
+    "Mở danh sách": "Открыть список",
+    "Mở khóa cài đặt bị hạn chế": "Разблокировать настройки",
+    "Mở mục Tự khởi chạy": "Открыть «Автозапуск»",
+    "Mở trong Vexel": "Открыть в Vexel",
+    "Mở trình duyệt để kéo thanh trượt hoặc đăng nhập Douyin": "Откройте браузер, чтобы пройти капчу или войти в Douyin",
+    "Mở ›": "Открыть ›",
+    "Mức lực trầm": "Уровень баса",
+    "Nghe nhỏ tự bù ấm, mở lớn trên 72% tự hạ trầm chống rè.": "Добавляет тепло на тихом звуке и снижает бас выше 72% громкости против хрипа.",
+    "Nghe thử kết quả": "Прослушать результат",
+    "Nghe thử tiếng trống nền: thích mạnh chắc hay gọn nhẹ?": "Бас-бочка: мощная и плотная или лёгкая и собранная?",
+    "Nghe tiếng tí tách cao: thích sáng rõ hay êm dịu?": "Высокие частоты: звонкие и яркие или мягкие?",
+    "Người dùng": "Пользователь",
+    "Ngưỡng & Bù MBC0": "Порог и усиление MBC0",
+    "Nhà phát triển": "Разработчик",
+    "Nhạc": "Музыка",
+    "Nhạc MP3": "Музыка MP3",
+    "Nhạc mẫu": "Тестовые треки",
+    "Nhạc sôi động": "Энергичная музыка",
+    "Nhấn giữ màn hình chính, chọn Tiện ích (Widget) rồi tìm Vexel Harman Kardon": "Удерживайте главный экран, выберите «Виджеты» и найдите Vexel Harman Kardon",
+    "Nhập cổng và mã 6 số thủ công": "Ввести порт и 6-значный код вручную",
+    "Nhập mã": "Ввести код",
+    "Nhập mã Admin": "Код администратора",
+    "Nhập mã cấu hình EQ": "Ввести код профиля EQ",
+    "Nhập mã ghép nối": "Код подключения",
+    "Nhập mã ghép nối 6 số": "Введите 6-значный код",
+    "Nhập mô tả chi tiết tại đây...": "Введите подробное описание...",
+    "Nhẹ ~1 MB": "Лёгкий ~1 МБ",
+    "Nâng cao": "Расширенный",
+    "Nâng đều âm lượng cho file ghi âm hoặc bản nhạc bị thu quá nhỏ mà không méo tiếng.": "Равномерно усиливает тихие записи без искажений.",
+    "Nén 5 băng (MBC0)": "5-полосный компрессор (MBC0)",
+    "Nén tổng phim (SBC0)": "Компрессор кино (SBC0)",
+    "Nên bật để tự kích lại sau khi khởi động lại máy": "Рекомендуется включить для автозапуска после перезагрузки",
+    "Nút Dán": "Кнопка «Вставить»",
+    "Nút Lịch sử": "Кнопка «История»",
+    "Nút Mở (Xác minh)": "Кнопка «Открыть (Проверка)»",
+    "Nút Tải xuống ngay": "Кнопка «Скачать»",
+    "Nút Xóa": "Кнопка «Очистить»",
+    "Nếu công tắc bị mờ (Cài đặt bị hạn chế), hãy bấm Mở khóa cài đặt bị hạn chế, chọn dấu 3 chấm ở góc trên bên phải rồi chọn Cho phép cài đặt bị hạn chế, sau đó quay lại gạt bật.": "Если переключатель недоступен (ограниченные настройки), нажмите «Разблокировать настройки», затем ⋮ вверху справа → «Разрешить настройки с ограничениями».",
+    "Nếu đóng ứng dụng bị mất chỉnh âm, hãy giữ Vexel trong đa nhiệm (không vuốt xóa) khi nghe nhạc hoặc xem phim. Lúc không dùng có thể đóng đi, khi cần chỉ mở lại Vexel rồi bấm phím Home ra ngoài. Nếu muốn vuốt xóa hẳn Vexel khỏi đa nhiệm mà vẫn giữ tiếng, hãy chuyển sang chế độ Nâng cao (Shizuku).": "Если звук пропадает после закрытия, оставляйте Vexel в недавних приложениях. Чтобы смахивать приложение без потери звука, используйте расширенный режим (Shizuku).",
+    "Nội dung Vexel": "Материалы Vexel",
+    "Nội dung vừa tải": "Недавно загруженное",
+    "Pha âm 1 chạm:": "Звук в 1 касание:",
+    "Phiên bản": "Версия",
+    "Phát": "Воспроизвести",
+    "Phát nhạc thử": "Включить тест",
+    "Phát sóng rung tần số thấp 165 Hz trong 15 giây giúp rung nhẹ màng loa để đẩy hơi ẩm và bụi mịn. Nên úp loa xuống dưới và tăng âm lượng khoảng 80%.": "Низкочастотная волна 165 Гц на 15 секунд выталкивает влагу и пыль. Направьте динамик вниз и установите громкость около 80%.",
+    "Phát tần số này": "Включить частоту",
+    "Phát âm mẫu riêng từng loa để so sánh độ lớn loa trên và loa dưới, sau đó kéo thanh Cân bằng ngay bên dưới cho 2 bên đều nhau.": "Воспроизведите сигнал поочерёдно для каждого динамика и выровняйте громкость ползунком баланса.",
+    "Phòng thí nghiệm âm thanh": "Аудиолаборатория",
+    "Phản hồi mới từ nhà phát triển": "Новый ответ от разработчика",
+    "Phản hồi từ nhà phát triển": "Ответ разработчика",
+    "Phản hồi từ nhà phát triển Vexel": "Ответ разработчика Vexel",
+    "Quay lại": "Назад",
+    "Quyền Admin đang bật": "Права администратора активны",
+    "Quyền truy cập thông báo": "Доступ к уведомлениям",
+    "Quét mã QR hoặc xem quảng cáo ngắn ủng hộ": "QR-код или короткая реклама для поддержки",
+    "Quét tần số": "Свип-тест частот",
+    "Quét từng tần số để phát hiện dải nào khiến loa bị rè, sau đó vào EQ Chi tiết hạ nhẹ đúng cột tương ứng.": "Проверьте частоты, вызывающие хрип динамика, и слегка убавьте нужную полосу в детальном EQ.",
+    "Quét tự động": "Автосканирование",
+    "Quảng cáo chưa sẵn sàng, thử bấm lại sau vài giây nhé!": "Реклама ещё не готова, попробуйте через пару секунд!",
+    "Sai mã quản trị": "Неверный код администратора",
+    "Sao chép": "Копировать",
+    "Shizuku tích hợp đang chạy (Shell đa luồng)": "Встроенный Shizuku работает (многопоточный Shell)",
+    "Shizuku tích hợp đã sẵn sàng!": "Встроенный Shizuku готов!",
+    "Siêu cô đơn × Sao mình chưa nắm tay nhau": "Siêu cô đơn × Sao mình chưa nắm tay nhau",
+    "So sánh Cơ bản và Nâng cao": "Сравнение Базового и Расширенного режимов",
+    "So sánh nhanh Cơ bản và Nâng cao": "Базовый vs Расширенный",
+    "So sánh độ dày ấm của nhạc cụ nền và tiếng bass trung.": "Сравните плотность и теплоту инструментов и среднего баса.",
+    "Sáng": "Светлая",
+    "Sáng rõ": "Ясный и чёткий",
+    "Sóng nhạc": "Визуализатор",
+    "Sóng nhạc: Bật": "Визуализатор: Вкл",
+    "Sôi động": "Драйв",
+    "Sôi động & Sáng": "Яркий драйв",
+    "Sôi động bùng nổ": "Мощный драйв",
+    "Sơn Tùng M-TP - Supercar Vanxi Remix": "Sơn Tùng M-TP - Supercar Vanxi Remix",
+    "Sửa tim": "Изменить лайки",
+    "Tai nghe dây": "Проводные наушники",
+    "Thanh Dock nổi": "Плавающий док",
+    "Thanh bên": "Боковая панель",
+    "Thanh thông báo và Widget": "Уведомления и виджет",
+    "Thanh điều hướng Dock": "Нижняя панель Dock",
+    "Thiên sáng & Lời": "Яркость и голос",
+    "Thiên trầm": "Акцент на бас",
+    "Thiết bị chưa Root.": "Устройство не имеет Root-прав.",
+    "Thiết bị chưa có quyền Root hoặc bạn đã từ chối.": "Нет Root-доступа или запрос был отклонён.",
+    "Thiết bị không hỗ trợ chọn thư mục hệ thống": "Устройство не поддерживает выбор системной папки",
+    "Thiết bị này hạn chế đọc phổ âm thanh hệ thống": "Устройство ограничивает чтение системного спектра звука",
+    "Thu gọn": "Свернуть",
+    "Thêm": "Добавить",
+    "Thêm video": "Добавить видео",
+    "Thêm video (<50MB)": "Добавить видео (<50 МБ)",
+    "Thêm ô lên thanh thông báo": "Добавить плитку в шторку",
+    "Thích": "Нравится",
+    "Thông báo khi nhà phát triển Vexel phản hồi góp ý của bạn": "Уведомления об ответах разработчика Vexel на ваши отзывы",
+    "Thông minh": "Умный",
+    "Thông số DSP Mi 10S": "Параметры DSP Mi 10S",
+    "Thông số quang học chi tiết": "Детальные параметры стекла",
+    "Thư mục lưu đầu ra": "Папка сохранения",
+    "Thư viện": "Библиотека",
+    "Thư viện Vexel": "Библиотека Vexel",
+    "Thư viện đang trống": "Библиотека пуста",
+    "Thủy tinh quang học": "Оптическое стекло",
+    "Tinh chỉnh sâu": "Глубокая настройка",
+    "Tiến trình tải ngầm": "Фоновая загрузка",
+    "Tiến trình tải ngầm Vexel": "Фоновая загрузка Vexel",
+    "Tiếng trầm chắc và sáng rõ cho loa kép.": "Упругий бас и чистые высокие для стереодинамиков.",
+    "Tiện ích": "Инструменты",
+    "Toàn bộ": "Все",
+    "Trang cá nhân": "Профиль",
+    "Trang cá nhân Douyin": "Профиль Douyin",
+    "Trang cá nhân TikTok": "Профиль TikTok",
+    "Trái / Phải": "Левый / Правый",
+    "Tránh hệ thống tự tắt chỉnh âm khi khóa màn hình": "Защита от отключения звука при блокировке экрана",
+    "Trên 60 tuổi": "Старше 60 лет",
+    "Trước": "Пред.",
+    "Trượt để chọn khung hình ảnh tĩnh bạn muốn lưu": "Передвиньте ползунок, чтобы выбрать кадр для сохранения",
+    "Trượt để chọn đoạn clip Ảnh động bạn muốn chụp": "Выберите фрагмент видео для живого фото",
+    "Trả loa về âm thanh gốc sau khi tạm dừng nhạc": "Сбрасывать звук к исходному при паузе",
+    "Trầm sâu êm tai": "Мягкий глубокий бас",
+    "Trầm sâu ấm áp": "Тёплый глубокий бас",
+    "Trầm tối đa": "Макс. бас",
+    "Trầm ấm": "Тёплый бас",
+    "Trầm ấm & Vocal": "Тёплый бас и вокал",
+    "Trắc nghiệm 5 vòng A/B tạo EQ hợp tai": "5-шаговый A/B-тест для подбора вашего EQ",
+    "Trắng": "Белый",
+    "Trống căng rõ lời": "Плотное звучание и чёткий голос",
+    "Tài khoản Douyin": "Аккаунт Douyin",
+    "Tách MP3 320k": "Извлечь MP3 320k",
+    "Tán sắc quang phổ RGB": "Дисперсия спектра RGB",
+    "Tên cấu hình (vd: Bass gọn rõ lời)": "Название профиля (напр. Чёткий бас и вокал)",
+    "Tên hiển thị (tùy chọn)": "Имя (необязательно)",
+    "Tìm Vexel và bật Tự khởi chạy": "Найдите Vexel и включите «Автозапуск»",
+    "Tìm Vexel và gạt bật": "Найдите Vexel и включите",
+    "Tìm gu âm thanh": "Подбор звучания",
+    "Tìm theo hãng hoặc tên cấu hình...": "Поиск по бренду или названию...",
+    "Tìm và bật mục Vexel Giữ chỉnh âm Harman": "Найдите и включите «Vexel: удержание Harman»",
+    "Tùy chỉnh âm thanh": "Настройка звука",
+    "Tùy chọn nhà phát triển": "Для разработчиков",
+    "Tăng nhẹ trầm sâu và độ rõ lời thoại.": "Лёгкое усиление глубокого баса и чёткости речи.",
+    "Tăng trầm tối đa": "Максимальный бас",
+    "Tạm dừng": "Пауза",
+    "Tạo caption mới": "Создать подпись",
+    "Tải chất lượng cao nhất": "Скачать в лучшем качестве",
+    "Tải chất lượng cao nhất (4K / Gốc)": "Максимальное качество (4K / Оригинал)",
+    "Tải gần đây": "Недавние загрузки",
+    "Tải lại": "Обновить",
+    "Tải ngầm khi chia sẻ video": "Фоновая загрузка при «Поделиться»",
+    "Tải thêm bài đăng": "Загрузить ещё",
+    "Tải thất bại. Vui lòng kiểm tra kết nối mạng và thử lại.": "Ошибка загрузки. Проверьте сеть и повторите.",
+    "Tải video": "Скачать видео",
+    "Tải và cài đặt": "Скачать и установить",
+    "Tải về": "Загрузки",
+    "Tải xuống Vexel": "Загрузка Vexel",
+    "Tải xuống hoàn tất": "Загрузка завершена",
+    "Tải xuống ngay": "Скачать",
+    "Tất cả": "Все",
+    "Tất cả hãng": "Все бренды",
+    "Tập trung giọng hát tự nhiên, mở loa lớn không chói.": "Естественный вокал без резкости даже на высокой громкости.",
+    "Tắt": "Выкл",
+    "Tắt Admin": "Выйти из Админа",
+    "Tắt luôn Harman khi hết giờ": "Отключать Harman по таймеру",
+    "Tắt viền": "Без рамки",
+    "Tốc độ": "Скорость",
+    "Tối": "Тёмная",
+    "Tối đa 5 ảnh.": "Максимум 5 фото.",
+    "Tối ưu theo độ tuổi": "Настройка по возрасту",
+    "Tự bật khi khởi động lại máy": "Автозапуск после перезагрузки",
+    "Tự cân bằng": "Автобаланс",
+    "Tự cân bằng theo âm lượng": "Автобаланс по громкости",
+    "Tự khởi chạy (Xiaomi, Vivo, OPPO)": "Автозапуск (Xiaomi, Vivo, OPPO)",
+    "Tự kích lại chỉnh âm sau khi mở máy khi đã bật Quyền thông báo và Tự khởi chạy.": "Автовосстановление звука после включения при активном доступе к уведомлениям и автозапуске.",
+    "Tự mở rộng các mẫu trong series": "Автоподстановка моделей серии",
+    "Tự nhận diện Nhạc, Video hoặc Giọng nói theo ứng dụng đang phát.": "Автовыбор профиля «Музыка», «Видео» или «Речь» по активному приложению.",
+    "Tự nhận diện link clipboard": "Распознавать ссылки из буфера обмена",
+    "Tự đổi cấu hình theo thiết bị": "Переключение профиля по устройству",
+    "Tự động": "Авто",
+    "Tự động ghi lại hoạt động âm thanh khi bạn chuyển bài. Ngay sau khi chuyển bài bị mất chỉnh âm, hãy bấm nút bên dưới để gửi toàn bộ nhật ký về cho nhà phát triển.": "Автоматическая запись аудиологов при смене трека. Если звук пропадёт, нажмите кнопку ниже, чтобы отправить лог разработчику.",
+    "Tự động kiểm tra": "Автопоиск",
+    "Tự động theo hệ thống": "Как в системе",
+    "Tự động và hệ thống": "Авто и система",
+    "Vexel - Tải hàng loạt xong": "Vexel — Пакетная загрузка завершена",
+    "Vexel - Tải nhạc xong": "Vexel — Аудио загружено",
+    "Vexel - Tải video xong": "Vexel — Видео загружено",
+    "Vexel - Tải xong": "Vexel — Загрузка завершена",
+    "Vexel - Đang tải nền": "Vexel — Фоновая загрузка",
+    "Vexel - Đang xử lý": "Vexel — Обработка",
+    "Vexel Chỉnh âm Harman Kardon": "Vexel Настройка Harman Kardon",
+    "Vexel Giữ chỉnh âm Harman": "Vexel: удержание Harman",
+    "Vexel Shizuku - Đang tìm dịch vụ ghép nối": "Vexel Shizuku — Поиск службы подключения",
+    "Vexel Shizuku tích hợp": "Встроенный Vexel Shizuku",
+    "Vexel đang tải ngầm...": "Vexel загружает в фоне...",
+    "Vexel • Lỗi tải": "Vexel • Ошибка загрузки",
+    "Vexel • Lỗi tải ngầm": "Vexel • Ошибка фоновой загрузки",
+    "Vexel • Tải hoàn tất!": "Vexel • Загрузка завершена!",
+    "Vexel • Tải nhanh": "Vexel • Быстрая загрузка",
+    "Vexel • Tải thất bại": "Vexel • Ошибка загрузки",
+    "Vexel • Tải xong!": "Vexel • Готово!",
+    "Vexel • Đang tải ngầm": "Vexel • Фоновая загрузка",
+    "Video này đã được tải trước đó. Chọn chất lượng bên dưới để tải lại.": "Это видео уже загружалось. Выберите качество ниже для повторной загрузки.",
+    "Video vượt quá 50 MB, vui lòng chọn video dưới 50 MB.": "Размер видео превышает 50 МБ. Выберите файл до 50 МБ.",
+    "Viết bình luận...": "Написать комментарий...",
+    "Vocal nổi": "Акцент на вокал",
+    "Vui lòng đợi trong giây lát": "Подождите немного",
+    "Vuốt để chọn ảnh bìa": "Проведите для выбора обложки",
+    "Ví dụ: Nhạc chill đêm": "Напр.: Ночной чилл",
+    "Vòng 1/5: Lực trầm sâu": "Раунд 1/5: Глубокий бас",
+    "Vòng 2/5: Độ ấm thân tiếng": "Раунд 2/5: Теплота и плотность",
+    "Vòng 3/5: Độ nổi giọng hát": "Раунд 3/5: Выраженность вокала",
+    "Vòng 4/5: Độ sáng và chi tiết": "Раунд 4/5: Яркость и детали",
+    "Vòng 5/5: Phong cách tổng thể": "Раунд 5/5: Общий стиль",
+    "Về tâm": "По центру",
+    "Vệ sinh & test loa": "Очистка и тест динамиков",
+    "Vừa xong": "Только что",
+    "Xem phim sáng rõ": "Чёткое кино",
+    "Xem quảng cáo ủng hộ (Miễn phí)": "Смотреть рекламу для поддержки (Бесплатно)",
+    "Xem trước hiệu ứng thủy tinh (chạm hoặc vuốt)": "Предпросмотр эффекта стекла (коснитесь или проведите)",
+    "Xem tất cả": "Смотреть все",
+    "Xuất": "Экспорт",
+    "Xuất mã": "Экспорт кода",
+    "Xuất thất bại — thử lại với video MP4 chuẩn.": "Ошибка экспорта — попробуйте стандартное видео MP4.",
+    "Xác minh": "Проверка",
+    "Xác nhận": "Подтвердить",
+    "Xác thực Admin": "Авторизация админа",
+    "Xóa": "Удалить",
+    "Xóa bài": "Удалить пост",
+    "Xóa bài đăng?": "Удалить публикацию?",
+    "Xóa bình luận": "Удалить комментарий",
+    "Xóa cấu hình EQ?": "Удалить профиль EQ?",
+    "Xóa khỏi máy": "Удалить с устройства",
+    "Xóa preset": "Удалить пресет",
+    "Xóa tất cả": "Удалить всё",
+    "Xóa video hiện tại khỏi danh sách chỉnh sửa": "Удалить текущее видео из списка",
+    "Xóa đã chọn": "Удалить выбранное",
+    "Xử lý thành công": "Успешно обработано",
+    "Xử lý thất bại": "Ошибка обработки",
+    "Xử lý và lưu file mới": "Обработать и сохранить",
+    "Yêu thích": "Избранное",
+    "\nĐính kèm: 1 video": "\nВложение: 1 видео",
+    "{brand_tag} : Hashtag hãng (#iphone)\n": "{brand_tag} : Хэштег бренда (#iphone)\n",
+    "{brand} : Tên hãng (iPhone, Samsung, Vivo, Xiaomi)\n": "{brand} : Бренд (iPhone, Samsung, Vivo, Xiaomi)\n",
+    "{model_tags} : Chuỗi hashtag từng dòng máy\n": "{model_tags} : Хэштеги моделей\n",
+    "{models} : Danh sách dòng máy (cách nhau dấu phẩy)\n": "{models} : Список моделей (через запятую)\n",
+    "{raw} : Giữ nguyên tiêu đề gốc": "{raw} : Оригинальный заголовок",
+    "Áp dụng": "Применить",
+    "Áp dụng & Lưu": "Применить и сохранить",
+    "Áp dụng Thủy tinh quang học cho từng nút": "Эффект оптического стекла для кнопок",
+    "Âm gốc": "Исходный звук",
+    "Âm lượng": "Громкость",
+    "Âm sáng (Treble)": "Высокие (Treble)",
+    "Âm thanh A": "Звук A",
+    "Âm thanh B": "Звук B",
+    "Âm trầm (Bass)": "Бас (Bass)",
+    "Ô Harman Kardon đã có sẵn trên thanh thông báo": "Плитка Harman Kardon уже есть в шторке",
+    "Đang bật": "Включено",
+    "Đang chuẩn bị gửi...": "Подготовка к отправке...",
+    "Đang chuẩn bị tải video...": "Подготовка загрузки видео...",
+    "Đang chuẩn bị tải âm thanh...": "Подготовка загрузки аудио...",
+    "Đang chuẩn bị video...": "Подготовка видео...",
+    "Đang chạy": "Работает",
+    "Đang chạy quyền Root": "Работает с правами Root",
+    "Đang chạy trực tiếp qua Root (uid=0)": "Работает напрямую через Root (uid=0)",
+    "Đang dò cổng ghép nối không dây...": "Поиск порта отладки по Wi-Fi...",
+    "Đang dùng": "Используется",
+    "Đang ghép hình + tiếng không nén...": "Сборка видео и аудио без сжатия...",
+    "Đang giảm nhỏ âm lượng từ từ...": "Плавное снижение громкости...",
+    "Đang gửi nội dung góp ý...": "Отправка отзыва...",
+    "Đang gửi...": "Отправка...",
+    "Đang kiểm tra bản cập nhật mới...": "Проверка обновлений...",
+    "Đang kiểm tra...": "Проверка...",
+    "Đang kết nối máy chủ cập nhật...": "Подключение к серверу обновлений...",
+    "Đang kết nối máy chủ...": "Подключение к серверу...",
+    "Đang làm mới Gỡ lỗi không dây...": "Обновление «Отладки по Wi-Fi»...",
+    "Đang lọc ồn và chuẩn hóa...": "Шумоподавление и нормализация...",
+    "Đang nghe": "Воспроизведение",
+    "Đang phân tích liên kết...": "Анализ ссылки...",
+    "Đang quét danh sách video Douyin...": "Сканирование списка видео Douyin...",
+    "Đang trích xuất âm thanh nhẹ (128kbps)...": "Извлечение аудио (128 кбит/с)...",
+    "Đang trích xuất ảnh bìa...": "Извлечение обложки...",
+    "Đang tải ngầm nhạc nền MP3...": "Фоновая загрузка MP3...",
+    "Đang tải nhạc nền nhẹ...": "Загрузка аудио...",
+    "Đang tải quảng cáo ủng hộ, vui lòng chờ 2 đến 3 giây...": "Загрузка рекламы, подождите 2–3 секунды...",
+    "Đang tải song song 3 luồng tốc độ cao...": "Быстрая загрузка в 3 потока...",
+    "Đang tải thêm bài đăng...": "Загрузка публикаций...",
+    "Đang tải video": "Загрузка видео",
+    "Đang tải video chất lượng cao...": "Загрузка видео в высоком качестве...",
+    "Đang tải âm thanh": "Загрузка аудио",
+    "Đang tải âm thanh gốc...": "Загрузка оригинального аудио...",
+    "Đang tải âm thanh...": "Загрузка аудио...",
+    "Đang tải...": "Загрузка...",
+    "Đang tắt": "Выключено",
+    "Đang tắt (Âm gốc)": "Выключено (исходный звук)",
+    "Đang tự dò cổng Gỡ lỗi không dây...": "Автопоиск порта отладки по Wi-Fi...",
+    "Đang xuất...": "Экспорт...",
+    "Đang xử lý & cắt đoạn video...": "Обработка и обрезка видео...",
+    "Đang xử lý video...": "Обработка видео...",
+    "Đang xử lý...": "Обработка...",
+    "Đang đo...": "Измерение...",
+    "Đang đóng gói Ảnh động chuẩn máy...": "Упаковка живого фото...",
+    "Đang đếm ngược": "Обратный отсчёт",
+    "Đang đọc video gốc...": "Чтение исходного видео...",
+    "Đen": "Чёрный",
+    "Đi tới mục cần bật": "Перейти к настройке",
+    "Điều hướng & Bố cục": "Навигация и макет",
+    "Điện tử": "Электроника",
+    "Đã bật quyền Admin": "Права администратора включены",
+    "Đã bật thông báo ghép nối. Bật Gỡ lỗi không dây rồi chọn Ghép nối bằng mã và nhập 6 số lên thông báo.": "Уведомление включено. Включите «Отладку по Wi-Fi», выберите подключение по коду и введите 6 цифр.",
+    "Đã bỏ ghim": "Откреплено",
+    "Đã chia sẻ lên cộng đồng": "Опубликовано в сообществе",
+    "Đã cấu hình": "Настроено",
+    "Đã dừng": "Остановлено",
+    "Đã dừng dịch vụ Shizuku": "Служба Shizuku остановлена",
+    "Đã ghim bài": "Пост закреплён",
+    "Đã ghép nối và kích hoạt Shizuku tích hợp thành công!": "Подключение и запуск встроенного Shizuku выполнены!",
+    "Đã ghép nối, bấm Bắt đầu để kích hoạt": "Подключено, нажмите «Начать» для запуска",
+    "Đã gửi góp ý, cảm ơn bạn!": "Отзыв отправлен, спасибо!",
+    "Đã gửi nội dung...": "Отправлено...",
+    "Đã gửi xong!": "Отправлено!",
+    "Đã hiểu": "Понятно",
+    "Đã hoàn tất phân tích gu nghe của bạn": "Подбор звукового профиля завершён",
+    "Đã hủy tải xuống.": "Загрузка отменена.",
+    "Đã hủy xóa tệp.": "Удаление отменено.",
+    "Đã kiểm tra lại": "Проверено заново",
+    "Đã kích hoạt Shizuku thành công!": "Shizuku успешно активирован!",
+    "Đã kích hoạt Shizuku tích hợp!": "Встроенный Shizuku активирован!",
+    "Đã kích hoạt trực tiếp qua Root!": "Активировано напрямую через Root!",
+    "Đã kết nối": "Подключено",
+    "Đã lưu mã QR vào DCIM/Vexel!": "QR-код сохранён в DCIM/Vexel!",
+    "Đã sao chép & lưu vào Thư viện!": "Скопировано и сохранено в библиотеку!",
+    "Đã sao chép bản dịch!": "Перевод скопирован!",
+    "Đã sao chép caption!": "Подпись скопирована!",
+    "Đã sao chép tiêu đề!": "Заголовок скопирован!",
+    "Đã thêm ô Harman Kardon lên thanh thông báo": "Плитка Harman Kardon добавлена в шторку",
+    "Đã tùy chỉnh": "Настроено вручную",
+    "Đã tải %.1f MB...": "Загружено %.1f МБ...",
+    "Đã tắt": "Отключено",
+    "Đã tắt chỉnh âm, đang phát âm thanh gốc": "Эффекты выключены, играет исходный звук",
+    "Đã tắt quyền Admin": "Права администратора отключены",
+    "Đã xóa bài đăng": "Публикация удалена",
+    "Đã xóa vĩnh viễn tệp khỏi máy!": "Файл удалён с устройства!",
+    "Đã xảy ra lỗi khi tải.": "Произошла ошибка при загрузке.",
+    "Đã xử lý xong (lưu tạm trong ứng dụng)": "Обработка завершена (сохранено во временную папку)",
+    "Đã áp dụng cấu hình EQ từ mã chia sẻ": "Профиль EQ применён по коду",
+    "Đã áp dụng và lưu \"Gu của tôi\"": "Профиль «Мой вкус» применён и сохранён",
+    "Đã đồng bộ cookie trình duyệt!": "Cookie браузера синхронизированы!",
+    "Đóng": "Закрыть",
+    "Đăng ngay": "Опубликовать",
+    "Đăng nhập": "Войти",
+    "Đăng nhập xác minh": "Вход для проверки",
+    "Đăng nhập xác minh Douyin": "Вход в Douyin для проверки",
+    "Đẩy nước": "Удаление воды",
+    "Đẩy nước 165 Hz, test Trái/Phải, quét rè": "Очистка 165 Гц, тест Л/П, поиск хрипов",
+    "Đặt lại": "Сбросить",
+    "Đặt lại 0 dB": "Сбросить в 0 дБ",
+    "Đặt tên ngắn cho cấu hình 10 dải tần và Preamp hiện tại để chọn nhanh về sau.": "Задайте короткое название для текущего 10-полосного профиля и Preamp.",
+    "Đặt ảnh bìa": "Задать обложку",
+    "Để sau": "Позже",
+    "Để trống để dùng dịch miễn phí": "Оставьте пустым для бесплатного перевода",
+    "Định dạng hệ thống": "Системный формат",
+    "Định dạng mặc định": "Формат по умолчанию",
+    "Đồng quê": "Кантри",
+    "Đổi file": "Сменить файл",
+    "Đổi kiểu xem": "Сменить вид",
+    "Đổi video (1/1)": "Сменить видео (1/1)",
+    "Độ bo góc thẻ & nút": "Скругление карточек и кнопок",
+    "Độ bóng viền gương (Specular)": "Зеркальный блик граней (Specular)",
+    "Độ dài": "Длительность",
+    "Độ dài ảnh động": "Длительность живого фото",
+    "Độ dày viền thẻ": "Толщина рамки",
+    "Độ khúc xạ viền": "Преломление граней",
+    "Độ mờ nền (Blur)": "Размытие фона (Blur)",
+    "Độ phân giải cao nhất tùy thuộc vào bài đăng (tối đa 4K)": "Максимальное качество зависит от публикации (до 4K)",
+    "Độ phân giải xuất": "Разрешение экспорта",
+    "Độ sáng nền kính (Từ tối đến sáng)": "Яркость стеклянного фона",
+    "Độ đậm nhạt màu kính Gradient": "Насыщенность градиента стекла",
+    "Độ đục kính": "Непрозрачность стекла",
+    "Động cơ gốc": "Исходный движок",
+    "Ưu tiên cắt gốc không nén": "Приоритет быстрой обрезки без перекодирования",
+    "ẢNH": "ФОТО",
+    "Ảnh": "Фото",
+    "Ảnh bìa": "Обложка",
+    "Ảnh tĩnh": "Обычное фото",
+    "Ảnh động": "Живое фото",
+    "Ảnh động Vivo": "Живое фото Vivo",
+    "Ảnh động Xiaomi": "Живое фото Xiaomi",
+    "Ảnh động và Tải xuống": "Живые фото и загрузки",
+    "ảnh": "фото",
+    "Ấm áp": "Тёплый",
+    "Ẩn nhập mã ghép nối thủ công": "Скрыть ручной ввод кода",
+    "Ốp lưng gọn": "Чехол (кратко)",
+    "Ốp lưng iPhone 17 Pro Max": "Чехол для iPhone 17 Pro Max",
+    "Ốp lưng quốc tế": "Чехол (междунар.)",
+    "Ốp lưng {models} {brand_tag} {model_tags}": "Чехол {models} {brand_tag} {model_tags}",
+    "Ốp lưng {models} {model_tags} #phonecase #frostedphonecase #premiumphonecase": "Чехол {models} {model_tags} #phonecase #frostedphonecase #premiumphonecase",
+    "Ủng hộ": "Поддержать",
+    "Ủng hộ Yiang": "Поддержать Yiang",
+    "Ủng hộ Yiang một ly cà phê": "Угостить Yiang кофе",
+    "♪ Chỉ tải nhạc nền MP3": "♪ Скачать только аудио MP3",
+    "⚠️ Đã tải trước đó — Bấm chọn bên dưới để tải lại": "⚠️ Уже загружалось — выберите ниже для повтора",
+    "Ngôn ngữ": "Язык",
+    "Theo ngôn ngữ máy": "Язык системы"
+  },
+  "patterns": [
+    [
+      "^Đang bật (.+)$",
+      "Включено: $1"
+    ],
+    [
+      "^Đã bật (.+)$",
+      "Включено: $1"
+    ],
+    [
+      "^Đã tắt (.+)$",
+      "Отключено: $1"
+    ],
+    [
+      "^Đang chạy ngầm: (.+)$",
+      "Работает в фоне: $1"
+    ],
+    [
+      "^Đang áp dụng: (.+)$",
+      "Применение: $1"
+    ],
+    [
+      "^Tự động: (.+)$",
+      "Авто: $1"
+    ],
+    [
+      "^Biểu đồ · (.+)$",
+      "График · $1"
+    ],
+    [
+      "^Tùy chỉnh EQ · (.+)$",
+      "Настройка EQ · $1"
+    ],
+    [
+      "^Chỉnh số tim · (.+)$",
+      "Лайки · $1"
+    ],
+    [
+      "^Chế độ: (.+) · Hãng: (.+)$",
+      "Режим: $1 · Бренд: $2"
+    ],
+    [
+      "^(\\d+) phút$",
+      "$1 мин"
+    ],
+    [
+      "^(\\d+) giờ$",
+      "$1 ч"
+    ],
+    [
+      "^(\\d+) ngày$",
+      "$1 д"
+    ],
+    [
+      "^(\\d+) giây$",
+      "$1 с"
+    ],
+    [
+      "^(\\d+) video, (\\d+) ảnh$",
+      "$1 видео, $2 фото"
+    ],
+    [
+      "^(\\d+) Ảnh động \\((.+)\\)$",
+      "$1 живых фото ($2)"
+    ],
+    [
+      "^(\\d+) ảnh$",
+      "$1 фото"
+    ],
+    [
+      "^(\\d+) bài đăng, chạm vào video để tải$",
+      "Публикаций: $1. Нажмите на видео для загрузки"
+    ],
+    [
+      "^ \\(bỏ qua (\\d+) trùng\\)$",
+      " (пропущено дублей: $1)"
+    ],
+    [
+      "^, (\\d+) lỗi$",
+      ", ошибок: $1"
+    ],
+    [
+      "^, bỏ qua (\\d+) trùng$",
+      ", пропущено дублей: $1"
+    ],
+    [
+      "^Bạn đang dùng phiên bản mới nhất \\(Vexel (.+)\\)!$",
+      "У вас последняя версия (Vexel $1)!"
+    ],
+    [
+      "^Bạn đã xem đủ (\\d+) lượt hôm nay rồi, cảm ơn tấm lòng của bạn\\.$",
+      "Вы достигли лимита ($1 просм.) на сегодня. Спасибо за поддержку!"
+    ],
+    [
+      "^Bạn đã ủng hộ Yiang (\\d+) lượt$",
+      "Вы поддержали Yiang: $1 раз(а)"
+    ],
+    [
+      "^Chưa kết nối được \\((.+)\\)$",
+      "Нет подключения ($1)"
+    ],
+    [
+      "^Chọn Ảnh động \\((\\d+)/(\\d+)\\)$",
+      "Выбрать живые фото ($1/$2)"
+    ],
+    [
+      "^Chọn Ảnh động để tải \\((\\d+)/(\\d+)\\)$",
+      "Выберите живые фото ($1/$2)"
+    ],
+    [
+      "^Chọn ảnh \\((\\d+)/(\\d+)\\)$",
+      "Выбрать фото ($1/$2)"
+    ],
+    [
+      "^Chọn ảnh để tải \\((\\d+)/(\\d+)\\)$",
+      "Выберите фото ($1/$2)"
+    ],
+    [
+      "^Còn (.+)$",
+      "Осталось: $1"
+    ],
+    [
+      "^Cấu hình \"(.+)\" sẽ bị xóa khỏi danh sách chọn nhanh\\.$",
+      "Пресет «$1» будет удалён из быстрого доступа."
+    ],
+    [
+      "^Cấu hình chuẩn (.+)$",
+      "Стандартный профиль: $1"
+    ],
+    [
+      "^Dịch vụ Shizuku đang hoạt động \\(cổng (\\d+)\\)$",
+      "Служба Shizuku активна (порт $1)"
+    ],
+    [
+      "^Dừng phát \\(còn (\\d+)s\\)$",
+      "Стоп (осталось $1 с)"
+    ],
+    [
+      "^FFmpeg lỗi mã (.+)$",
+      "Ошибка FFmpeg, код $1"
+    ],
+    [
+      "^Gu phù hợp: (.+)$",
+      "Ваш профиль: $1"
+    ],
+    [
+      "^Gần cột EQ: (.+)$",
+      "Ближайшая полоса EQ: $1"
+    ],
+    [
+      "^Không dừng được: (.+)$",
+      "Не удалось остановить: $1"
+    ],
+    [
+      "^Không kết nối được cổng (\\d+)\\. Vui lòng kiểm tra lại 5 số cổng trên màn hình Gỡ lỗi không dây\\.$",
+      "Не удалось подключиться к порту $1. Проверьте 5-значный порт на экране «Отладка по Wi-Fi»."
+    ],
+    [
+      "^Không kết nối được cổng (\\d+)$",
+      "Не удалось подключиться к порту $1"
+    ],
+    [
+      "^Không mở được trình cài đặt: (.+)$",
+      "Не удалось открыть установщик: $1"
+    ],
+    [
+      "^Không phát được file: (.+)$",
+      "Не удалось воспроизвести файл: $1"
+    ],
+    [
+      "^Không phát được nhạc thử: (.+)$",
+      "Не удалось включить тест: $1"
+    ],
+    [
+      "^Không phát được quảng cáo \\((.+)\\)$",
+      "Не удалось показать рекламу ($1)"
+    ],
+    [
+      "^Không thể tạo mục MediaStore trong (.+)$",
+      "Не удалось создать запись MediaStore в $1"
+    ],
+    [
+      "^Không thể yêu cầu xóa tệp: (.+)$",
+      "Не удалось запросить удаление: $1"
+    ],
+    [
+      "^Không tải được luồng video \\((.+)\\)$",
+      "Не удалось загрузить видеопоток ($1)"
+    ],
+    [
+      "^Lưới \\((\\d+)\\)$",
+      "Сетка ($1)"
+    ],
+    [
+      "^Lịch sử tải xuống \\((\\d+)\\)$",
+      "История загрузок ($1)"
+    ],
+    [
+      "^Lỗi ghép nối: (.+)$",
+      "Ошибка подключения: $1"
+    ],
+    [
+      "^Lỗi kết nối cổng (\\d+): (.+)$",
+      "Ошибка подключения к порту $1: $2"
+    ],
+    [
+      "^Lỗi kết nối: (.+)$",
+      "Ошибка подключения: $1"
+    ],
+    [
+      "^Lỗi phát quảng cáo \\((.+)\\)$",
+      "Ошибка показа рекламы ($1)"
+    ],
+    [
+      "^Lỗi tải quảng cáo: (.+)$",
+      "Ошибка загрузки рекламы: $1"
+    ],
+    [
+      "^Lỗi tải: (.+)$",
+      "Ошибка загрузки: $1"
+    ],
+    [
+      "^Lỗi xử lý: (.+)$",
+      "Ошибка обработки: $1"
+    ],
+    [
+      "^Máy chủ chưa sẵn sàng \\(HTTP (\\d+)\\)$",
+      "Сервер недоступен (HTTP $1)"
+    ],
+    [
+      "^Mã hỗ trợ: (.+)$",
+      "ID поддержки: $1"
+    ],
+    [
+      "^Mã hợp lệ: Preamp (.+), (.+)$",
+      "Код действителен: Preamp $1, $2"
+    ],
+    [
+      "^Nhớ riêng chế độ cho loa ngoài, tai nghe và Bluetooth \\(đang dùng: (.+)\\)\\.$",
+      "Отдельные профили для динамика, наушников и Bluetooth (сейчас: $1)."
+    ],
+    [
+      "^Phải \\+(.+) dB$",
+      "Правый +$1 дБ"
+    ],
+    [
+      "^Trái \\+(.+) dB$",
+      "Левый +$1 дБ"
+    ],
+    [
+      "^Thêm ảnh \\((\\d+)/5\\)$",
+      "Добавить фото ($1/5)"
+    ],
+    [
+      "^Thời lượng sau chỉnh: (.+)$",
+      "Длительность: $1"
+    ],
+    [
+      "^Thử lại: (.+)$",
+      "Повтор: $1"
+    ],
+    [
+      "^Tải ngầm (\\d+) ảnh đã chọn$",
+      "Фоновая загрузка выбранных фото: $1"
+    ],
+    [
+      "^Tải song song 3 luồng, (\\d+)/(\\d+) xong$",
+      "3 потока, готово: $1/$2"
+    ],
+    [
+      "^Tải xuống (\\d+) mục đã chọn$",
+      "Скачать выбранное ($1)"
+    ],
+    [
+      "^Tải xuống (\\d+) (.+) đã chọn$",
+      "Скачать выбранное ($1, $2)"
+    ],
+    [
+      "^Tải xuống thành công \\((.+)\\)$",
+      "Загрузка завершена ($1)"
+    ],
+    [
+      "^Tốc độ: (.+)$",
+      "Скорость: $1"
+    ],
+    [
+      "^Vexel - Tải hàng loạt \\((\\d+)/(\\d+)\\)$",
+      "Vexel — Пакетная загрузка ($1/$2)"
+    ],
+    [
+      "^Vexel • Đang tải ngầm \\((\\d+)%\\)$",
+      "Vexel • Фоновая загрузка ($1%)"
+    ],
+    [
+      "^Video báo lỗi · (.+)$",
+      "Видео отчёта об ошибке · $1"
+    ],
+    [
+      "^Vị trí ảnh bìa: (.+)$",
+      "Кадр обложки: $1"
+    ],
+    [
+      "^Xóa \"(.+)\" khỏi cộng đồng\\.$",
+      "Удалить «$1» из сообщества?"
+    ],
+    [
+      "^\\nĐính kèm: (\\d+) ảnh$",
+      "\nВложений: $1 фото"
+    ],
+    [
+      "^Âm lượng (\\d+)%: nên hạ dưới 70% để tránh rè loa\\.$",
+      "Громкость $1%: лучше снизить ниже 70%, чтобы избежать хрипа."
+    ],
+    [
+      "^Đang chọn \\((\\d+)\\)$",
+      "Выбрано: $1"
+    ],
+    [
+      "^Đang ghép nối cổng (\\d+)\\.\\.\\.$",
+      "Подключение к порту $1..."
+    ],
+    [
+      "^Đang gửi ảnh (\\d+)/(\\d+) \\((\\d+)%\\)$",
+      "Отправка фото $1/$2 ($3%)"
+    ],
+    [
+      "^Đang gửi ảnh (\\d+)/(\\d+)\\.\\.\\.$",
+      "Отправка фото $1/$2..."
+    ],
+    [
+      "^Đang kết nối trực tiếp cổng (\\d+)\\.\\.\\.$",
+      "Прямое подключение к порту $1..."
+    ],
+    [
+      "^Đang tùy chỉnh \\((.+)\\)$",
+      "Настройка ($1)"
+    ],
+    [
+      "^Đang tải ngầm (\\d+) ảnh\\.\\.\\.$",
+      "Фоновая загрузка $1 фото..."
+    ],
+    [
+      "^Đang tải nhanh song song (\\d+) bài đăng\\.\\.\\.$",
+      "Быстрая загрузка $1 публикаций..."
+    ],
+    [
+      "^Đang tải siêu tốc (\\d+) bài đăng từ trang cá nhân\\.\\.\\.$",
+      "Ускоренная загрузка $1 публикаций из профиля..."
+    ],
+    [
+      "^Đang tải song song (\\d+)/(\\d+)\\.\\.\\.$",
+      "Параллельная загрузка $1/$2..."
+    ],
+    [
+      "^Đang tải song song: đã lưu (\\d+)/(\\d+)(.*)\\.\\.\\.$",
+      "Параллельная загрузка: $1/$2$3..."
+    ],
+    [
+      "^Đang tải video (\\d+)%(.*)$",
+      "Загрузка видео $1%$2"
+    ],
+    [
+      "^Đang tải ảnh (\\d+)/(\\d+)\\.\\.\\.$",
+      "Загрузка фото $1/$2..."
+    ],
+    [
+      "^Đang xuất (\\d+) Ảnh động\\.\\.\\.$",
+      "Экспорт $1 живых фото..."
+    ],
+    [
+      "^Đang xuất Ảnh động\\.\\.\\. (\\d+)%$",
+      "Экспорт живого фото... $1%"
+    ],
+    [
+      "^Đang đóng gói Ảnh động \\((.+)\\) (\\d+)/(\\d+)\\.\\.\\.$",
+      "Сборка живого фото ($1) $2/$3..."
+    ],
+    [
+      "^Đã chọn (\\d+)/(\\d+)$",
+      "Выбрано: $1/$2"
+    ],
+    [
+      "^Đã chọn thư mục lưu: (.+)$",
+      "Папка сохранения: $1"
+    ],
+    [
+      "^Đã cập nhật (\\d+) tim$",
+      "Обновлено лайков: $1"
+    ],
+    [
+      "^Đã gửi nhật ký chẩn đoán thành công \\((.+)\\)$",
+      "Журнал диагностики отправлен ($1)"
+    ],
+    [
+      "^Đã kết nối trực tiếp cổng (\\d+) thành công!$",
+      "Подключено к порту $1!"
+    ],
+    [
+      "^Đã lưu (\\d+)/(\\d+) ảnh vào thư viện\\.$",
+      "Сохранено в галерею: $1/$2 фото."
+    ],
+    [
+      "^Đã lưu (\\d+) Ảnh động chuẩn (.+) vào (.+)!$",
+      "Сохранено $1 живых фото ($2) в $3!"
+    ],
+    [
+      "^Đã lưu (\\d+) ảnh vào (.+)!$",
+      "Сохранено $1 фото в $2!"
+    ],
+    [
+      "^Đã lưu \\((.+)\\) vào (.+)$",
+      "Сохранено ($1) в $2"
+    ],
+    [
+      "^Đã lưu (\\d+)/(\\d+)(.*)$",
+      "Сохранено: $1/$2$3"
+    ],
+    [
+      "^Đã lưu cấu hình \"(.+)\"$",
+      "Пресет «$1» сохранён"
+    ],
+    [
+      "^Đã lưu nhạc nhẹ \\((.+)\\) vào Music/Vexel!$",
+      "Аудио ($1) сохранено в Music/Vexel!"
+    ],
+    [
+      "^Đã lưu vào (.+)$",
+      "Сохранено в $1"
+    ],
+    [
+      "^Đã sao chép mã: (.+)$",
+      "Код скопирован: $1"
+    ],
+    [
+      "^Đã tách MP3 320k: (.+)$",
+      "MP3 320k извлечён: $1"
+    ],
+    [
+      "^Đã tìm thấy cổng (\\d+)\\. Nhập mã ghép nối 6 số$",
+      "Найден порт $1. Введите 6-значный код"
+    ],
+    [
+      "^Đã tìm thấy cổng ghép nối (\\d+)\\. Nhập mã ghép nối 6 số trên thông báo\\.$",
+      "Найден порт $1. Введите 6-значный код в уведомлении."
+    ],
+    [
+      "^Đã tìm thấy dịch vụ ghép nối \\(Cổng (\\d+)\\)$",
+      "Найдена служба подключения (порт $1)"
+    ],
+    [
+      "^Đã tải (.+) MB\\.\\.\\.$",
+      "Загружено $1 МБ..."
+    ],
+    [
+      "^Đã tải (\\d+)/(\\d+) \\(lỗi: (.+)\\)$",
+      "Загружено $1/$2 (ошибка: $3)"
+    ],
+    [
+      "^Đã tải siêu tốc (\\d+)/(\\d+) bài đăng$",
+      "Быстро загружено публикаций: $1/$2"
+    ],
+    [
+      "^Đã tải xong (\\d+)/(\\d+) bài đăng$",
+      "Загружено публикаций: $1/$2"
+    ],
+    [
+      "^Đã xong (\\d+)/(\\d+) mục\\.\\.\\.$",
+      "Готово $1/$2..."
+    ],
+    [
+      "^Đã xuất thành công (\\d+)/(\\d+) Ảnh động vào DCIM/Camera!$",
+      "Экспортировано $1/$2 живых фото в DCIM/Camera!"
+    ],
+    [
+      "^Đã xóa (\\d+) tệp khỏi máy!$",
+      "Удалено файлов: $1"
+    ],
+    [
+      "^Đã xóa (\\d+) caption!$",
+      "Удалено подписей: $1"
+    ],
+    [
+      "^Đã xóa (\\d+) mục lịch sử!$",
+      "Удалено записей истории: $1"
+    ],
+    [
+      "^Đã áp dụng \"(.+)\" \\((.+)\\)$",
+      "Применено «$1» ($2)"
+    ],
+    [
+      "^Đã đính kèm 1 video(.*)$",
+      "Прикреплено 1 видео$1"
+    ],
+    [
+      "^Đã đặt ảnh bìa tại (.+)$",
+      "Обложка установлена на $1"
+    ],
+    [
+      "^ẢNH \\((\\d+)\\)$",
+      "ФОТО ($1)"
+    ],
+    [
+      "^Ảnh (\\d+)/(\\d+) · (.+)$",
+      "Фото $1/$2 · $3"
+    ],
+    [
+      "^Ảnh (\\d+)$",
+      "Фото $1"
+    ],
+    [
+      "^Ảnh động (\\d+)/(\\d+): (.+) \\((\\d+)%\\)$",
+      "Живое фото $1/$2: $3 ($4%)"
+    ],
+    [
+      "^Ảnh động (\\d+) \\((.+)\\)$",
+      "Живое фото $1 ($2)"
+    ],
+    [
+      "^↩️ Trả lời máy (.+)$",
+      "↩️ Ответ устройству $1"
+    ],
+    [
+      "^↻ Thử lại (\\d+) mục lỗi$",
+      "↻ Повторить ($1 с ошибкой)"
+    ]
+  ]
+}

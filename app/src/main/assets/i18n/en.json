@@ -1,0 +1,1301 @@
+{
+  "exact": {
+    "+ Tạo": "+ Create",
+    "+5 phút": "+5 min",
+    "-5 phút": "-5 min",
+    "10 thanh kéo": "10-Band EQ",
+    "2 chiều": "2D Pad",
+    "250 Hz – 5000 Hz · 3 profile nén (10/80/-12, 10/100/-12, 15/120/-8)": "250 Hz – 5000 Hz · 3 compression profiles (10/80/-12, 10/100/-12, 15/120/-8)",
+    "3 thanh cơ bản": "3-Band Basic",
+    "30 giây cuối sẽ giảm dần âm lượng cho êm tai rồi tự tạm dừng nhạc, sau đó khôi phục lại mức âm lượng cũ của máy.": "Fades out volume gently over the final 30s, pauses playback, then restores your previous device volume.",
+    "30–60 tuổi": "30–60 years",
+    "< 30 tuổi": "< 30 years",
+    "> 60 tuổi": "> 60 years",
+    "Admin · Tắt": "Admin · Off",
+    "Album này đã được tải trước đó. Chọn ảnh bên dưới để tải lại.": "This album was downloaded earlier. Select photos below to download again.",
+    "Album ảnh": "Photo Album",
+    "An toàn cho loa phổ thông": "Safe for standard speakers",
+    "Bass thông minh theo âm lượng": "Smart Volume-Adaptive Bass",
+    "Biểu đồ âm thanh": "Audio Spectrum",
+    "Bài sau": "Next",
+    "Bài tiếp theo": "Next track",
+    "Bài trước": "Previous track",
+    "Bình luận": "Comments",
+    "Bù thính lực": "Hearing Compensation",
+    "Bù âm lượng (MMS0)": "Volume Compensation (MMS0)",
+    "Bản cập nhật mới": "New Update",
+    "Bản test chẩn đoán âm thanh": "Audio Diagnostic Test",
+    "Bấm bật đúng dòng này trong Cài đặt": "Enable this exact option in Settings",
+    "Bấm dấu 3 chấm ở góc trên bên phải, sau đó chọn Cho phép cài đặt bị hạn chế": "Tap the 3-dot menu at the top right, then select Allow restricted settings",
+    "Bật (MODL 10 nấc: tăng bass/air khi nhỏ, hạ bass khi lớn)": "On (10-step MODL: boosts bass/air at low volume, cuts bass at high volume)",
+    "Bật hiệu ứng Thủy tinh quang học (GPU)": "Enable Optical Glass effect (GPU)",
+    "Bật tắt nhanh trên thanh thông báo hoặc Widget màn hình chính": "Quick toggle in Quick Settings or Home Screen Widget",
+    "Bật, tắt hoặc đổi nhanh chế độ Harman Kardon ngay từ thanh thông báo hoặc ngoài màn hình chính mà không cần mở ứng dụng.": "Quickly toggle or switch Harman Kardon modes from Quick Settings or your Home Screen without opening the app.",
+    "Bắt đầu": "Start",
+    "Bắt đầu đẩy nước / bụi": "Start water / dust ejection",
+    "Bỏ": "Discard",
+    "Bỏ chọn": "Deselect",
+    "Bỏ chọn hết": "Deselect all",
+    "Bỏ ghim": "Unpin",
+    "Bỏ qua": "Skip",
+    "Bộ nhớ trong": "Internal Storage",
+    "Caption tùy chỉnh": "Custom Caption",
+    "Caption • Chạm để chép": "Caption • Tap to copy",
+    "Chi tiết": "Detailed",
+    "Chi tiết thanh thoát": "Crisp & Airy",
+    "Chia sẻ": "Share",
+    "Chia sẻ cấu hình": "Share Preset",
+    "Chia sẻ cấu hình âm thanh": "Share Audio Preset",
+    "Chia sẻ video": "Share video",
+    "Cho phép Vexel hiển thị toàn bộ ảnh, video và Ảnh động có sẵn trong máy và hỗ trợ xóa trực tiếp.": "Allow Vexel to display all photos, videos, and Live Photos on your device and delete them directly.",
+    "Cho phép vuốt xóa hẳn Vexel khỏi đa nhiệm mà chỉnh âm vẫn hoạt động bình thường, không cần mở ứng dụng khi nghe nhạc hay xem phim. Đổi lại bạn cần ghép nối Gỡ lỗi không dây và bấm Bắt đầu lại sau mỗi lần khởi động lại máy.": "Keeps audio tuning active even after swiping Vexel away from Recents, without needing to open the app while listening or watching. Requires Wireless Debugging pairing and tapping Start again after each device reboot.",
+    "Chuyển đổi video thành Ảnh động": "Convert videos to Live Photos",
+    "Chuỗi MOVI: nền MBC0 5 băng tần kết hợp nén tổng SBC0 kéo rõ thoại và hiệu ứng phim.": "MOVI chain: 5-band MBC0 base with SBC0 master compressor to bring out dialogue and movie effects.",
+    "Chuỗi NORM: MBC0 5 băng tần, EQ động MMS0 và giới hạn đỉnh LMT0 -1.0 dB.": "NORM chain: 5-band MBC0, dynamic EQ MMS0, and -1.0 dB LMT0 peak limiter.",
+    "Chuỗi VEM0: EQ 5 tầng Biquad và cửa sổ nén thoại 250–5000 Hz giúp lời nói tách biệt.": "VEM0 chain: 5-stage Biquad EQ and 250–5000 Hz vocal compression window for distinct speech.",
+    "Chú ý tiếng ca sĩ: thích sát tai rõ lời hay hòa đều vào nhạc?": "Focus on the vocals: do you prefer crisp up-front lyrics or blended smoothly into the mix?",
+    "Chưa bật": "Off",
+    "Chưa bật Wi-Fi. Hãy bật Wi-Fi và Gỡ lỗi không dây rồi thử lại.": "Wi-Fi is off. Turn on Wi-Fi and Wireless Debugging, then try again.",
+    "Chưa chọn file": "No file selected",
+    "Chưa cài đặt chạy nền": "Background mode not configured",
+    "Chưa có bình luận nào.": "No comments yet.",
+    "Chưa có caption nào được lưu": "No saved captions yet",
+    "Chưa có cấu hình cho bộ lọc này.": "No presets for this filter yet.",
+    "Chưa có hình ảnh nào": "No images yet",
+    "Chưa có mục yêu thích nào": "No favorites yet",
+    "Chưa có phản hồi mới.": "No new replies.",
+    "Chưa có video hoặc ảnh nào được tải.": "No downloaded videos or photos yet.",
+    "Chưa có video nào": "No videos yet",
+    "Chưa có Ảnh động nào trên máy": "No Live Photos on device",
+    "Chưa cấu hình máy chủ": "Server not configured",
+    "Chưa ghép nối Gỡ lỗi không dây": "Wireless Debugging not paired",
+    "Chưa kích hoạt": "Not activated",
+    "Chạm để nghe": "Tap to preview",
+    "Chạy bằng Root": "Run with Root",
+    "Chạy lại": "Restart",
+    "Chạy nền cơ bản": "Basic Background Mode",
+    "Chạy nền nâng cao (Shizuku)": "Advanced Background Mode (Shizuku)",
+    "Chạy nền và Thông báo": "Background & Notifications",
+    "Chất lượng 1080p Full HD": "1080p Full HD",
+    "Chất lượng 720p HD (Nhẹ máy)": "720p HD (Lightweight)",
+    "Chất lượng cao nhất": "Highest Quality",
+    "Chất lượng tải": "Download Quality",
+    "Chế độ Cơ bản (Khuyên dùng)": "Basic Mode (Recommended)",
+    "Chế độ Nâng cao (Shizuku)": "Advanced Mode (Shizuku)",
+    "Chế độ hiển thị": "Appearance",
+    "Chế độ sáng": "Light mode",
+    "Chế độ tối": "Dark mode",
+    "Chỉ hashtag": "Hashtags only",
+    "Chỉ tải âm thanh (MP3)": "Audio only (MP3)",
+    "Chỉ tải âm thanh (Nhạc nền nhẹ)": "Audio only (Light BGM)",
+    "Chỉ ảnh tĩnh": "Static photos only",
+    "Chỉnh sửa Ảnh động": "Edit Live Photo",
+    "Chỉnh âm": "Tuning",
+    "Chỉnh âm Harman Kardon": "Harman Kardon Audio",
+    "Chỉnh âm chi tiết": "Detailed EQ",
+    "Chọn 1 Video": "Select 1 Video",
+    "Chọn 1 hoặc nhiều video để cắt, chỉnh tốc độ, khung & xuất Ảnh động": "Select one or more videos to trim, adjust speed, reframe & export Live Photos",
+    "Chọn Cho phép hoặc Không hạn chế pin cho Vexel": "Select Allow or Unrestricted battery for Vexel",
+    "Chọn Ghép nối bằng mã rồi nhập 6 số lên thông báo": "Select Pair with pairing code, then enter the 6-digit code in the notification",
+    "Chọn Hàng Loạt": "Batch Select",
+    "Chọn chất lượng tải": "Select download quality",
+    "Chọn file": "Select file",
+    "Chọn file ghi âm, nhạc hoặc video có sẵn trên máy để lọc ù nền, chuẩn hóa âm lượng và xuất ra file mới rõ nét trong Music/Vexel.": "Pick a local recording, song, or video to remove background hum, normalize volume, and save a crisp file to Music/Vexel.",
+    "Chọn hết": "Select all",
+    "Chọn kiểu nhạc và thanh kéo": "Choose genre & sliders",
+    "Chọn nhiều": "Multi-select",
+    "Chọn nhạc": "Select music",
+    "Chọn tất cả": "Select all",
+    "Chọn Âm thanh A hay hơn": "Audio A sounds better",
+    "Chọn Âm thanh B hay hơn": "Audio B sounds better",
+    "Chọn ảnh bìa": "Choose cover frame",
+    "Chụp Ảnh động": "Capture Live Photo",
+    "Cài đặt": "Settings",
+    "Cài đặt chạy nền": "Background Settings",
+    "Cài đặt ngay": "Install now",
+    "Cài đặt nhanh, không cần bật Tùy chọn nhà phát triển hay Gỡ lỗi không dây nên hoàn toàn an toàn với ứng dụng ngân hàng. Tuy nhiên bạn cần giữ Vexel trong đa nhiệm (không vuốt xóa), vì trên nhiều dòng máy việc vuốt tắt ứng dụng sẽ làm mất hiệu ứng chỉnh âm.": "Quick setup with no Developer Options or Wireless Debugging needed, making it completely safe for banking apps. Just keep Vexel in Recents (don't swipe it away), as swiping it off may stop audio effects on many devices.",
+    "Cài đặt xuất Ảnh động": "Live Photo Export Settings",
+    "Các phương thức khởi chạy khác": "Other launch methods",
+    "Cân bằng": "Balance",
+    "Cân bằng (0 dB)": "Balanced (0 dB)",
+    "Cân bằng loa Trái / Phải": "Left / Right Speaker Balance",
+    "Cân bằng tự nhiên": "Natural Balance",
+    "Cân đều hai loa, nghe nhạc và xem phim rõ lời.": "Balanced stereo output for music and clear movie dialogue.",
+    "Công cụ kiểm tra và vệ sinh loa": "Speaker Test & Cleaner Tools",
+    "Cơ bản": "Basic",
+    "Cơn mưa băng giá": "Cơn mưa băng giá",
+    "Cả hai": "Both",
+    "Cải thiện hiệu năng và sửa lỗi.": "Performance improvements and bug fixes.",
+    "Cảm ơn bạn đã ghé ủng hộ Yiang.": "Thank you for visiting to support Yiang.",
+    "Cảm ơn bạn đã sử dụng Vexel. Bạn có thể quét mã QR hoặc xem một quảng cáo ngắn tự nguyện để ủng hộ tác giả.": "Thank you for using Vexel. You can scan the QR code or watch a short optional ad to support the developer.",
+    "Cảm ơn bạn đã ủng hộ Yiang.": "Thank you for supporting Yiang.",
+    "Cấp quyền": "Grant permission",
+    "Cấp quyền ngay": "Grant permission now",
+    "Cấp quyền đọc Ảnh & Video trên máy": "Grant Photos & Videos access",
+    "Cần bật chế độ Nâng cao (Shizuku) để kích hoạt trên thiết bị này": "Requires Advanced Mode (Shizuku) to activate on this device",
+    "Cần cấp quyền ghi âm để hiển thị sóng nhạc trực tiếp": "Microphone permission is required for the live audio visualizer",
+    "Cần đăng nhập xác minh": "Verification login required",
+    "Cắt tiếng ù quạt/gió nền, lọc nhiễu FFT và làm sáng lời bài giảng hoặc cuộc họp.": "Cuts fan/wind hum, applies FFT noise reduction, and clarifies lecture or meeting speech.",
+    "Cắt xén": "Trim",
+    "Cổ điển": "Classic",
+    "Cổng": "Port",
+    "Cổng 5 số (vd: 39349)": "5-digit port (e.g. 39349)",
+    "Cổng hoặc mã ghép nối 6 số không hợp lệ.": "Invalid port or 6-digit pairing code.",
+    "Cổng kết nối không hợp lệ (1-65535).": "Invalid connection port (1-65535).",
+    "Cộng đồng": "Community",
+    "Cửa sổ thoại (VEM0)": "Vocal Window (VEM0)",
+    "Danh sách nhạc": "Playlist",
+    "Dán": "Paste",
+    "Dán link Douyin, TikTok, Bilibili, Facebook, YouTube, Instagram...": "Paste Douyin, TikTok, Bilibili, Facebook, YouTube, Instagram link...",
+    "Dán liên kết": "Paste link",
+    "Dán mã cấu hình bắt đầu bằng VXEQ1- để áp dụng ngay 10 dải tần, Preamp và cân bằng loa.": "Paste a preset code starting with VXEQ1- to immediately apply 10 EQ bands, Preamp, and speaker balance.",
+    "Dưới 30 tuổi": "Under 30",
+    "Dịch lại": "Retranslate",
+    "Dịch vụ Shizuku đang hoạt động": "Shizuku service is active",
+    "Dừng": "Stop",
+    "Dừng quét": "Stop sweep",
+    "EQ 7 băng tần": "7-Band EQ",
+    "EQ giọng 5 tầng": "5-Stage Vocal EQ",
+    "FFmpeg đang tách MP3 320kbps...": "FFmpeg extracting 320kbps MP3...",
+    "File đầu vào trống hoặc không hợp lệ": "Input file is empty or invalid",
+    "Ghim Widget ra màn hình chính": "Pin Widget to Home Screen",
+    "Ghép": "Pair",
+    "Ghép nối không dây": "Wireless Pairing",
+    "Ghép nối thành công! Đang kết nối...": "Paired! Connecting...",
+    "Ghép nối thất bại. Kiểm tra lại mã 6 số và cổng.": "Pairing failed. Check the 6-digit code and port.",
+    "Ghép nối thất bại. Vui lòng kiểm tra lại mã 6 số và cổng.": "Pairing failed. Please check the 6-digit code and port.",
+    "Ghép nối xong! Hãy tắt/bật lại Gỡ lỗi không dây 1 lần hoặc nhập 5 số cổng kết nối ở dưới.": "Paired! Toggle Wireless Debugging off and back on once, or enter the 5-digit connection port below.",
+    "Giao diện": "Interface",
+    "Giao diện (Sáng / Tối)": "Theme (Light / Dark)",
+    "Giảm dần 30s cuối rồi tự tạm dừng": "Fade out last 30s and pause",
+    "Giảm tạp âm nhẹ, thêm độ ấm trầm 120 Hz và chuẩn hóa độ lớn êm tai.": "Light noise reduction, subtle 120 Hz warmth, and smooth loudness normalization.",
+    "Giọng hát": "Vocals",
+    "Giọng hát (Vocal)": "Vocal",
+    "Giọng hát nổi bật": "Forward Vocals",
+    "Giọng hát sáng rõ": "Crisp Vocals",
+    "Giọng hát trong trẻo": "Clear Vocals",
+    "Giọng nói": "Speech",
+    "Giới hạn đỉnh (LMT0)": "Peak Limiter (LMT0)",
+    "Giữ app trong đa nhiệm để tránh mất tiếng": "Keep app in Recents to prevent audio drop",
+    "Giữ hiệu ứng khi đóng ứng dụng và sau khi mở lại máy": "Keep audio effects after closing the app or rebooting",
+    "Giữ nguyên chất lượng gốc (Lossless)": "Keep original quality (Lossless)",
+    "Giữ nguyên đáp tuyến gốc": "Keep flat response",
+    "Giữ nhấn vào bất kỳ ảnh hoặc video nào để chọn nhiều và xóa trực tiếp khỏi máy.": "Long-press any photo or video to multi-select and delete from your device.",
+    "Giữ tiếng trống chắc và giọng hát ấm, mở to ít rè.": "Keeps punchy drums and warm vocals with minimal distortion at high volume.",
+    "Giữ và kéo ngang thanh Dock để xem hiệu ứng giọt kính": "Hold and drag across the Dock to preview the liquid glass effect",
+    "Gu của tôi": "My Taste",
+    "Góp ý": "Feedback",
+    "Góp ý và báo lỗi": "Feedback & Bug Report",
+    "Gặp lỗi khi tải? Gửi báo lỗi ngay": "Download failed? Report this bug",
+    "Gốc": "Original",
+    "Gỡ lỗi USB": "USB Debugging",
+    "Gỡ lỗi không dây": "Wireless Debugging",
+    "Gửi": "Send",
+    "Gửi ngay": "Send now",
+    "Gửi nhật ký chẩn đoán ngay": "Send diagnostic logs now",
+    "Gửi thất bại, kiểm tra mạng rồi thử lại": "Send failed. Check your network and try again",
+    "Hiển thị và Giao diện": "Display & Appearance",
+    "Hiện Caption tùy chỉnh trên Dock": "Show Custom Caption on Dock",
+    "Hiện tạm chưa có quảng cáo khả dụng. Cảm ơn tấm lòng của bạn.": "No ads available right now. Thank you for your support.",
+    "Hiệu ứng âm thanh": "Sound Effects",
+    "Hoàn tác": "Undo",
+    "Hãng điện thoại": "Phone Brand",
+    "Hãy bật 'Cho phép từ nguồn này' để cài bản cập nhật Vexel": "Enable 'Allow from this source' to install the Vexel update",
+    "Hãy bật Wi-Fi và Gỡ lỗi không dây trước khi bấm Bắt đầu.": "Turn on Wi-Fi and Wireless Debugging before tapping Start.",
+    "Hãy chọn ít nhất 1 video trước": "Please select at least 1 video first",
+    "Hãy chọn ít nhất 1 ảnh!": "Please select at least 1 photo!",
+    "Hãy dán 1 hoặc nhiều link Douyin, TikTok, Bilibili": "Paste one or more Douyin, TikTok, or Bilibili links",
+    "Hình ảnh": "Images",
+    "Hướng dẫn": "Guide",
+    "Hướng dẫn bật Quyền truy cập thông báo": "How to enable Notification Access",
+    "Hướng dẫn bật Tự khởi chạy": "How to enable Autostart",
+    "Hướng dẫn cú pháp biến": "Variable Syntax Guide",
+    "Hẹn giờ tắt nhạc": "Sleep Timer",
+    "Hết thời gian chờ ghép nối.": "Pairing timed out.",
+    "Hệ thống và Tài khoản": "System & Accounts",
+    "Hỗ trợ MP3, M4A, WAV, AMR, MP4...": "Supports MP3, M4A, WAV, AMR, MP4...",
+    "Hủy": "Cancel",
+    "Hủy giờ": "Cancel timer",
+    "Hủy tải": "Cancel download",
+    "Khuôn caption (cú pháp biến)": "Caption template (variables)",
+    "Khuếch đại tổng (Preamp)": "Preamp Gain",
+    "Khác": "Other",
+    "Khóa dịch Gemini": "Gemini Translation Key",
+    "Không cập nhật được": "Update failed",
+    "Không dây": "Wireless",
+    "Không ghim được": "Failed to pin",
+    "Không gửi được bình luận lúc này": "Couldn't post comment right now",
+    "Không gửi được, kiểm tra lại mạng rồi thử lại.": "Failed to send. Check your network and try again.",
+    "Không hạn chế pin": "Unrestricted battery",
+    "Không khởi tạo được bộ tải video": "Failed to initialize video downloader",
+    "Không kết nối được máy chủ": "Couldn't connect to server",
+    "Không kết nối được máy chủ QC (kiểm tra mạng hoặc tắt DNS chặn quảng cáo).": "Couldn't reach ad server (check network or disable ad-blocking DNS).",
+    "Không kết nối được máy chủ, kiểm tra mạng rồi thử lại": "Couldn't connect to server. Check your network and try again",
+    "Không kết nối được máy chủ, đang hiển thị cấu hình sẵn có.": "Couldn't reach server; showing cached presets.",
+    "Không lấy được": "Couldn't fetch",
+    "Không lấy được dữ liệu từ link này. Thử mở Xác minh trình duyệt.": "Couldn't fetch data from this link. Try opening Browser Verification.",
+    "Không lấy được dữ liệu.": "Couldn't fetch data.",
+    "Không mở được tệp này trong Album": "Couldn't open this file in Gallery",
+    "Không thể ghi dữ liệu nhạc": "Couldn't write audio data",
+    "Không thể ghi dữ liệu vào MediaStore": "Couldn't write data to MediaStore",
+    "Không thể lưu nhạc vào Music/Vexel": "Couldn't save audio to Music/Vexel",
+    "Không thể mở quảng cáo lúc này.": "Couldn't load ad right now.",
+    "Không thể tải âm thanh từ liên kết này.": "Couldn't download audio from this link.",
+    "Không thể tải ảnh từ liên kết này.": "Couldn't download photos from this link.",
+    "Không tìm thấy luồng tải. Hãy mở Xác minh trình duyệt rồi thử lại.": "No download stream found. Open Browser Verification and try again.",
+    "Không tìm thấy đường dẫn media hợp lệ.": "No valid media URL found.",
+    "Không tìm thấy ứng dụng Album trên máy": "No Gallery app found on device",
+    "Không tải được tệp video": "Couldn't download video file",
+    "Không tải được tệp âm thanh": "Couldn't download audio file",
+    "Không tự phân tích được link này. Thử mở trong Vexel để xác minh.": "Couldn't parse this link automatically. Try opening it in Vexel to verify.",
+    "Không tự tìm thấy cổng. Bật Gỡ lỗi không dây hoặc nhập cổng 5 số.": "Port not found automatically. Enable Wireless Debugging or enter the 5-digit port.",
+    "Không tự tìm thấy cổng. Hãy mở Gỡ lỗi không dây hoặc nhập cổng 5 số.": "Port not found automatically. Open Wireless Debugging or enter the 5-digit port.",
+    "Không xóa được": "Couldn't delete",
+    "Không xóa được bình luận": "Couldn't delete comment",
+    "Không xử lý được định dạng file này": "Unsupported file format",
+    "Không đọc được file đã chọn": "Couldn't read selected file",
+    "Không đồng bộ được lượt thích": "Couldn't sync likes",
+    "Khử tạp âm, kích tiếng file nhạc & thu âm": "Denoise & boost music or voice recordings",
+    "Kiểm tra cập nhật": "Check for updates",
+    "Kiểm tra phản hồi": "Check replies",
+    "Kiểu điều hướng": "Navigation style",
+    "Kéo lên xuống từng cột để tinh chỉnh chính xác": "Drag each band up or down to fine-tune",
+    "Kéo thanh thông báo xuống, bấm Sửa ô nhanh rồi kéo ô Harman Kardon lên": "Pull down Quick Settings, tap Edit tiles, and drag Harman Kardon up",
+    "Kích âm lượng tối đa": "Max Volume Boost",
+    "Kết nối": "Connect",
+    "Kết nối gián đoạn — thử mở trong Vexel.": "Connection interrupted — try opening in Vexel.",
+    "Loa Phải": "Right Speaker",
+    "Loa Trái": "Left Speaker",
+    "Loa ngoài": "Speaker",
+    "Luôn hỏi": "Always ask",
+    "Làm lại": "Retake",
+    "Làm mới": "Refresh",
+    "Làm rõ giọng nói & Lọc ồn": "Clarify Speech & Denoise",
+    "Lưu": "Save",
+    "Lưu cấu hình EQ": "Save EQ Preset",
+    "Lưu mã QR": "Save QR Code",
+    "Lưu ngay": "Save now",
+    "Lưu ý: Cần đăng nhập tài khoản douyin để có thể quét trang cá nhân": "Note: Douyin login is required to scan profile pages",
+    "Lưu ý: Nếu bạn đăng Ảnh động lên TikTok, TikTok sẽ chỉ nhận 4s và Ảnh động có tỉ lệ khung hình 9:16.": "Note: TikTok only accepts 4s Live Photos in a 9:16 aspect ratio.",
+    "Lượt cuối: thích sôi động bùng nổ hay mộc mạc tự nhiên?": "Final round: explosive and lively or raw and natural?",
+    "Lật": "Flip",
+    "Lọc ồn & Ấm dày (Podcast / Nhạc)": "Denoise & Warmth (Podcast / Music)",
+    "Lọc ồn ghi âm": "Voice Denoiser",
+    "Lọc ồn và kích tiếng file ghi âm": "Denoise & boost voice recordings",
+    "Lực bass tối đa (gần mức gốc Mi 10S)": "Max bass punch (near stock Mi 10S)",
+    "Màu Gradient 1 (Trượt chọn màu)": "Gradient Color 1 (Slide to pick)",
+    "Màu Gradient 2 (Trượt chọn màu)": "Gradient Color 2 (Slide to pick)",
+    "Màu khung:": "Frame color:",
+    "Màu nhấn & Hình khối": "Accent Color & Shapes",
+    "Màu nhấn chủ đạo": "Primary Accent Color",
+    "Màu thủy tinh quang học (Trắng / Đen / Gradient)": "Optical Glass color (White / Black / Gradient)",
+    "Màu, bo góc, Dock": "Colors, corner radius, Dock",
+    "Máy có Root nhưng không khởi chạy được bộ xử lý âm thanh.": "Device is rooted, but failed to start the audio processor.",
+    "Mã 6 số": "6-digit code",
+    "Mã EQ không hợp lệ": "Invalid EQ code",
+    "Mã QR / Xem QC ›": "QR Code / Watch Ad ›",
+    "Mã QR ủng hộ Yiang": "Yiang Support QR Code",
+    "Mã QR, quảng cáo": "QR code, ads",
+    "Mã chưa hợp lệ, hãy kiểm tra lại chuỗi VXEQ1-...": "Invalid code. Please check the VXEQ1-... string.",
+    "Mã quản trị không hợp lệ": "Invalid Admin code",
+    "Mô tả chi tiết lỗi bạn gặp phải (có thể đính kèm tối đa 5 ảnh và 1 video dưới 50 MB).": "Describe the issue in detail (attach up to 5 photos and 1 video under 50 MB).",
+    "Mô tả chi tiết lỗi bạn gặp phải để cải thiện ứng dụng": "Describe the issue in detail to help improve the app",
+    "Mô tả ngắn (tùy chọn)": "Short description (optional)",
+    "Mặc định": "Default",
+    "Mọi chế độ": "All Modes",
+    "Mời Yiang một ly cà phê": "Buy Yiang a coffee",
+    "Mở": "Open",
+    "Mở Caption tùy chỉnh": "Enable Custom Caption",
+    "Mở Gỡ lỗi không dây, sau đó chọn Ghép nối thiết bị bằng mã ghép nối": "Open Wireless Debugging, then select Pair device with pairing code",
+    "Mở app": "Open app",
+    "Mở danh sách": "Open list",
+    "Mở khóa cài đặt bị hạn chế": "Unlock restricted settings",
+    "Mở mục Tự khởi chạy": "Open Autostart settings",
+    "Mở trong Vexel": "Open in Vexel",
+    "Mở trình duyệt để kéo thanh trượt hoặc đăng nhập Douyin": "Open browser to solve slider captcha or log in to Douyin",
+    "Mở ›": "Open ›",
+    "Mức lực trầm": "Bass Level",
+    "Nghe nhỏ tự bù ấm, mở lớn trên 72% tự hạ trầm chống rè.": "Adds warmth at low volume; trims bass above 72% to prevent distortion.",
+    "Nghe thử kết quả": "Preview result",
+    "Nghe thử tiếng trống nền: thích mạnh chắc hay gọn nhẹ?": "Listen to the kick drum: prefer deep and punchy or tight and light?",
+    "Nghe tiếng tí tách cao: thích sáng rõ hay êm dịu?": "Listen to the high percussive details: prefer crisp or smooth?",
+    "Người dùng": "User",
+    "Ngưỡng & Bù MBC0": "MBC0 Threshold & Makeup",
+    "Nhà phát triển": "Developer",
+    "Nhạc": "Music",
+    "Nhạc MP3": "MP3 Music",
+    "Nhạc mẫu": "Sample Tracks",
+    "Nhạc sôi động": "Upbeat",
+    "Nhấn giữ màn hình chính, chọn Tiện ích (Widget) rồi tìm Vexel Harman Kardon": "Long-press your Home Screen, choose Widgets, and find Vexel Harman Kardon",
+    "Nhập cổng và mã 6 số thủ công": "Enter port and 6-digit code manually",
+    "Nhập mã": "Enter code",
+    "Nhập mã Admin": "Enter Admin code",
+    "Nhập mã cấu hình EQ": "Enter EQ preset code",
+    "Nhập mã ghép nối": "Enter pairing code",
+    "Nhập mã ghép nối 6 số": "Enter 6-digit pairing code",
+    "Nhập mô tả chi tiết tại đây...": "Enter detailed description here...",
+    "Nhẹ ~1 MB": "Light ~1 MB",
+    "Nâng cao": "Advanced",
+    "Nâng đều âm lượng cho file ghi âm hoặc bản nhạc bị thu quá nhỏ mà không méo tiếng.": "Evenly boosts quiet recordings or tracks without clipping.",
+    "Nén 5 băng (MBC0)": "5-Band Compressor (MBC0)",
+    "Nén tổng phim (SBC0)": "Movie Master Compressor (SBC0)",
+    "Nên bật để tự kích lại sau khi khởi động lại máy": "Recommended to re-apply audio tuning after reboot",
+    "Nút Dán": "Paste Button",
+    "Nút Lịch sử": "History Button",
+    "Nút Mở (Xác minh)": "Open (Verify) Button",
+    "Nút Tải xuống ngay": "Download Now Button",
+    "Nút Xóa": "Clear Button",
+    "Nếu công tắc bị mờ (Cài đặt bị hạn chế), hãy bấm Mở khóa cài đặt bị hạn chế, chọn dấu 3 chấm ở góc trên bên phải rồi chọn Cho phép cài đặt bị hạn chế, sau đó quay lại gạt bật.": "If the toggle is grayed out (Restricted setting), tap Unlock restricted settings, tap the 3-dot menu at the top right, select Allow restricted settings, then come back and turn it on.",
+    "Nếu đóng ứng dụng bị mất chỉnh âm, hãy giữ Vexel trong đa nhiệm (không vuốt xóa) khi nghe nhạc hoặc xem phim. Lúc không dùng có thể đóng đi, khi cần chỉ mở lại Vexel rồi bấm phím Home ra ngoài. Nếu muốn vuốt xóa hẳn Vexel khỏi đa nhiệm mà vẫn giữ tiếng, hãy chuyển sang chế độ Nâng cao (Shizuku).": "If closing the app stops audio tuning, keep Vexel in Recents (don't swipe it away) while playing media. You can close it when idle and reopen + press Home when needed. To keep tuning even after swiping Vexel away, switch to Advanced Mode (Shizuku).",
+    "Nội dung Vexel": "Vexel Media",
+    "Nội dung vừa tải": "Recent Downloads",
+    "Pha âm 1 chạm:": "1-Tap Mix:",
+    "Phiên bản": "Version",
+    "Phát": "Play",
+    "Phát nhạc thử": "Play test track",
+    "Phát sóng rung tần số thấp 165 Hz trong 15 giây giúp rung nhẹ màng loa để đẩy hơi ẩm và bụi mịn. Nên úp loa xuống dưới và tăng âm lượng khoảng 80%.": "Plays a 165 Hz low-frequency tone for 15 seconds to vibrate moisture and fine dust out of the speaker. Place speaker facing down at ~80% volume.",
+    "Phát tần số này": "Play this frequency",
+    "Phát âm mẫu riêng từng loa để so sánh độ lớn loa trên và loa dưới, sau đó kéo thanh Cân bằng ngay bên dưới cho 2 bên đều nhau.": "Play a test tone on each speaker individually to compare top and bottom volume, then adjust the Balance slider below until both match.",
+    "Phòng thí nghiệm âm thanh": "Sound Lab",
+    "Phản hồi mới từ nhà phát triển": "New developer reply",
+    "Phản hồi từ nhà phát triển": "Developer Reply",
+    "Phản hồi từ nhà phát triển Vexel": "Vexel Developer Reply",
+    "Quay lại": "Back",
+    "Quyền Admin đang bật": "Admin mode enabled",
+    "Quyền truy cập thông báo": "Notification Access",
+    "Quét mã QR hoặc xem quảng cáo ngắn ủng hộ": "Scan QR code or watch a short ad to support",
+    "Quét tần số": "Frequency Sweep",
+    "Quét từng tần số để phát hiện dải nào khiến loa bị rè, sau đó vào EQ Chi tiết hạ nhẹ đúng cột tương ứng.": "Sweep across frequencies to spot where the speaker buzzes, then lower that matching band in Detailed EQ.",
+    "Quét tự động": "Auto sweep",
+    "Quảng cáo chưa sẵn sàng, thử bấm lại sau vài giây nhé!": "Ad isn't ready yet. Please try again in a few seconds!",
+    "Sai mã quản trị": "Wrong Admin code",
+    "Sao chép": "Copy",
+    "Shizuku tích hợp đang chạy (Shell đa luồng)": "Built-in Shizuku running (Multi-thread Shell)",
+    "Shizuku tích hợp đã sẵn sàng!": "Built-in Shizuku is ready!",
+    "Siêu cô đơn × Sao mình chưa nắm tay nhau": "Siêu cô đơn × Sao mình chưa nắm tay nhau",
+    "So sánh Cơ bản và Nâng cao": "Basic vs. Advanced Comparison",
+    "So sánh nhanh Cơ bản và Nâng cao": "Quick Basic vs. Advanced Comparison",
+    "So sánh độ dày ấm của nhạc cụ nền và tiếng bass trung.": "Compare the warmth of backing instruments and mid-bass body.",
+    "Sáng": "Light",
+    "Sáng rõ": "Bright & Clear",
+    "Sóng nhạc": "Audio Visualizer",
+    "Sóng nhạc: Bật": "Audio Visualizer: On",
+    "Sôi động": "Energetic",
+    "Sôi động & Sáng": "Energetic & Bright",
+    "Sôi động bùng nổ": "Explosive & Energetic",
+    "Sơn Tùng M-TP - Supercar Vanxi Remix": "Sơn Tùng M-TP - Supercar Vanxi Remix",
+    "Sửa tim": "Edit Likes",
+    "Tai nghe dây": "Wired Headphones",
+    "Thanh Dock nổi": "Floating Dock",
+    "Thanh bên": "Sidebar",
+    "Thanh thông báo và Widget": "Quick Settings & Widget",
+    "Thanh điều hướng Dock": "Dock Navigation",
+    "Thiên sáng & Lời": "Bright & Vocal",
+    "Thiên trầm": "Bass-Heavy",
+    "Thiết bị chưa Root.": "Device is not rooted.",
+    "Thiết bị chưa có quyền Root hoặc bạn đã từ chối.": "Device lacks Root access or permission was denied.",
+    "Thiết bị không hỗ trợ chọn thư mục hệ thống": "Device doesn't support system folder picker",
+    "Thiết bị này hạn chế đọc phổ âm thanh hệ thống": "This device restricts reading the system audio spectrum",
+    "Thu gọn": "Collapse",
+    "Thêm": "Add",
+    "Thêm video": "Add video",
+    "Thêm video (<50MB)": "Add video (<50MB)",
+    "Thêm ô lên thanh thông báo": "Add Quick Settings Tile",
+    "Thích": "Like",
+    "Thông báo khi nhà phát triển Vexel phản hồi góp ý của bạn": "Notify when the Vexel developer replies to your feedback",
+    "Thông minh": "Smart",
+    "Thông số DSP Mi 10S": "Mi 10S DSP Specs",
+    "Thông số quang học chi tiết": "Detailed Optical Settings",
+    "Thư mục lưu đầu ra": "Output Save Folder",
+    "Thư viện": "Library",
+    "Thư viện Vexel": "Vexel Library",
+    "Thư viện đang trống": "Library is empty",
+    "Thủy tinh quang học": "Optical Glass",
+    "Tinh chỉnh sâu": "Fine-Tune",
+    "Tiến trình tải ngầm": "Background Downloads",
+    "Tiến trình tải ngầm Vexel": "Vexel Background Download",
+    "Tiếng trầm chắc và sáng rõ cho loa kép.": "Tight bass and clear detail for dual speakers.",
+    "Tiện ích": "Tools",
+    "Toàn bộ": "All",
+    "Trang cá nhân": "Profile",
+    "Trang cá nhân Douyin": "Douyin Profile",
+    "Trang cá nhân TikTok": "TikTok Profile",
+    "Trái / Phải": "Left / Right",
+    "Tránh hệ thống tự tắt chỉnh âm khi khóa màn hình": "Prevent the system from stopping audio tuning when the screen locks",
+    "Trên 60 tuổi": "Over 60",
+    "Trước": "Previous",
+    "Trượt để chọn khung hình ảnh tĩnh bạn muốn lưu": "Slide to choose the still frame to save",
+    "Trượt để chọn đoạn clip Ảnh động bạn muốn chụp": "Slide to select the Live Photo clip to capture",
+    "Trả loa về âm thanh gốc sau khi tạm dừng nhạc": "Restore stock speaker sound when playback pauses",
+    "Trầm sâu êm tai": "Smooth Deep Bass",
+    "Trầm sâu ấm áp": "Warm Deep Bass",
+    "Trầm tối đa": "Max Bass",
+    "Trầm ấm": "Warm Bass",
+    "Trầm ấm & Vocal": "Warm Bass & Vocal",
+    "Trắc nghiệm 5 vòng A/B tạo EQ hợp tai": "5-round A/B test to tailor EQ to your ears",
+    "Trắng": "White",
+    "Trống căng rõ lời": "Punchy Drums & Clear Vocals",
+    "Tài khoản Douyin": "Douyin Account",
+    "Tách MP3 320k": "Extract 320k MP3",
+    "Tán sắc quang phổ RGB": "RGB Spectrum Dispersion",
+    "Tên cấu hình (vd: Bass gọn rõ lời)": "Preset name (e.g. Tight Bass Clear Vocals)",
+    "Tên hiển thị (tùy chọn)": "Display name (optional)",
+    "Tìm Vexel và bật Tự khởi chạy": "Find Vexel and enable Autostart",
+    "Tìm Vexel và gạt bật": "Find Vexel and toggle it on",
+    "Tìm gu âm thanh": "Find Your Sound",
+    "Tìm theo hãng hoặc tên cấu hình...": "Search by brand or preset name...",
+    "Tìm và bật mục Vexel Giữ chỉnh âm Harman": "Find and enable Vexel Keep Harman Audio",
+    "Tùy chỉnh âm thanh": "Audio Tuning",
+    "Tùy chọn nhà phát triển": "Developer Options",
+    "Tăng nhẹ trầm sâu và độ rõ lời thoại.": "Slightly boosts sub-bass and dialogue clarity.",
+    "Tăng trầm tối đa": "Max Bass Boost",
+    "Tạm dừng": "Pause",
+    "Tạo caption mới": "New Caption",
+    "Tải chất lượng cao nhất": "Download highest quality",
+    "Tải chất lượng cao nhất (4K / Gốc)": "Download highest quality (4K / Original)",
+    "Tải gần đây": "Recent Downloads",
+    "Tải lại": "Redownload",
+    "Tải ngầm khi chia sẻ video": "Background download on share",
+    "Tải thêm bài đăng": "Load more posts",
+    "Tải thất bại. Vui lòng kiểm tra kết nối mạng và thử lại.": "Download failed. Please check your network and try again.",
+    "Tải video": "Download video",
+    "Tải và cài đặt": "Download & install",
+    "Tải về": "Download",
+    "Tải xuống Vexel": "Vexel Downloader",
+    "Tải xuống hoàn tất": "Download complete",
+    "Tải xuống ngay": "Download now",
+    "Tất cả": "All",
+    "Tất cả hãng": "All Brands",
+    "Tập trung giọng hát tự nhiên, mở loa lớn không chói.": "Natural vocal focus without harshness at high volume.",
+    "Tắt": "Off",
+    "Tắt Admin": "Disable Admin",
+    "Tắt luôn Harman khi hết giờ": "Turn off Harman when timer ends",
+    "Tắt viền": "No border",
+    "Tốc độ": "Speed",
+    "Tối": "Dark",
+    "Tối đa 5 ảnh.": "Maximum 5 photos.",
+    "Tối ưu theo độ tuổi": "Age-Based Tuning",
+    "Tự bật khi khởi động lại máy": "Auto-enable on reboot",
+    "Tự cân bằng": "Auto-balance",
+    "Tự cân bằng theo âm lượng": "Volume-Adaptive Balance",
+    "Tự khởi chạy (Xiaomi, Vivo, OPPO)": "Autostart (Xiaomi, Vivo, OPPO)",
+    "Tự kích lại chỉnh âm sau khi mở máy khi đã bật Quyền thông báo và Tự khởi chạy.": "Automatically resumes audio tuning after reboot when Notification Access and Autostart are enabled.",
+    "Tự mở rộng các mẫu trong series": "Auto-expand series templates",
+    "Tự nhận diện Nhạc, Video hoặc Giọng nói theo ứng dụng đang phát.": "Automatically detects Music, Video, or Speech based on the active app.",
+    "Tự nhận diện link clipboard": "Auto-detect clipboard links",
+    "Tự đổi cấu hình theo thiết bị": "Auto-switch preset by device",
+    "Tự động": "Auto",
+    "Tự động ghi lại hoạt động âm thanh khi bạn chuyển bài. Ngay sau khi chuyển bài bị mất chỉnh âm, hãy bấm nút bên dưới để gửi toàn bộ nhật ký về cho nhà phát triển.": "Automatically logs audio activity on track changes. If tuning drops right after skipping a track, tap below to send logs to the developer.",
+    "Tự động kiểm tra": "Auto check",
+    "Tự động theo hệ thống": "Follow system",
+    "Tự động và hệ thống": "Automation & System",
+    "Vexel - Tải hàng loạt xong": "Vexel - Batch download complete",
+    "Vexel - Tải nhạc xong": "Vexel - Audio download complete",
+    "Vexel - Tải video xong": "Vexel - Video download complete",
+    "Vexel - Tải xong": "Vexel - Download complete",
+    "Vexel - Đang tải nền": "Vexel - Background download",
+    "Vexel - Đang xử lý": "Vexel - Processing",
+    "Vexel Chỉnh âm Harman Kardon": "Vexel Harman Kardon Audio",
+    "Vexel Giữ chỉnh âm Harman": "Vexel Keep Harman Audio",
+    "Vexel Shizuku - Đang tìm dịch vụ ghép nối": "Vexel Shizuku - Searching for pairing service",
+    "Vexel Shizuku tích hợp": "Vexel Built-in Shizuku",
+    "Vexel đang tải ngầm...": "Vexel downloading in background...",
+    "Vexel • Lỗi tải": "Vexel • Download error",
+    "Vexel • Lỗi tải ngầm": "Vexel • Background download error",
+    "Vexel • Tải hoàn tất!": "Vexel • Download complete!",
+    "Vexel • Tải nhanh": "Vexel • Quick Download",
+    "Vexel • Tải thất bại": "Vexel • Download failed",
+    "Vexel • Tải xong!": "Vexel • Download complete!",
+    "Vexel • Đang tải ngầm": "Vexel • Downloading in background",
+    "Video này đã được tải trước đó. Chọn chất lượng bên dưới để tải lại.": "This video was downloaded earlier. Select quality below to download again.",
+    "Video vượt quá 50 MB, vui lòng chọn video dưới 50 MB.": "Video exceeds 50 MB. Please choose a video under 50 MB.",
+    "Viết bình luận...": "Write a comment...",
+    "Vocal nổi": "Vocal Boost",
+    "Vui lòng đợi trong giây lát": "Please wait a moment",
+    "Vuốt để chọn ảnh bìa": "Swipe to choose cover frame",
+    "Ví dụ: Nhạc chill đêm": "e.g. Late Night Chill",
+    "Vòng 1/5: Lực trầm sâu": "Round 1/5: Sub-Bass Depth",
+    "Vòng 2/5: Độ ấm thân tiếng": "Round 2/5: Mid-Bass Warmth",
+    "Vòng 3/5: Độ nổi giọng hát": "Round 3/5: Vocal Presence",
+    "Vòng 4/5: Độ sáng và chi tiết": "Round 4/5: Brightness & Detail",
+    "Vòng 5/5: Phong cách tổng thể": "Round 5/5: Overall Style",
+    "Về tâm": "Center",
+    "Vệ sinh & test loa": "Speaker Clean & Test",
+    "Vừa xong": "Just now",
+    "Xem phim sáng rõ": "Clear Cinema",
+    "Xem quảng cáo ủng hộ (Miễn phí)": "Watch ad to support (Free)",
+    "Xem trước hiệu ứng thủy tinh (chạm hoặc vuốt)": "Preview optical glass effect (tap or swipe)",
+    "Xem tất cả": "See all",
+    "Xuất": "Export",
+    "Xuất mã": "Export code",
+    "Xuất thất bại — thử lại với video MP4 chuẩn.": "Export failed — try again with a standard MP4 video.",
+    "Xác minh": "Verify",
+    "Xác nhận": "Confirm",
+    "Xác thực Admin": "Admin Authentication",
+    "Xóa": "Delete",
+    "Xóa bài": "Delete post",
+    "Xóa bài đăng?": "Delete post?",
+    "Xóa bình luận": "Delete comment",
+    "Xóa cấu hình EQ?": "Delete EQ preset?",
+    "Xóa khỏi máy": "Delete from device",
+    "Xóa preset": "Delete preset",
+    "Xóa tất cả": "Delete all",
+    "Xóa video hiện tại khỏi danh sách chỉnh sửa": "Remove current video from edit list",
+    "Xóa đã chọn": "Delete selected",
+    "Xử lý thành công": "Processed successfully",
+    "Xử lý thất bại": "Processing failed",
+    "Xử lý và lưu file mới": "Process & save new file",
+    "Yêu thích": "Favorites",
+    "\nĐính kèm: 1 video": "\nAttached: 1 video",
+    "{brand_tag} : Hashtag hãng (#iphone)\n": "{brand_tag} : Brand hashtag (#iphone)\n",
+    "{brand} : Tên hãng (iPhone, Samsung, Vivo, Xiaomi)\n": "{brand} : Brand name (iPhone, Samsung, Vivo, Xiaomi)\n",
+    "{model_tags} : Chuỗi hashtag từng dòng máy\n": "{model_tags} : Per-model hashtags\n",
+    "{models} : Danh sách dòng máy (cách nhau dấu phẩy)\n": "{models} : Comma-separated model list\n",
+    "{raw} : Giữ nguyên tiêu đề gốc": "{raw} : Keep original title",
+    "{brand} : Tên hãng (iPhone, Samsung, Vivo, Xiaomi)\n{models} : Danh sách dòng máy (cách nhau dấu phẩy)\n{brand_tag} : Hashtag hãng (#iphone)\n{model_tags} : Chuỗi hashtag từng dòng máy\n{raw} : Giữ nguyên tiêu đề gốc": "{brand} : Brand name (iPhone, Samsung, Vivo, Xiaomi)\n{models} : Comma-separated model list\n{brand_tag} : Brand hashtag (#iphone)\n{model_tags} : Per-model hashtags\n{raw} : Keep original title",
+    "Áp dụng": "Apply",
+    "Áp dụng & Lưu": "Apply & Save",
+    "Áp dụng Thủy tinh quang học cho từng nút": "Apply Optical Glass to individual buttons",
+    "Âm gốc": "Original Audio",
+    "Âm lượng": "Volume",
+    "Âm sáng (Treble)": "Treble",
+    "Âm thanh A": "Audio A",
+    "Âm thanh B": "Audio B",
+    "Âm trầm (Bass)": "Bass",
+    "Ô Harman Kardon đã có sẵn trên thanh thông báo": "Harman Kardon tile is already in Quick Settings",
+    "×": "×",
+    "Đang bật": "On",
+    "Đang chuẩn bị gửi...": "Preparing to send...",
+    "Đang chuẩn bị tải video...": "Preparing video download...",
+    "Đang chuẩn bị tải âm thanh...": "Preparing audio download...",
+    "Đang chuẩn bị video...": "Preparing video...",
+    "Đang chạy": "Running",
+    "Đang chạy quyền Root": "Running with Root",
+    "Đang chạy trực tiếp qua Root (uid=0)": "Running directly via Root (uid=0)",
+    "Đang dò cổng ghép nối không dây...": "Scanning for wireless pairing port...",
+    "Đang dùng": "In use",
+    "Đang ghép hình + tiếng không nén...": "Muxing lossless video + audio...",
+    "Đang giảm nhỏ âm lượng từ từ...": "Fading volume out...",
+    "Đang gửi nội dung góp ý...": "Sending feedback...",
+    "Đang gửi...": "Sending...",
+    "Đang kiểm tra bản cập nhật mới...": "Checking for updates...",
+    "Đang kiểm tra...": "Checking...",
+    "Đang kết nối máy chủ cập nhật...": "Connecting to update server...",
+    "Đang kết nối máy chủ...": "Connecting to server...",
+    "Đang làm mới Gỡ lỗi không dây...": "Refreshing Wireless Debugging...",
+    "Đang lọc ồn và chuẩn hóa...": "Denoising & normalizing...",
+    "Đang nghe": "Listening",
+    "Đang phân tích liên kết...": "Analyzing link...",
+    "Đang quét danh sách video Douyin...": "Scanning Douyin video list...",
+    "Đang trích xuất âm thanh nhẹ (128kbps)...": "Extracting light audio (128kbps)...",
+    "Đang trích xuất ảnh bìa...": "Extracting cover frame...",
+    "Đang tải ngầm nhạc nền MP3...": "Downloading MP3 audio in background...",
+    "Đang tải nhạc nền nhẹ...": "Downloading light BGM...",
+    "Đang tải quảng cáo ủng hộ, vui lòng chờ 2 đến 3 giây...": "Loading support ad, please wait 2–3 seconds...",
+    "Đang tải song song 3 luồng tốc độ cao...": "Downloading via 3 high-speed streams...",
+    "Đang tải thêm bài đăng...": "Loading more posts...",
+    "Đang tải video": "Downloading video",
+    "Đang tải video chất lượng cao...": "Downloading high-quality video...",
+    "Đang tải âm thanh": "Downloading audio",
+    "Đang tải âm thanh gốc...": "Downloading original audio...",
+    "Đang tải âm thanh...": "Downloading audio...",
+    "Đang tải...": "Loading...",
+    "Đang tắt": "Off",
+    "Đang tắt (Âm gốc)": "Off (Original Audio)",
+    "Đang tự dò cổng Gỡ lỗi không dây...": "Auto-detecting Wireless Debugging port...",
+    "Đang xuất...": "Exporting...",
+    "Đang xử lý & cắt đoạn video...": "Processing & trimming video...",
+    "Đang xử lý video...": "Processing video...",
+    "Đang xử lý...": "Processing...",
+    "Đang đo...": "Measuring...",
+    "Đang đóng gói Ảnh động chuẩn máy...": "Packaging device-native Live Photo...",
+    "Đang đếm ngược": "Counting down",
+    "Đang đọc video gốc...": "Reading source video...",
+    "Đen": "Black",
+    "Đi tới mục cần bật": "Go to setting",
+    "Điều hướng & Bố cục": "Navigation & Layout",
+    "Điện tử": "Electronic",
+    "Đã bật quyền Admin": "Admin mode enabled",
+    "Đã bật thông báo ghép nối. Bật Gỡ lỗi không dây rồi chọn Ghép nối bằng mã và nhập 6 số lên thông báo.": "Pairing notification enabled. Turn on Wireless Debugging, choose Pair with code, and enter the 6-digit code in the notification.",
+    "Đã bỏ ghim": "Unpinned",
+    "Đã chia sẻ lên cộng đồng": "Shared to Community",
+    "Đã cấu hình": "Configured",
+    "Đã dừng": "Stopped",
+    "Đã dừng dịch vụ Shizuku": "Shizuku service stopped",
+    "Đã ghim bài": "Post pinned",
+    "Đã ghép nối và kích hoạt Shizuku tích hợp thành công!": "Paired and activated built-in Shizuku!",
+    "Đã ghép nối, bấm Bắt đầu để kích hoạt": "Paired; tap Start to activate",
+    "Đã gửi góp ý, cảm ơn bạn!": "Feedback sent, thank you!",
+    "Đã gửi nội dung...": "Content sent...",
+    "Đã gửi xong!": "Sent!",
+    "Đã hiểu": "Got it",
+    "Đã hoàn tất phân tích gu nghe của bạn": "Finished analyzing your sound profile",
+    "Đã hủy tải xuống.": "Download canceled.",
+    "Đã hủy xóa tệp.": "File deletion canceled.",
+    "Đã kiểm tra lại": "Rechecked",
+    "Đã kích hoạt Shizuku thành công!": "Shizuku activated!",
+    "Đã kích hoạt Shizuku tích hợp!": "Built-in Shizuku activated!",
+    "Đã kích hoạt trực tiếp qua Root!": "Activated directly via Root!",
+    "Đã kết nối": "Connected",
+    "Đã lưu mã QR vào DCIM/Vexel!": "Saved QR code to DCIM/Vexel!",
+    "Đã sao chép & lưu vào Thư viện!": "Copied & saved to Library!",
+    "Đã sao chép bản dịch!": "Translation copied!",
+    "Đã sao chép caption!": "Caption copied!",
+    "Đã sao chép tiêu đề!": "Title copied!",
+    "Đã thêm ô Harman Kardon lên thanh thông báo": "Added Harman Kardon tile to Quick Settings",
+    "Đã tùy chỉnh": "Customized",
+    "Đã tải %.1f MB...": "Downloaded %.1f MB...",
+    "Đã tắt": "Off",
+    "Đã tắt chỉnh âm, đang phát âm thanh gốc": "Audio tuning off; playing original sound",
+    "Đã tắt quyền Admin": "Admin mode disabled",
+    "Đã xóa bài đăng": "Post deleted",
+    "Đã xóa vĩnh viễn tệp khỏi máy!": "File permanently deleted from device!",
+    "Đã xảy ra lỗi khi tải.": "An error occurred while downloading.",
+    "Đã xử lý xong (lưu tạm trong ứng dụng)": "Processed (saved temporarily in app)",
+    "Đã áp dụng cấu hình EQ từ mã chia sẻ": "Applied EQ preset from share code",
+    "Đã áp dụng và lưu \"Gu của tôi\"": "Applied and saved \"My Taste\"",
+    "Đã đồng bộ cookie trình duyệt!": "Browser cookies synced!",
+    "Đóng": "Close",
+    "Đăng ngay": "Post now",
+    "Đăng nhập": "Log in",
+    "Đăng nhập xác minh": "Verification Login",
+    "Đăng nhập xác minh Douyin": "Douyin Verification Login",
+    "Đẩy nước": "Water Eject",
+    "Đẩy nước 165 Hz, test Trái/Phải, quét rè": "165 Hz water eject, L/R test, buzz sweep",
+    "Đặt lại": "Reset",
+    "Đặt lại 0 dB": "Reset 0 dB",
+    "Đặt tên ngắn cho cấu hình 10 dải tần và Preamp hiện tại để chọn nhanh về sau.": "Give your current 10-band EQ and Preamp setup a short name for quick access later.",
+    "Đặt ảnh bìa": "Set cover",
+    "Để sau": "Later",
+    "Để trống để dùng dịch miễn phí": "Leave blank for free translation",
+    "Định dạng hệ thống": "System format",
+    "Định dạng mặc định": "Default format",
+    "Đồng quê": "Country",
+    "Đổi file": "Change file",
+    "Đổi kiểu xem": "Switch view",
+    "Đổi video (1/1)": "Change video (1/1)",
+    "Độ bo góc thẻ & nút": "Card & button corner radius",
+    "Độ bóng viền gương (Specular)": "Specular Edge Gloss",
+    "Độ dài": "Duration",
+    "Độ dài ảnh động": "Live Photo duration",
+    "Độ dày viền thẻ": "Card border thickness",
+    "Độ khúc xạ viền": "Edge Refraction",
+    "Độ mờ nền (Blur)": "Background Blur",
+    "Độ phân giải cao nhất tùy thuộc vào bài đăng (tối đa 4K)": "Highest available resolution per post (up to 4K)",
+    "Độ phân giải xuất": "Export resolution",
+    "Độ sáng nền kính (Từ tối đến sáng)": "Glass Brightness (Dark to Light)",
+    "Độ đậm nhạt màu kính Gradient": "Gradient Glass Intensity",
+    "Độ đục kính": "Glass Opacity",
+    "Động cơ gốc": "Native Engine",
+    "Ưu tiên cắt gốc không nén": "Prefer lossless trim",
+    "ẢNH": "PHOTOS",
+    "Ảnh": "Photos",
+    "Ảnh bìa": "Cover",
+    "Ảnh tĩnh": "Static",
+    "Ảnh động": "Live Photos",
+    "Ảnh động Vivo": "Vivo Live Photo",
+    "Ảnh động Xiaomi": "Xiaomi Live Photo",
+    "Ảnh động và Tải xuống": "Live Photos & Downloads",
+    "ảnh": "photos",
+    "Ấm áp": "Warm",
+    "Ẩn nhập mã ghép nối thủ công": "Hide manual pairing input",
+    "Ốp lưng gọn": "Compact Case",
+    "Ốp lưng iPhone 17 Pro Max": "iPhone 17 Pro Max Case",
+    "Ốp lưng quốc tế": "International Case",
+    "Ốp lưng {models} {brand_tag} {model_tags}": "Case {models} {brand_tag} {model_tags}",
+    "Ốp lưng {models} {model_tags} #phonecase #frostedphonecase #premiumphonecase": "Case {models} {model_tags} #phonecase #frostedphonecase #premiumphonecase",
+    "Ủng hộ": "Support",
+    "Ủng hộ Yiang": "Support Yiang",
+    "Ủng hộ Yiang một ly cà phê": "Buy Yiang a coffee",
+    "♪ Chỉ tải nhạc nền MP3": "♪ Download MP3 audio only",
+    "⚠️ Đã tải trước đó — Bấm chọn bên dưới để tải lại": "⚠️ Already downloaded — Tap below to redownload",
+    "Ngôn ngữ": "Language",
+    "Theo ngôn ngữ máy": "Follow system language"
+  },
+  "patterns": [
+    [
+      "^Đang bật (.+)$",
+      "Active: $1"
+    ],
+    [
+      "^Biểu đồ · (.+)$",
+      "Chart · $1"
+    ],
+    [
+      "^Cấu hình chuẩn (.+)$",
+      "Default preset: $1"
+    ],
+    [
+      "^(\\d+) phút$",
+      "$1 min"
+    ],
+    [
+      "^(\\d+) giờ$",
+      "$1 hr"
+    ],
+    [
+      "^(\\d+) ngày$",
+      "$1 d"
+    ],
+    [
+      "^(\\d+) giây$",
+      "$1s"
+    ],
+    [
+      "^(\\d+) Ảnh động \\((.+)\\)$",
+      "$1 Live Photos ($2)"
+    ],
+    [
+      "^(\\d+) ảnh$",
+      "$1 photos"
+    ],
+    [
+      "^(\\d+) video, (\\d+) ảnh$",
+      "$1 videos, $2 photos"
+    ],
+    [
+      "^(\\d+) bài đăng, chạm vào video để tải$",
+      "$1 posts — tap a video to download"
+    ],
+    [
+      "^Lưới \\((\\d+)\\)$",
+      "Grid ($1)"
+    ],
+    [
+      "^Lịch sử tải xuống \\((\\d+)\\)$",
+      "Download History ($1)"
+    ],
+    [
+      "^ẢNH \\((\\d+)\\)$",
+      "PHOTOS ($1)"
+    ],
+    [
+      "^Chọn Ảnh động \\((\\d+)/(\\d+)\\)$",
+      "Select Live Photos ($1/$2)"
+    ],
+    [
+      "^Chọn Ảnh động để tải \\((\\d+)/(\\d+)\\)$",
+      "Select Live Photos to download ($1/$2)"
+    ],
+    [
+      "^Chọn ảnh \\((\\d+)/(\\d+)\\)$",
+      "Select photos ($1/$2)"
+    ],
+    [
+      "^Chọn ảnh để tải \\((\\d+)/(\\d+)\\)$",
+      "Select photos to download ($1/$2)"
+    ],
+    [
+      "^Thêm ảnh \\((\\d+)/5\\)$",
+      "Add photos ($1/5)"
+    ],
+    [
+      "^Đang chọn \\((\\d+)\\)$",
+      "Selected ($1)"
+    ],
+    [
+      "^Đã chọn (\\d+)/(\\d+)$",
+      "Selected $1/$2"
+    ],
+    [
+      "^Dịch vụ Shizuku đang hoạt động \\(cổng (\\d+)\\)$",
+      "Shizuku service active (port $1)"
+    ],
+    [
+      "^Đang ghép nối cổng (\\d+)\\.\\.\\.$",
+      "Pairing port $1..."
+    ],
+    [
+      "^Đang kết nối trực tiếp cổng (\\d+)\\.\\.\\.$",
+      "Connecting directly to port $1..."
+    ],
+    [
+      "^Đã kết nối trực tiếp cổng (\\d+) thành công!$",
+      "Connected directly to port $1!"
+    ],
+    [
+      "^Đã tìm thấy cổng (\\d+)\\. Nhập mã ghép nối 6 số$",
+      "Found port $1. Enter 6-digit pairing code"
+    ],
+    [
+      "^Đã tìm thấy cổng ghép nối (\\d+)\\. Nhập mã ghép nối 6 số trên thông báo\\.$",
+      "Found pairing port $1. Enter the 6-digit code in the notification."
+    ],
+    [
+      "^Đã tìm thấy dịch vụ ghép nối \\(Cổng (\\d+)\\)$",
+      "Found pairing service (Port $1)"
+    ],
+    [
+      "^Không kết nối được cổng (\\d+)\\. Vui lòng kiểm tra lại 5 số cổng trên màn hình Gỡ lỗi không dây\\.$",
+      "Couldn't connect to port $1. Check the 5-digit port on the Wireless Debugging screen."
+    ],
+    [
+      "^Không kết nối được cổng (\\d+)$",
+      "Couldn't connect to port $1"
+    ],
+    [
+      "^Lỗi kết nối cổng (\\d+): (.+)$",
+      "Port $1 connection error: $2"
+    ],
+    [
+      "^Chưa kết nối được \\((.+)\\)$",
+      "Not connected ($1)"
+    ],
+    [
+      "^Lỗi ghép nối: (.+)$",
+      "Pairing error: $1"
+    ],
+    [
+      "^Lỗi kết nối: (.+)$",
+      "Connection error: $1"
+    ],
+    [
+      "^Chế độ: (.+) · Hãng: (.+)$",
+      "Mode: $1 · Brand: $2"
+    ],
+    [
+      "^Chỉnh số tim · (.+)$",
+      "Edit Likes · $1"
+    ],
+    [
+      "^Còn (\\d{1,2}:\\d{2}(?::\\d{2})?)$",
+      "$1 left"
+    ],
+    [
+      "^Còn (.+)$",
+      "$1 left"
+    ],
+    [
+      "^Cấu hình \\\"(.+)\\\" sẽ bị xóa khỏi danh sách chọn nhanh\\.$",
+      "Preset \"$1\" will be removed from your quick list."
+    ],
+    [
+      "^Dừng phát \\(còn (\\d+)s\\)$",
+      "Stop ($1s left)"
+    ],
+    [
+      "^Gu phù hợp: (.+)$",
+      "Best match: $1"
+    ],
+    [
+      "^Gần cột EQ: (.+)$",
+      "Nearest EQ band: $1"
+    ],
+    [
+      "^Mã hỗ trợ: (.+)$",
+      "Support ID: $1"
+    ],
+    [
+      "^Mã hợp lệ: Preamp (.+), (.+)$",
+      "Valid code: Preamp $1, $2"
+    ],
+    [
+      "^Nhớ riêng chế độ cho loa ngoài, tai nghe và Bluetooth \\(đang dùng: (.+)\\)\\.$",
+      "Remembers separate modes for speaker, wired, and Bluetooth (active: $1)."
+    ],
+    [
+      "^Trái \\+([\\d.]+) dB$",
+      "Left +$1 dB"
+    ],
+    [
+      "^Phải \\+([\\d.]+) dB$",
+      "Right +$1 dB"
+    ],
+    [
+      "^Tùy chỉnh EQ · (.+)$",
+      "Custom EQ · $1"
+    ],
+    [
+      "^Tự động: (.+)$",
+      "Auto: $1"
+    ],
+    [
+      "^Âm lượng (\\d+)%: nên hạ dưới 70% để tránh rè loa\\.$",
+      "Volume $1%: keep under 70% to avoid speaker distortion."
+    ],
+    [
+      "^Đang chạy ngầm: (.+)$",
+      "Running in background: $1"
+    ],
+    [
+      "^Đang tùy chỉnh \\((.+)\\)$",
+      "Customizing ($1)"
+    ],
+    [
+      "^Đang áp dụng: (.+)$",
+      "Applying: $1"
+    ],
+    [
+      "^Đã bật (.+)$",
+      "Enabled $1"
+    ],
+    [
+      "^Đã tắt (.+)$",
+      "Disabled $1"
+    ],
+    [
+      "^Đã lưu cấu hình \\\"(.+)\\\"$",
+      "Saved preset \"$1\""
+    ],
+    [
+      "^Đã áp dụng \\\"(.+)\\\" \\((.+)\\)$",
+      "Applied \"$1\" ($2)"
+    ],
+    [
+      "^Xóa \\\"(.+)\\\" khỏi cộng đồng\\.$",
+      "Delete \"$1\" from Community."
+    ],
+    [
+      "^Bạn đang dùng phiên bản mới nhất \\(Vexel (.+)\\)!(.*)$",
+      "You're on the latest version (Vexel $1)!$2"
+    ],
+    [
+      "^Bạn đã xem đủ (\\d+) lượt hôm nay rồi, cảm ơn tấm lòng của bạn\\.$",
+      "You've reached today's $1-view limit. Thank you for your support!"
+    ],
+    [
+      "^Bạn đã ủng hộ Yiang (\\d+) lượt$",
+      "You've supported Yiang $1 times"
+    ],
+    [
+      "^Đã tải ([\\d.]+) MB\\.\\.\\.$",
+      "Downloaded $1 MB..."
+    ],
+    [
+      "^Không dừng được: (.+)$",
+      "Couldn't stop: $1"
+    ],
+    [
+      "^Không mở được trình cài đặt: (.+)$",
+      "Couldn't open installer: $1"
+    ],
+    [
+      "^Không phát được file: (.+)$",
+      "Couldn't play file: $1"
+    ],
+    [
+      "^Không phát được nhạc thử: (.+)$",
+      "Couldn't play test track: $1"
+    ],
+    [
+      "^Không phát được quảng cáo \\((.+)\\)$",
+      "Couldn't play ad ($1)"
+    ],
+    [
+      "^Không thể tạo mục MediaStore trong (.+)$",
+      "Couldn't create MediaStore entry in $1"
+    ],
+    [
+      "^Không thể yêu cầu xóa tệp: (.+)$",
+      "Couldn't request file deletion: $1"
+    ],
+    [
+      "^Không tải được luồng video \\((.+)\\)$",
+      "Couldn't load video stream ($1)"
+    ],
+    [
+      "^Không tải được luồng video$",
+      "Couldn't load video stream"
+    ],
+    [
+      "^FFmpeg lỗi mã (.+)$",
+      "FFmpeg error code $1"
+    ],
+    [
+      "^Lỗi phát quảng cáo \\((.+)\\)$",
+      "Ad playback error ($1)"
+    ],
+    [
+      "^Lỗi tải quảng cáo: (.+)$",
+      "Ad load error: $1"
+    ],
+    [
+      "^Lỗi tải: (.+)$",
+      "Download error: $1"
+    ],
+    [
+      "^Lỗi xử lý: (.+)$",
+      "Processing error: $1"
+    ],
+    [
+      "^Máy chủ chưa sẵn sàng \\(HTTP (\\d+)\\)$",
+      "Server not ready (HTTP $1)"
+    ],
+    [
+      "^Thử lại: (.+)$",
+      "Retry: $1"
+    ],
+    [
+      "^Video báo lỗi · (.+)$",
+      "Bug report video · $1"
+    ],
+    [
+      "^\\nĐính kèm: (\\d+) ảnh$",
+      "\nAttached: $1 photos"
+    ],
+    [
+      "^Đang gửi ảnh (\\d+)/(\\d+) \\((\\d+)%\\)$",
+      "Uploading photo $1/$2 ($3%)"
+    ],
+    [
+      "^Đang gửi ảnh (\\d+)/(\\d+)\\.\\.\\.$",
+      "Uploading photo $1/$2..."
+    ],
+    [
+      "^Đang tải video (\\d+)% \\((.+)\\)$",
+      "Uploading video $1% ($2)"
+    ],
+    [
+      "^Đang tải video (\\d+)%$",
+      "Uploading video $1%"
+    ],
+    [
+      "^Đã gửi nhật ký chẩn đoán thành công \\((.+)\\)$",
+      "Diagnostic logs sent ($1)"
+    ],
+    [
+      "^Đã đính kèm 1 video \\((.+)\\)$",
+      "1 video attached ($1)"
+    ],
+    [
+      "^Đã đính kèm 1 video$",
+      "1 video attached"
+    ],
+    [
+      "^Ảnh (\\d+)/(\\d+) · (.+)$",
+      "Photo $1/$2 · $3"
+    ],
+    [
+      "^Ảnh (\\d+)$",
+      "Photo $1"
+    ],
+    [
+      "^↩️ Trả lời máy (.+)$",
+      "↩️ Reply to device $1"
+    ],
+    [
+      "^↻ Thử lại (\\d+) mục lỗi$",
+      "↻ Retry $1 failed items"
+    ],
+    [
+      "^Thời lượng sau chỉnh: (.+)$",
+      "Edited duration: $1"
+    ],
+    [
+      "^Tốc độ: (.+)$",
+      "Speed: $1"
+    ],
+    [
+      "^Vị trí ảnh bìa: (.+)$",
+      "Cover position: $1"
+    ],
+    [
+      "^Đã đặt ảnh bìa tại (.+)$",
+      "Cover set at $1"
+    ],
+    [
+      "^Đang xuất (\\d+) Ảnh động\\.\\.\\.$",
+      "Exporting $1 Live Photos..."
+    ],
+    [
+      "^Đang xuất Ảnh động\\.\\.\\. (\\d+)%$",
+      "Exporting Live Photo... $1%"
+    ],
+    [
+      "^Đã xuất thành công (\\d+)/(\\d+) Ảnh động vào DCIM/Camera!$",
+      "Exported $1/$2 Live Photos to DCIM/Camera!"
+    ],
+    [
+      "^Ảnh động (\\d+)/(\\d+): (.+) \\((\\d+)%\\)$",
+      "Live Photo $1/$2: $3 ($4%)"
+    ],
+    [
+      "^Ảnh động (\\d+) \\((.+)\\)$",
+      "Live Photo $1 ($2)"
+    ],
+    [
+      "^Tải ngầm (\\d+) ảnh đã chọn$",
+      "Background download $1 selected photos"
+    ],
+    [
+      "^Đang tải ngầm (\\d+) ảnh\\.\\.\\.$",
+      "Downloading $1 photos in background..."
+    ],
+    [
+      "^Tải song song 3 luồng, (\\d+)/(\\d+) xong$",
+      "3-thread download: $1/$2 done"
+    ],
+    [
+      "^Tải xuống (\\d+) ảnh đã chọn$",
+      "Download $1 selected photos"
+    ],
+    [
+      "^Tải xuống (\\d+) Ảnh động \\((.+)\\) đã chọn$",
+      "Download $1 selected $2 Live Photos"
+    ],
+    [
+      "^Tải xuống (\\d+) Ảnh động đã chọn$",
+      "Download $1 selected Live Photos"
+    ],
+    [
+      "^Tải xuống (\\d+) mục đã chọn$",
+      "Download $1 selected items"
+    ],
+    [
+      "^Tải xuống (\\d+) (.+) đã chọn$",
+      "Download $1 selected $2"
+    ],
+    [
+      "^Tải xuống thành công \\((.+)\\)$",
+      "Download complete ($1)"
+    ],
+    [
+      "^Vexel - Tải hàng loạt \\((\\d+)/(\\d+)\\)$",
+      "Vexel - Batch download ($1/$2)"
+    ],
+    [
+      "^Vexel • Đang tải ngầm \\((\\d+)%\\)$",
+      "Vexel • Background download ($1%)"
+    ],
+    [
+      "^Đang tải nhanh song song (\\d+) bài đăng\\.\\.\\.$",
+      "Parallel downloading $1 posts..."
+    ],
+    [
+      "^Đang tải siêu tốc (\\d+) bài đăng từ trang cá nhân\\.\\.\\.$",
+      "Turbo-downloading $1 profile posts..."
+    ],
+    [
+      "^Đang tải song song (\\d+)/(\\d+)\\.\\.\\.$",
+      "Parallel downloading $1/$2..."
+    ],
+    [
+      "^Đang tải song song: đã lưu (\\d+)/(\\d+) \\(bỏ qua (\\d+) trùng\\)\\.\\.\\.$",
+      "Parallel downloading: saved $1/$2 ($3 duplicates skipped)..."
+    ],
+    [
+      "^Đang tải song song: đã lưu (\\d+)/(\\d+)\\.\\.\\.$",
+      "Parallel downloading: saved $1/$2..."
+    ],
+    [
+      "^Đang tải ảnh (\\d+)/(\\d+)\\.\\.\\.$",
+      "Downloading photos $1/$2..."
+    ],
+    [
+      "^Đang đóng gói Ảnh động \\((.+)\\) (\\d+)/(\\d+)\\.\\.\\.$",
+      "Packaging $1 Live Photo $2/$3..."
+    ],
+    [
+      "^Đã lưu (\\d+)/(\\d+) ảnh vào thư viện\\.$",
+      "Saved $1/$2 photos to Gallery."
+    ],
+    [
+      "^Đã lưu (\\d+)/(\\d+) \\(bỏ qua (\\d+) trùng\\)$",
+      "Saved $1/$2 ($3 duplicates skipped)"
+    ],
+    [
+      "^Đã lưu (\\d+)/(\\d+)$",
+      "Saved $1/$2"
+    ],
+    [
+      "^Đã lưu (\\d+) Ảnh động chuẩn (.+) vào (.+)!$",
+      "Saved $1 $2 Live Photos to $3!"
+    ],
+    [
+      "^Đã lưu (\\d+) ảnh vào (.+)!$",
+      "Saved $1 photos to $2!"
+    ],
+    [
+      "^Đã lưu \\((.+)\\) vào (.+)$",
+      "Saved ($1) to $2"
+    ],
+    [
+      "^Đã lưu nhạc nhẹ \\((.+)\\) vào Music/Vexel!$",
+      "Saved light audio ($1) to Music/Vexel!"
+    ],
+    [
+      "^Đã lưu vào (.+)$",
+      "Saved to $1"
+    ],
+    [
+      "^Đã chọn thư mục lưu: (.+)$",
+      "Save folder selected: $1"
+    ],
+    [
+      "^Đã sao chép mã: (.+)$",
+      "Copied code: $1"
+    ],
+    [
+      "^Đã tách MP3 320k: (.+)$",
+      "Extracted 320k MP3: $1"
+    ],
+    [
+      "^Đã tải (\\d+)/(\\d+) \\(lỗi: (.+)\\)$",
+      "Downloaded $1/$2 (error: $3)"
+    ],
+    [
+      "^Đã tải siêu tốc (\\d+)/(\\d+) bài đăng, bỏ qua (\\d+) trùng, (\\d+) lỗi$",
+      "Turbo-downloaded $1/$2 posts, $3 duplicates skipped, $4 failed"
+    ],
+    [
+      "^Đã tải siêu tốc (\\d+)/(\\d+) bài đăng, bỏ qua (\\d+) trùng$",
+      "Turbo-downloaded $1/$2 posts, $3 duplicates skipped"
+    ],
+    [
+      "^Đã tải siêu tốc (\\d+)/(\\d+) bài đăng, (\\d+) lỗi$",
+      "Turbo-downloaded $1/$2 posts, $3 failed"
+    ],
+    [
+      "^Đã tải siêu tốc (\\d+)/(\\d+) bài đăng$",
+      "Turbo-downloaded $1/$2 posts"
+    ],
+    [
+      "^Đã tải xong (\\d+)/(\\d+) bài đăng, bỏ qua (\\d+) trùng, (\\d+) lỗi$",
+      "Downloaded $1/$2 posts, $3 duplicates skipped, $4 failed"
+    ],
+    [
+      "^Đã tải xong (\\d+)/(\\d+) bài đăng, bỏ qua (\\d+) trùng$",
+      "Downloaded $1/$2 posts, $3 duplicates skipped"
+    ],
+    [
+      "^Đã tải xong (\\d+)/(\\d+) bài đăng, (\\d+) lỗi$",
+      "Downloaded $1/$2 posts, $3 failed"
+    ],
+    [
+      "^Đã tải xong (\\d+)/(\\d+) bài đăng$",
+      "Downloaded $1/$2 posts"
+    ],
+    [
+      "^Đã xong (\\d+)/(\\d+) mục\\.\\.\\.$",
+      "Completed $1/$2 items..."
+    ],
+    [
+      "^Đã cập nhật (\\d+) tim$",
+      "Updated $1 likes"
+    ],
+    [
+      "^Đã xóa (\\d+) tệp khỏi máy!$",
+      "Deleted $1 files from device!"
+    ],
+    [
+      "^Đã xóa (\\d+) caption!$",
+      "Deleted $1 captions!"
+    ],
+    [
+      "^Đã xóa (\\d+) mục lịch sử!$",
+      "Deleted $1 history items!"
+    ],
+    [
+      "^ \\(bỏ qua (\\d+) trùng\\)$",
+      " ($1 duplicates skipped)"
+    ],
+    [
+      "^, bỏ qua (\\d+) trùng$",
+      ", $1 duplicates skipped"
+    ],
+    [
+      "^, (\\d+) lỗi$",
+      ", $1 failed"
+    ]
+  ]
+}

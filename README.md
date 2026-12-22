@@ -33,7 +33,7 @@ Vexel là ứng dụng Android mã nguồn mở viết bằng Kotlin và Jetpack
 
 ## Tải xuống và cài đặt
 
-1. Vào trang [GitHub Releases](https://github.com/GiangDio/Vexel/releases/latest) và tải `Vexel_v1.0.0_newversion_Release_Signed.apk`.
+1. Vào trang [GitHub Releases](https://github.com/GiangDio/Vexel/releases/latest) và tải `Vexel_v1.0.0_Release.apk`.
 2. Yêu cầu hệ thống: Android 8.0 (API 26) trở lên. Khuyến nghị Android 11+ để sử dụng đầy đủ ghép nối Gỡ lỗi không dây (Wireless ADB) tích hợp.
 3. Sau khi cài đặt, mở tab **Chỉnh âm -> Cài đặt chạy nền** để thiết lập quyền chạy nền theo chế độ phù hợp với máy.
 

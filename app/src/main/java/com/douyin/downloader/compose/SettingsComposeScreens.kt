@@ -57,7 +57,8 @@ import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
-import androidx.compose.material3.Text
+import androidx.compose.runtime.collectAsState
+import com.douyin.downloader.compose.VexelText as Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
@@ -364,6 +365,8 @@ private fun SettingsHomePage(
 ) {
     val ctx = LocalContext.current
     var showGeminiDialog by remember { mutableStateOf(false) }
+    var showLanguageDialog by remember { mutableStateOf(false) }
+    val selectedLangPref by VexelI18n.selectedPref.collectAsState()
     val notifLauncher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { _ ->
         try {
             val batt = Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse("package:${ctx.packageName}"))
@@ -416,6 +419,10 @@ private fun SettingsHomePage(
                 else -> "Tự động"
             }
             OriginRow("Giao diện", themeLabel, palette, onClick = onOpenAppearance)
+            HorizontalDivider(Modifier.padding(horizontal = 18.dp), thickness = 0.7.dp, color = palette.divider)
+            OriginRow("Ngôn ngữ", VexelI18n.displayLabel(selectedLangPref), palette) {
+                showLanguageDialog = true
+            }
             HorizontalDivider(Modifier.padding(horizontal = 18.dp), thickness = 0.7.dp, color = palette.divider)
             OriginRow("Thủy tinh quang học", if (glassConfig.enabled) "Đang bật" else "Tắt", palette, onClick = onOpenGlass)
             HorizontalDivider(Modifier.padding(horizontal = 18.dp), thickness = 0.7.dp, color = palette.divider)
@@ -499,6 +506,50 @@ private fun SettingsHomePage(
         }
 
         Spacer(Modifier.height(110.dp))
+    }
+
+    if (showLanguageDialog) {
+        androidx.compose.material3.AlertDialog(
+            onDismissRequest = { showLanguageDialog = false },
+            containerColor = palette.settingsCard,
+            shape = RoundedCornerShape(14.dp),
+            title = { Text("Ngôn ngữ", color = palette.label, fontWeight = FontWeight.Bold, fontSize = 17.sp) },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    VexelLang.entries.forEach { lang ->
+                        val selected = selectedLangPref == lang
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(10.dp))
+                                .background(if (selected) palette.accent.copy(alpha = 0.12f) else Color.Transparent)
+                                .clickable {
+                                    VexelI18n.setLanguage(ctx, lang)
+                                    showLanguageDialog = false
+                                }
+                                .padding(horizontal = 12.dp, vertical = 11.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text(
+                                text = VexelI18n.displayLabel(lang),
+                                color = if (selected) palette.accent else palette.label,
+                                fontSize = 14.5.sp,
+                                fontWeight = if (selected) FontWeight.Bold else FontWeight.Normal,
+                                modifier = Modifier.weight(1f)
+                            )
+                            if (selected) {
+                                Text("✓", color = palette.accent, fontSize = 15.sp, fontWeight = FontWeight.Bold)
+                            }
+                        }
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = { showLanguageDialog = false }) {
+                    Text("Đóng", color = palette.accent, fontWeight = FontWeight.Bold)
+                }
+            }
+        )
     }
 
     if (showGeminiDialog) {

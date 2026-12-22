@@ -33,7 +33,7 @@ Vexel is an open-source Android application built with Kotlin and Jetpack Compos
 
 ## Download & Installation
 
-1. Visit [GitHub Releases](https://github.com/GiangDio/Vexel/releases/latest) and download `Vexel_v1.0.0_newversion_Release_Signed.apk`.
+1. Visit [GitHub Releases](https://github.com/GiangDio/Vexel/releases/latest) and download `Vexel_v1.0.0_Release.apk`.
 2. Minimum requirement: Android 8.0 (API 26). Android 11+ is recommended for built-in Wireless Debugging pairing.
 3. Open **Audio -> Background Setup** inside Vexel and pick the background mode that matches your device.
 

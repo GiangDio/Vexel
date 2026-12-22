@@ -1,0 +1,1284 @@
+{
+  "exact": {
+    "+ Tạo": "+ 作成",
+    "+5 phút": "+5分",
+    "-5 phút": "-5分",
+    "10 thanh kéo": "10バンドスライダー",
+    "2 chiều": "双方向",
+    "250 Hz – 5000 Hz · 3 profile nén (10/80/-12, 10/100/-12, 15/120/-8)": "250 Hz – 5000 Hz · 3種類の圧縮プロファイル (10/80/-12, 10/100/-12, 15/120/-8)",
+    "3 thanh cơ bản": "基本3バンド",
+    "30 giây cuối sẽ giảm dần âm lượng cho êm tai rồi tự tạm dừng nhạc, sau đó khôi phục lại mức âm lượng cũ của máy.": "最後の30秒間で音量をなめらかに下げて音楽を自動一時停止し、その後端末の元の音量に戻します。",
+    "30–60 tuổi": "30〜60歳",
+    "< 30 tuổi": "30歳未満",
+    "> 60 tuổi": "60歳超",
+    "Admin · Tắt": "Admin · オフ",
+    "Album này đã được tải trước đó. Chọn ảnh bên dưới để tải lại.": "このアルバムはダウンロード済みです。再ダウンロードする写真を選択してください。",
+    "Album ảnh": "アルバム",
+    "An toàn cho loa phổ thông": "汎用スピーカー向け安全設計",
+    "Bass thông minh theo âm lượng": "音量連動スマート低音",
+    "Biểu đồ âm thanh": "オーディオ特性グラフ",
+    "Bài sau": "次の曲",
+    "Bài tiếp theo": "次の曲",
+    "Bài trước": "前の曲",
+    "Bình luận": "コメント",
+    "Bù thính lực": "聴覚補正",
+    "Bù âm lượng (MMS0)": "ラウドネス補正 (MMS0)",
+    "Bản cập nhật mới": "新しいアップデート",
+    "Bản test chẩn đoán âm thanh": "音響診断テスト",
+    "Bấm bật đúng dòng này trong Cài đặt": "設定画面でこの項目をオンにしてください",
+    "Bấm dấu 3 chấm ở góc trên bên phải, sau đó chọn Cho phép cài đặt bị hạn chế": "右上の「︙」をタップし、「制限付き設定を許可」を選択してください",
+    "Bật (MODL 10 nấc: tăng bass/air khi nhỏ, hạ bass khi lớn)": "オン (MODL 10段階: 小音量時は低音と空気感を強調、大音量時は低音を抑制)",
+    "Bật hiệu ứng Thủy tinh quang học (GPU)": "光学ガラス効果 (GPU) を有効にする",
+    "Bật tắt nhanh trên thanh thông báo hoặc Widget màn hình chính": "通知パネルやホーム画面ウィジェットから素早く切り替え",
+    "Bật, tắt hoặc đổi nhanh chế độ Harman Kardon ngay từ thanh thông báo hoặc ngoài màn hình chính mà không cần mở ứng dụng.": "アプリを開かずに、通知パネルやホーム画面から Harman Kardon モードのオン・オフや切り替えができます。",
+    "Bắt đầu": "開始",
+    "Bắt đầu đẩy nước / bụi": "水抜き・ホコリ除去を開始",
+    "Bỏ": "解除",
+    "Bỏ chọn": "選択解除",
+    "Bỏ chọn hết": "すべて解除",
+    "Bỏ ghim": "ピン留め解除",
+    "Bỏ qua": "スキップ",
+    "Bộ nhớ trong": "内部ストレージ",
+    "Caption tùy chỉnh": "カスタムキャプション",
+    "Caption • Chạm để chép": "キャプション • タップしてコピー",
+    "Chi tiết": "詳細",
+    "Chi tiết thanh thoát": "クリアで繊細なディテール",
+    "Chia sẻ": "共有",
+    "Chia sẻ cấu hình": "プリセットを共有",
+    "Chia sẻ cấu hình âm thanh": "サウンド設定を共有",
+    "Chia sẻ video": "動画を共有",
+    "Cho phép Vexel hiển thị toàn bộ ảnh, video và Ảnh động có sẵn trong máy và hỗ trợ xóa trực tiếp.": "端末内のすべての写真、動画、ライブフォトを Vexel で表示し、直接削除できるようにします。",
+    "Cho phép vuốt xóa hẳn Vexel khỏi đa nhiệm mà chỉnh âm vẫn hoạt động bình thường, không cần mở ứng dụng khi nghe nhạc hay xem phim. Đổi lại bạn cần ghép nối Gỡ lỗi không dây và bấm Bắt đầu lại sau mỗi lần khởi động lại máy.": "マルチタスク履歴から Vexel をスワイプ終了してもサウンド調整が維持され、音楽や映画の視聴時にアプリを開く必要がなくなります。ただし端末の再起動ごとにワイヤレスデバッグのペアリングと「開始」の再実行が必要です。",
+    "Chuyển đổi video thành Ảnh động": "動画をライブフォトに変換",
+    "Chuỗi MOVI: nền MBC0 5 băng tần kết hợp nén tổng SBC0 kéo rõ thoại và hiệu ứng phim.": "MOVI チェーン: 5バンド MBC0 とマスターコンプ SBC0 の組み合わせでセリフと効果音を明瞭にします。",
+    "Chuỗi NORM: MBC0 5 băng tần, EQ động MMS0 và giới hạn đỉnh LMT0 -1.0 dB.": "NORM チェーン: 5バンド MBC0、動的 EQ MMS0、ピークリミッター LMT0 (-1.0 dB)。",
+    "Chuỗi VEM0: EQ 5 tầng Biquad và cửa sổ nén thoại 250–5000 Hz giúp lời nói tách biệt.": "VEM0 チェーン: 5段 Biquad EQ と 250–5000 Hz 音声圧縮ウィンドウで声をくっきり分離します。",
+    "Chú ý tiếng ca sĩ: thích sát tai rõ lời hay hòa đều vào nhạc?": "ボーカルの聴こえ方: 耳元でくっきり聴きたいですか、それとも演奏に自然に馴染ませたいですか？",
+    "Chưa bật": "無効",
+    "Chưa bật Wi-Fi. Hãy bật Wi-Fi và Gỡ lỗi không dây rồi thử lại.": "Wi-Fi がオフです。Wi-Fi とワイヤレスデバッグをオンにしてから再試行してください。",
+    "Chưa chọn file": "ファイル未選択",
+    "Chưa cài đặt chạy nền": "バックグラウンド実行が未設定です",
+    "Chưa có bình luận nào.": "コメントはまだありません。",
+    "Chưa có caption nào được lưu": "保存されたキャプションはありません",
+    "Chưa có cấu hình cho bộ lọc này.": "このフィルターに一致するプリセットはありません。",
+    "Chưa có hình ảnh nào": "画像はありません",
+    "Chưa có mục yêu thích nào": "お気に入りはまだありません",
+    "Chưa có phản hồi mới.": "新しい返信はありません。",
+    "Chưa có video hoặc ảnh nào được tải.": "ダウンロード済みの動画や写真はありません。",
+    "Chưa có video nào": "動画はありません",
+    "Chưa có Ảnh động nào trên máy": "端末にライブフォトがありません",
+    "Chưa cấu hình máy chủ": "サーバー未設定",
+    "Chưa ghép nối Gỡ lỗi không dây": "ワイヤレスデバッグ未ペアリング",
+    "Chưa kích hoạt": "未有効化",
+    "Chạm để nghe": "タップして試聴",
+    "Chạy bằng Root": "Root で実行",
+    "Chạy lại": "再実行",
+    "Chạy nền cơ bản": "基本バックグラウンド",
+    "Chạy nền nâng cao (Shizuku)": "高度なバックグラウンド (Shizuku)",
+    "Chạy nền và Thông báo": "バックグラウンド実行と通知",
+    "Chất lượng 1080p Full HD": "1080p Full HD 画質",
+    "Chất lượng 720p HD (Nhẹ máy)": "720p HD 画質 (軽量)",
+    "Chất lượng cao nhất": "最高画質",
+    "Chất lượng tải": "ダウンロード画質",
+    "Chế độ Cơ bản (Khuyên dùng)": "基本モード (推奨)",
+    "Chế độ Nâng cao (Shizuku)": "高度モード (Shizuku)",
+    "Chế độ hiển thị": "表示モード",
+    "Chế độ sáng": "ライトモード",
+    "Chế độ tối": "ダークモード",
+    "Chỉ hashtag": "ハッシュタグのみ",
+    "Chỉ tải âm thanh (MP3)": "音声のみダウンロード (MP3)",
+    "Chỉ tải âm thanh (Nhạc nền nhẹ)": "音声のみダウンロード (軽量 BGM)",
+    "Chỉ ảnh tĩnh": "静止画のみ",
+    "Chỉnh sửa Ảnh động": "ライブフォトを編集",
+    "Chỉnh âm": "サウンド調整",
+    "Chỉnh âm Harman Kardon": "Harman Kardon サウンド調整",
+    "Chỉnh âm chi tiết": "詳細サウンド調整",
+    "Chọn 1 Video": "動画を1本選択",
+    "Chọn 1 hoặc nhiều video để cắt, chỉnh tốc độ, khung & xuất Ảnh động": "1つ以上の動画を選択してトリミング、速度・フレーム調整、ライブフォト書き出しを行います",
+    "Chọn Cho phép hoặc Không hạn chế pin cho Vexel": "Vexel に「許可」または「バッテリー制限なし」を選択してください",
+    "Chọn Ghép nối bằng mã rồi nhập 6 số lên thông báo": "「ペアリングコードによるデバイスのペア設定」を選び、通知欄に6桁のコードを入力してください",
+    "Chọn Hàng Loạt": "一括選択",
+    "Chọn chất lượng tải": "ダウンロード画質を選択",
+    "Chọn file": "ファイルを選択",
+    "Chọn file ghi âm, nhạc hoặc video có sẵn trên máy để lọc ù nền, chuẩn hóa âm lượng và xuất ra file mới rõ nét trong Music/Vexel.": "端末内の録音、音楽、動画ファイルを選択して背景ノイズ除去と音量正規化を行い、Music/Vexel にクリアなファイルとして書き出します。",
+    "Chọn hết": "すべて選択",
+    "Chọn kiểu nhạc và thanh kéo": "ジャンルとスライダー形式を選択",
+    "Chọn nhiều": "複数選択",
+    "Chọn nhạc": "曲を選択",
+    "Chọn tất cả": "すべて選択",
+    "Chọn Âm thanh A hay hơn": "サウンド A が良い",
+    "Chọn Âm thanh B hay hơn": "サウンド B が良い",
+    "Chọn ảnh bìa": "カバー画像を選択",
+    "Chụp Ảnh động": "ライブフォトをキャプチャ",
+    "Cài đặt": "設定",
+    "Cài đặt chạy nền": "バックグラウンド設定",
+    "Cài đặt ngay": "今すぐインストール",
+    "Cài đặt nhanh, không cần bật Tùy chọn nhà phát triển hay Gỡ lỗi không dây nên hoàn toàn an toàn với ứng dụng ngân hàng. Tuy nhiên bạn cần giữ Vexel trong đa nhiệm (không vuốt xóa), vì trên nhiều dòng máy việc vuốt tắt ứng dụng sẽ làm mất hiệu ứng chỉnh âm.": "開発者向けオプションやワイヤレスデバッグが不要で設定が簡単、銀行系アプリでも安全に使えます。ただし多くの端末では履歴からアプリを終了すると音響効果が切れるため、マルチタスク履歴に Vexel を残してください。",
+    "Cài đặt xuất Ảnh động": "ライブフォト書き出し設定",
+    "Các phương thức khởi chạy khác": "その他の起動方法",
+    "Cân bằng": "バランス",
+    "Cân bằng (0 dB)": "バランス (0 dB)",
+    "Cân bằng loa Trái / Phải": "左右スピーカーバランス",
+    "Cân bằng tự nhiên": "自然なバランス",
+    "Cân đều hai loa, nghe nhạc và xem phim rõ lời.": "左右のスピーカーを均等に整え、音楽や映画のセリフを聞き取りやすくします。",
+    "Công cụ kiểm tra và vệ sinh loa": "スピーカー診断・クリーニングツール",
+    "Cơ bản": "基本",
+    "Cơn mưa băng giá": "氷雨",
+    "Cả hai": "両方",
+    "Cải thiện hiệu năng và sửa lỗi.": "パフォーマンス改善と不具合修正。",
+    "Cảm ơn bạn đã ghé ủng hộ Yiang.": "Yiang への応援ありがとうございます。",
+    "Cảm ơn bạn đã sử dụng Vexel. Bạn có thể quét mã QR hoặc xem một quảng cáo ngắn tự nguyện để ủng hộ tác giả.": "Vexel をご利用いただきありがとうございます。QR コードの読み取り、または任意の短い広告視聴で開発者を応援できます。",
+    "Cảm ơn bạn đã ủng hộ Yiang.": "Yiang を応援いただきありがとうございます。",
+    "Cấp quyền": "権限を許可",
+    "Cấp quyền ngay": "今すぐ権限を許可",
+    "Cấp quyền đọc Ảnh & Video trên máy": "端末の写真・動画へのアクセス権限を許可",
+    "Cần bật chế độ Nâng cao (Shizuku) để kích hoạt trên thiết bị này": "この端末で有効にするには高度モード (Shizuku) が必要です",
+    "Cần cấp quyền ghi âm để hiển thị sóng nhạc trực tiếp": "リアルタイム波形表示には録音権限が必要です",
+    "Cần đăng nhập xác minh": "認証ログインが必要です",
+    "Cắt tiếng ù quạt/gió nền, lọc nhiễu FFT và làm sáng lời bài giảng hoặc cuộc họp.": "ファン音や風切り音などの背景ノイズを FFT フィルタで除去し、講義や会議の声を明瞭にします。",
+    "Cắt xén": "トリミング",
+    "Cổ điển": "クラシック",
+    "Cổng": "ポート",
+    "Cổng 5 số (vd: 39349)": "5桁のポート番号 (例: 39349)",
+    "Cổng hoặc mã ghép nối 6 số không hợp lệ.": "ポート番号または6桁のペアリングコードが無効です。",
+    "Cổng kết nối không hợp lệ (1-65535).": "接続ポートが無効です (1〜65535)。",
+    "Cộng đồng": "コミュニティ",
+    "Cửa sổ thoại (VEM0)": "音声ウィンドウ (VEM0)",
+    "Danh sách nhạc": "プレイリスト",
+    "Dán": "貼り付け",
+    "Dán link Douyin, TikTok, Bilibili, Facebook, YouTube, Instagram...": "Douyin, TikTok, Bilibili, Facebook, YouTube, Instagram などのリンクを貼り付け...",
+    "Dán liên kết": "リンクを貼り付け",
+    "Dán mã cấu hình bắt đầu bằng VXEQ1- để áp dụng ngay 10 dải tần, Preamp và cân bằng loa.": "VXEQ1- で始まるコードを貼り付けると、10バンド EQ・Preamp・左右バランスを即座に適用できます。",
+    "Dưới 30 tuổi": "30歳未満",
+    "Dịch lại": "再翻訳",
+    "Dịch vụ Shizuku đang hoạt động": "Shizuku サービス稼働中",
+    "Dừng": "停止",
+    "Dừng quét": "スイープ停止",
+    "EQ 7 băng tần": "7バンド EQ",
+    "EQ giọng 5 tầng": "5段ボーカル EQ",
+    "FFmpeg đang tách MP3 320kbps...": "FFmpeg で 320kbps MP3 を抽出中...",
+    "File đầu vào trống hoặc không hợp lệ": "入力ファイルが空または無効です",
+    "Ghim Widget ra màn hình chính": "ホーム画面にウィジェットを追加",
+    "Ghép": "ペアリング",
+    "Ghép nối không dây": "ワイヤレスペアリング",
+    "Ghép nối thành công! Đang kết nối...": "ペアリング成功！接続中...",
+    "Ghép nối thất bại. Kiểm tra lại mã 6 số và cổng.": "ペアリングに失敗しました。6桁のコードとポートを確認してください。",
+    "Ghép nối thất bại. Vui lòng kiểm tra lại mã 6 số và cổng.": "ペアリングに失敗しました。6桁のコードとポート番号をもう一度確認してください。",
+    "Ghép nối xong! Hãy tắt/bật lại Gỡ lỗi không dây 1 lần hoặc nhập 5 số cổng kết nối ở dưới.": "ペアリング完了！ワイヤレスデバッグを一度オフ/オンにするか、下に5桁の接続ポートを入力してください。",
+    "Giao diện": "外観",
+    "Giao diện (Sáng / Tối)": "テーマ (ライト / ダーク)",
+    "Giảm dần 30s cuối rồi tự tạm dừng": "最後の30秒でフェードアウトして自動停止",
+    "Giảm tạp âm nhẹ, thêm độ ấm trầm 120 Hz và chuẩn hóa độ lớn êm tai.": "軽いノイズ低減と 120 Hz の温かみのある低音を加え、聴きやすい音量に正規化します。",
+    "Giọng hát": "ボーカル",
+    "Giọng hát (Vocal)": "ボーカル (Vocal)",
+    "Giọng hát nổi bật": "ボーカル強調",
+    "Giọng hát sáng rõ": "クリアボーカル",
+    "Giọng hát trong trẻo": "透き通るボーカル",
+    "Giọng nói": "音声・トーク",
+    "Giới hạn đỉnh (LMT0)": "ピークリミッター (LMT0)",
+    "Giữ app trong đa nhiệm để tránh mất tiếng": "音切れを防ぐためアプリを履歴に残す",
+    "Giữ hiệu ứng khi đóng ứng dụng và sau khi mở lại máy": "アプリ終了後や再起動後も効果を維持",
+    "Giữ nguyên chất lượng gốc (Lossless)": "オリジナル品質を維持 (Lossless)",
+    "Giữ nguyên đáp tuyến gốc": "元の周波数特性を維持",
+    "Giữ nhấn vào bất kỳ ảnh hoặc video nào để chọn nhiều và xóa trực tiếp khỏi máy.": "写真や動画を長押しすると複数選択して端末から直接削除できます。",
+    "Giữ tiếng trống chắc và giọng hát ấm, mở to ít rè.": "力強いドラムと温かいボーカルを保ち、大音量でも音割れを抑えます。",
+    "Giữ và kéo ngang thanh Dock để xem hiệu ứng giọt kính": "Dock バーを長押しして左右にドラッグするとガラス水滴エフェクトを確認できます",
+    "Gu của tôi": "マイスタイル",
+    "Góp ý": "フィードバック",
+    "Góp ý và báo lỗi": "フィードバックと不具合報告",
+    "Gặp lỗi khi tải? Gửi báo lỗi ngay": "ダウンロードに失敗しましたか？今すぐ報告",
+    "Gốc": "オリジナル",
+    "Gỡ lỗi USB": "USB デバッグ",
+    "Gỡ lỗi không dây": "ワイヤレスデバッグ",
+    "Gửi": "送信",
+    "Gửi ngay": "今すぐ送信",
+    "Gửi nhật ký chẩn đoán ngay": "診断ログを今すぐ送信",
+    "Gửi thất bại, kiểm tra mạng rồi thử lại": "送信に失敗しました。ネットワークを確認して再試行してください",
+    "Hiển thị và Giao diện": "表示と外観",
+    "Hiện Caption tùy chỉnh trên Dock": "Dock にカスタムキャプションを表示",
+    "Hiện tạm chưa có quảng cáo khả dụng. Cảm ơn tấm lòng của bạn.": "現在視聴可能な広告がありません。お気持ちに感謝します。",
+    "Hiệu ứng âm thanh": "サウンドエフェクト",
+    "Hoàn tác": "元に戻す",
+    "Hãng điện thoại": "端末メーカー",
+    "Hãy bật 'Cho phép từ nguồn này' để cài bản cập nhật Vexel": "Vexel のアップデートをインストールするため「この提供元を許可」をオンにしてください",
+    "Hãy bật Wi-Fi và Gỡ lỗi không dây trước khi bấm Bắt đầu.": "「開始」を押す前に Wi-Fi とワイヤレスデバッグをオンにしてください。",
+    "Hãy chọn ít nhất 1 video trước": "先に動画を1つ以上選択してください",
+    "Hãy chọn ít nhất 1 ảnh!": "画像を1枚以上選択してください！",
+    "Hãy dán 1 hoặc nhiều link Douyin, TikTok, Bilibili": "Douyin, TikTok, Bilibili のリンクを1つ以上貼り付けてください",
+    "Hình ảnh": "画像",
+    "Hướng dẫn": "ガイド",
+    "Hướng dẫn bật Quyền truy cập thông báo": "通知アクセス権限の設定ガイド",
+    "Hướng dẫn bật Tự khởi chạy": "自動起動の設定ガイド",
+    "Hướng dẫn cú pháp biến": "変数構文ガイド",
+    "Hẹn giờ tắt nhạc": "スリープタイマー",
+    "Hết thời gian chờ ghép nối.": "ペアリングがタイムアウトしました。",
+    "Hệ thống và Tài khoản": "システムとアカウント",
+    "Hỗ trợ MP3, M4A, WAV, AMR, MP4...": "MP3, M4A, WAV, AMR, MP4 などに対応",
+    "Hủy": "キャンセル",
+    "Hủy giờ": "タイマー解除",
+    "Hủy tải": "ダウンロード中止",
+    "Khuôn caption (cú pháp biến)": "キャプションテンプレート (変数構文)",
+    "Khuếch đại tổng (Preamp)": "マスターゲイン (Preamp)",
+    "Khác": "その他",
+    "Khóa dịch Gemini": "Gemini 翻訳 API キー",
+    "Không cập nhật được": "アップデートできませんでした",
+    "Không dây": "ワイヤレス",
+    "Không ghim được": "ピン留めできませんでした",
+    "Không gửi được bình luận lúc này": "現在コメントを送信できません",
+    "Không gửi được, kiểm tra lại mạng rồi thử lại.": "送信できませんでした。ネットワークを確認して再試行してください。",
+    "Không hạn chế pin": "バッテリー制限なし",
+    "Không khởi tạo được bộ tải video": "動画ダウンローダーを初期化できませんでした",
+    "Không kết nối được máy chủ": "サーバーに接続できません",
+    "Không kết nối được máy chủ QC (kiểm tra mạng hoặc tắt DNS chặn quảng cáo).": "広告サーバーに接続できません (通信状況や広告ブロック DNS を確認してください)。",
+    "Không kết nối được máy chủ, kiểm tra mạng rồi thử lại": "サーバーに接続できません。ネットワークを確認して再試行してください",
+    "Không kết nối được máy chủ, đang hiển thị cấu hình sẵn có.": "サーバーに接続できないため、保存済みプリセットを表示しています。",
+    "Không lấy được": "取得できませんでした",
+    "Không lấy được dữ liệu từ link này. Thử mở Xác minh trình duyệt.": "このリンクからデータを取得できませんでした。「ブラウザで認証」を試してください。",
+    "Không lấy được dữ liệu.": "データを取得できませんでした。",
+    "Không mở được tệp này trong Album": "アルバムでこのファイルを開けません",
+    "Không thể ghi dữ liệu nhạc": "音声データを書き込めません",
+    "Không thể ghi dữ liệu vào MediaStore": "MediaStore にデータを書き込めません",
+    "Không thể lưu nhạc vào Music/Vexel": "Music/Vexel に音声を保存できません",
+    "Không thể mở quảng cáo lúc này.": "現在広告を開けません。",
+    "Không thể tải âm thanh từ liên kết này.": "このリンクから音声をダウンロードできません。",
+    "Không thể tải ảnh từ liên kết này.": "このリンクから画像をダウンロードできません。",
+    "Không tìm thấy luồng tải. Hãy mở Xác minh trình duyệt rồi thử lại.": "ダウンロードストリームが見つかりません。ブラウザ認証を開いて再試行してください。",
+    "Không tìm thấy đường dẫn media hợp lệ.": "有効なメディアパスが見つかりません。",
+    "Không tìm thấy ứng dụng Album trên máy": "端末にアルバムアプリが見つかりません",
+    "Không tải được tệp video": "動画ファイルをダウンロードできませんでした",
+    "Không tải được tệp âm thanh": "音声ファイルをダウンロードできませんでした",
+    "Không tự phân tích được link này. Thử mở trong Vexel để xác minh.": "リンクを自動解析できませんでした。「Vexel で開く」で認証を試してください。",
+    "Không tự tìm thấy cổng. Bật Gỡ lỗi không dây hoặc nhập cổng 5 số.": "ポートを自動検出できません。ワイヤレスデバッグをオンにするか、5桁のポート番号を入力してください。",
+    "Không tự tìm thấy cổng. Hãy mở Gỡ lỗi không dây hoặc nhập cổng 5 số.": "ポートを自動検出できません。ワイヤレスデバッグを開くか、5桁のポート番号を入力してください。",
+    "Không xóa được": "削除できませんでした",
+    "Không xóa được bình luận": "コメントを削除できませんでした",
+    "Không xử lý được định dạng file này": "このファイル形式は処理できません",
+    "Không đọc được file đã chọn": "選択したファイルを読み込めません",
+    "Không đồng bộ được lượt thích": "いいねを同期できませんでした",
+    "Khử tạp âm, kích tiếng file nhạc & thu âm": "音声・録音ファイルのノイズ除去と音量強化",
+    "Kiểm tra cập nhật": "アップデートを確認",
+    "Kiểm tra phản hồi": "返信を確認",
+    "Kiểu điều hướng": "ナビゲーションスタイル",
+    "Kéo lên xuống từng cột để tinh chỉnh chính xác": "各バーを上下にドラッグして細かく調整できます",
+    "Kéo thanh thông báo xuống, bấm Sửa ô nhanh rồi kéo ô Harman Kardon lên": "通知パネルを下ろし、「編集」をタップして Harman Kardon タイルを上にドラッグしてください",
+    "Kích âm lượng tối đa": "最大音量ブースト",
+    "Kết nối": "接続",
+    "Kết nối gián đoạn — thử mở trong Vexel.": "接続が中断されました。「Vexel で開く」をお試しください。",
+    "Loa Phải": "右スピーカー",
+    "Loa Trái": "左スピーカー",
+    "Loa ngoài": "本体スピーカー",
+    "Luôn hỏi": "毎回確認",
+    "Làm lại": "やり直す",
+    "Làm mới": "更新",
+    "Làm rõ giọng nói & Lọc ồn": "音声明瞭化・ノイズ除去",
+    "Lưu": "保存",
+    "Lưu cấu hình EQ": "EQ プリセットを保存",
+    "Lưu mã QR": "QR コードを保存",
+    "Lưu ngay": "今すぐ保存",
+    "Lưu ý: Cần đăng nhập tài khoản douyin để có thể quét trang cá nhân": "注意: プロフィールを一括取得するには Douyin アカウントへのログインが必要です",
+    "Lưu ý: Nếu bạn đăng Ảnh động lên TikTok, TikTok sẽ chỉ nhận 4s và Ảnh động có tỉ lệ khung hình 9:16.": "注意: TikTok にライブフォトを投稿する場合、最大4秒・縦横比 9:16 のみ対応しています。",
+    "Lượt cuối: thích sôi động bùng nổ hay mộc mạc tự nhiên?": "最終ラウンド: 迫力あるダイナミックな音と、自然で素朴な音のどちらが好みですか？",
+    "Lật": "反転",
+    "Lọc ồn & Ấm dày (Podcast / Nhạc)": "ノイズ除去＆温厚 (Podcast / 音楽)",
+    "Lọc ồn ghi âm": "録音ノイズ除去",
+    "Lọc ồn và kích tiếng file ghi âm": "録音ファイルのノイズ除去・音圧アップ",
+    "Lực bass tối đa (gần mức gốc Mi 10S)": "最大低音パワー (Mi 10S 純正水準に近い設定)",
+    "Màu Gradient 1 (Trượt chọn màu)": "グラデーション色 1 (スライドで選択)",
+    "Màu Gradient 2 (Trượt chọn màu)": "グラデーション色 2 (スライドで選択)",
+    "Màu khung:": "枠の色:",
+    "Màu nhấn & Hình khối": "アクセントカラーと形状",
+    "Màu nhấn chủ đạo": "メインアクセントカラー",
+    "Màu thủy tinh quang học (Trắng / Đen / Gradient)": "光学ガラスの色 (ホワイト / ブラック / グラデーション)",
+    "Màu, bo góc, Dock": "カラー・角丸・Dock",
+    "Máy có Root nhưng không khởi chạy được bộ xử lý âm thanh.": "Root 権限はありますが、オーディオエンジンを起動できませんでした。",
+    "Mã 6 số": "6桁コード",
+    "Mã EQ không hợp lệ": "無効な EQ コードです",
+    "Mã QR / Xem QC ›": "QR コード / 広告視聴 ›",
+    "Mã QR ủng hộ Yiang": "Yiang 応援用 QR コード",
+    "Mã QR, quảng cáo": "QR コード・広告",
+    "Mã chưa hợp lệ, hãy kiểm tra lại chuỗi VXEQ1-...": "無効なコードです。VXEQ1-... の文字列を確認してください",
+    "Mã quản trị không hợp lệ": "管理者コードが無効です",
+    "Mô tả chi tiết lỗi bạn gặp phải (có thể đính kèm tối đa 5 ảnh và 1 video dưới 50 MB).": "発生した不具合の詳細を入力してください (画像5枚まで、50 MB 未満の動画1本まで添付可能)。",
+    "Mô tả chi tiết lỗi bạn gặp phải để cải thiện ứng dụng": "アプリ改善のため不具合の詳細をご記入ください",
+    "Mô tả ngắn (tùy chọn)": "短い説明 (任意)",
+    "Mặc định": "デフォルト",
+    "Mọi chế độ": "すべてのモード",
+    "Mời Yiang một ly cà phê": "Yiang にコーヒーを一杯奢る",
+    "Mở": "開く",
+    "Mở Caption tùy chỉnh": "カスタムキャプションを開く",
+    "Mở Gỡ lỗi không dây, sau đó chọn Ghép nối thiết bị bằng mã ghép nối": "「ワイヤレスデバッグ」を開き、「ペアリングコードによるデバイスのペア設定」を選択してください",
+    "Mở app": "アプリを開く",
+    "Mở danh sách": "リストを開く",
+    "Mở khóa cài đặt bị hạn chế": "制限付き設定を解除",
+    "Mở mục Tự khởi chạy": "自動起動設定を開く",
+    "Mở trong Vexel": "Vexel で開く",
+    "Mở trình duyệt để kéo thanh trượt hoặc đăng nhập Douyin": "ブラウザを開いてスライダー認証または Douyin ログインを行う",
+    "Mở ›": "開く ›",
+    "Mức lực trầm": "低音レベル",
+    "Nghe nhỏ tự bù ấm, mở lớn trên 72% tự hạ trầm chống rè.": "小音量時は温かみを自動補正し、72%以上の大音量時は音割れ防止のため低音を抑えます。",
+    "Nghe thử kết quả": "処理結果を試聴",
+    "Nghe thử tiếng trống nền: thích mạnh chắc hay gọn nhẹ?": "ベースのドラム音: 重厚で力強い音と、軽やかで引き締まった音のどちらが好みですか？",
+    "Nghe tiếng tí tách cao: thích sáng rõ hay êm dịu?": "高音の繊細な響き: くっきり明るい音と、聴き疲れしない柔らかな音のどちらが好みですか？",
+    "Người dùng": "ユーザー",
+    "Ngưỡng & Bù MBC0": "MBC0 しきい値とゲイン補正",
+    "Nhà phát triển": "開発者",
+    "Nhạc": "音楽",
+    "Nhạc MP3": "MP3 音楽",
+    "Nhạc mẫu": "サンプル音源",
+    "Nhạc sôi động": "アップテンポ",
+    "Nhấn giữ màn hình chính, chọn Tiện ích (Widget) rồi tìm Vexel Harman Kardon": "ホーム画面を長押しし、「ウィジェット」から Vexel Harman Kardon を選択してください",
+    "Nhập cổng và mã 6 số thủ công": "ポートと6桁コードを手動入力",
+    "Nhập mã": "コード入力",
+    "Nhập mã Admin": "Admin コードを入力",
+    "Nhập mã cấu hình EQ": "EQ プリセットコードを入力",
+    "Nhập mã ghép nối": "ペアリングコードを入力",
+    "Nhập mã ghép nối 6 số": "6桁のペアリングコードを入力",
+    "Nhập mô tả chi tiết tại đây...": "詳細な説明をここに入力...",
+    "Nhẹ ~1 MB": "軽量 ~1 MB",
+    "Nâng cao": "高度",
+    "Nâng đều âm lượng cho file ghi âm hoặc bản nhạc bị thu quá nhỏ mà không méo tiếng.": "音量が小さすぎる録音や音楽ファイルを歪みなく均一に持ち上げます。",
+    "Nén 5 băng (MBC0)": "5バンドコンプ (MBC0)",
+    "Nén tổng phim (SBC0)": "映画マスターコンプ (SBC0)",
+    "Nên bật để tự kích lại sau khi khởi động lại máy": "再起動後に自動復旧するため有効化を推奨します",
+    "Nút Dán": "貼り付けボタン",
+    "Nút Lịch sử": "履歴ボタン",
+    "Nút Mở (Xác minh)": "開く (認証) ボタン",
+    "Nút Tải xuống ngay": "今すぐダウンロードボタン",
+    "Nút Xóa": "クリアボタン",
+    "Nếu công tắc bị mờ (Cài đặt bị hạn chế), hãy bấm Mở khóa cài đặt bị hạn chế, chọn dấu 3 chấm ở góc trên bên phải rồi chọn Cho phép cài đặt bị hạn chế, sau đó quay lại gạt bật.": "スイッチがグレーアウトしている (制限付き設定) 場合は、「制限付き設定を解除」を押し、右上の「︙」から「制限付き設定を許可」を選んだあと戻ってオンにしてください。",
+    "Nếu đóng ứng dụng bị mất chỉnh âm, hãy giữ Vexel trong đa nhiệm (không vuốt xóa) khi nghe nhạc hoặc xem phim. Lúc không dùng có thể đóng đi, khi cần chỉ mở lại Vexel rồi bấm phím Home ra ngoài. Nếu muốn vuốt xóa hẳn Vexel khỏi đa nhiệm mà vẫn giữ tiếng, hãy chuyển sang chế độ Nâng cao (Shizuku).": "アプリを閉じて音が戻る場合は、音楽や動画の再生中に Vexel をマルチタスク履歴からスワイプ終了せず残してください。使わない時は閉じても構いませんが、使う際は Vexel を開いてホームボタンで戻ってください。履歴から消しても効果を維持したい場合は高度モード (Shizuku) に切り替えてください。",
+    "Nội dung Vexel": "Vexel メディア",
+    "Nội dung vừa tải": "直近のダウンロード",
+    "Pha âm 1 chạm:": "ワンタップサウンド調整:",
+    "Phiên bản": "バージョン",
+    "Phát": "再生",
+    "Phát nhạc thử": "テスト音楽を再生",
+    "Phát sóng rung tần số thấp 165 Hz trong 15 giây giúp rung nhẹ màng loa để đẩy hơi ẩm và bụi mịn. Nên úp loa xuống dưới và tăng âm lượng khoảng 80%.": "165 Hz の低周波を15秒間再生し、スピーカー振動板を軽く震わせて水分や微細なホコリを排出します。スピーカーを下向きにし、音量を約80%に上げることを推奨します。",
+    "Phát tần số này": "この周波数を再生",
+    "Phát âm mẫu riêng từng loa để so sánh độ lớn loa trên và loa dưới, sau đó kéo thanh Cân bằng ngay bên dưới cho 2 bên đều nhau.": "上下スピーカーのテスト音を個別に再生して音量を比べ、下のバランススライダーで左右のバランスを均一に調整してください。",
+    "Phòng thí nghiệm âm thanh": "サウンドラボ",
+    "Phản hồi mới từ nhà phát triển": "開発者からの新しい返信",
+    "Phản hồi từ nhà phát triển": "開発者からの返信",
+    "Phản hồi từ nhà phát triển Vexel": "Vexel 開発者からの返信",
+    "Quay lại": "戻る",
+    "Quyền Admin đang bật": "Admin 権限が有効です",
+    "Quyền truy cập thông báo": "通知アクセス権限",
+    "Quét mã QR hoặc xem quảng cáo ngắn ủng hộ": "QR コード読み取りまたは短い広告視聴で応援",
+    "Quét tần số": "周波数スイープ",
+    "Quét từng tần số để phát hiện dải nào khiến loa bị rè, sau đó vào EQ Chi tiết hạ nhẹ đúng cột tương ứng.": "各周波数を順に鳴らしてスピーカーがビビる帯域を特定し、詳細 EQ で該当バンドを少し下げてください。",
+    "Quét tự động": "自動スイープ",
+    "Quảng cáo chưa sẵn sàng, thử bấm lại sau vài giây nhé!": "広告の準備ができていません。数秒後に再度お試しください。",
+    "Sai mã quản trị": "管理者コードが違います",
+    "Sao chép": "コピー",
+    "Shizuku tích hợp đang chạy (Shell đa luồng)": "内蔵 Shizuku 稼働中 (マルチスレッド Shell)",
+    "Shizuku tích hợp đã sẵn sàng!": "内蔵 Shizuku の準備が整いました！",
+    "Siêu cô đơn × Sao mình chưa nắm tay nhau": "Siêu cô đơn × Sao mình chưa nắm tay nhau",
+    "So sánh Cơ bản và Nâng cao": "基本モードと高度モードの比較",
+    "So sánh nhanh Cơ bản và Nâng cao": "基本と高度のクイック比較",
+    "So sánh độ dày ấm của nhạc cụ nền và tiếng bass trung.": "伴奏楽器の厚みと中低音ベースの温かみを比較します。",
+    "Sáng": "ライト",
+    "Sáng rõ": "明瞭・クリア",
+    "Sóng nhạc": "波形表示",
+    "Sóng nhạc: Bật": "波形表示: オン",
+    "Sôi động": "ダイナミック",
+    "Sôi động & Sáng": "ダイナミック＆ブライト",
+    "Sôi động bùng nổ": "パワフルで迫力満点",
+    "Sơn Tùng M-TP - Supercar Vanxi Remix": "Sơn Tùng M-TP - Supercar Vanxi Remix",
+    "Sửa tim": "いいね数を編集",
+    "Tai nghe dây": "有線イヤホン",
+    "Thanh Dock nổi": "フローティング Dock",
+    "Thanh bên": "サイドバー",
+    "Thanh thông báo và Widget": "通知パネルとウィジェット",
+    "Thanh điều hướng Dock": "Dock ナビゲーションバー",
+    "Thiên sáng & Lời": "高音・ボーカル重視",
+    "Thiên trầm": "低音重視",
+    "Thiết bị chưa Root.": "端末は Root 化されていません。",
+    "Thiết bị chưa có quyền Root hoặc bạn đã từ chối.": "Root 権限がないか、許可が拒否されました。",
+    "Thiết bị không hỗ trợ chọn thư mục hệ thống": "この端末はシステムフォルダ選択に対応していません",
+    "Thiết bị này hạn chế đọc phổ âm thanh hệ thống": "この端末はシステム音声スペクトルの取得を制限しています",
+    "Thu gọn": "折りたたむ",
+    "Thêm": "追加",
+    "Thêm video": "動画を追加",
+    "Thêm video (<50MB)": "動画を追加 (<50MB)",
+    "Thêm ô lên thanh thông báo": "通知パネルにタイルを追加",
+    "Thích": "いいね",
+    "Thông báo khi nhà phát triển Vexel phản hồi góp ý của bạn": "Vexel 開発者から返信があった際に通知します",
+    "Thông minh": "スマート",
+    "Thông số DSP Mi 10S": "Mi 10S DSP パラメータ",
+    "Thông số quang học chi tiết": "光学詳細パラメータ",
+    "Thư mục lưu đầu ra": "保存先フォルダ",
+    "Thư viện": "ライブラリ",
+    "Thư viện Vexel": "Vexel ライブラリ",
+    "Thư viện đang trống": "ライブラリは空です",
+    "Thủy tinh quang học": "光学ガラス",
+    "Tinh chỉnh sâu": "詳細チューニング",
+    "Tiến trình tải ngầm": "バックグラウンド処理状況",
+    "Tiến trình tải ngầm Vexel": "Vexel バックグラウンド処理",
+    "Tiếng trầm chắc và sáng rõ cho loa kép.": "デュアルスピーカー向けの引き締まった低音とクリアな高音。",
+    "Tiện ích": "ウィジェット",
+    "Toàn bộ": "すべて",
+    "Trang cá nhân": "プロフィール",
+    "Trang cá nhân Douyin": "Douyin プロフィール",
+    "Trang cá nhân TikTok": "TikTok プロフィール",
+    "Trái / Phải": "左 / 右",
+    "Tránh hệ thống tự tắt chỉnh âm khi khóa màn hình": "画面ロック時にサウンド調整が自動停止するのを防ぎます",
+    "Trên 60 tuổi": "60歳超",
+    "Trước": "前へ",
+    "Trượt để chọn khung hình ảnh tĩnh bạn muốn lưu": "スライドして保存したい静止画フレームを選択",
+    "Trượt để chọn đoạn clip Ảnh động bạn muốn chụp": "スライドしてキャプチャしたいライブフォトの区間を選択",
+    "Trả loa về âm thanh gốc sau khi tạm dừng nhạc": "音楽の一時停止後にスピーカーを原音へ戻す",
+    "Trầm sâu êm tai": "深みのある心地よい低音",
+    "Trầm sâu ấm áp": "深く温かみのある低音",
+    "Trầm tối đa": "最大低音",
+    "Trầm ấm": "ウォームベース",
+    "Trầm ấm & Vocal": "ウォームベース＆ボーカル",
+    "Trắc nghiệm 5 vòng A/B tạo EQ hợp tai": "5問の A/B テストで好みに合う EQ を作成",
+    "Trắng": "ホワイト",
+    "Trống căng rõ lời": "キレのあるドラム＆明瞭ボーカル",
+    "Tài khoản Douyin": "Douyin アカウント",
+    "Tách MP3 320k": "320k MP3 抽出",
+    "Tán sắc quang phổ RGB": "RGB 分光分散",
+    "Tên cấu hình (vd: Bass gọn rõ lời)": "プリセット名 (例: クリア低音ボーカル)",
+    "Tên hiển thị (tùy chọn)": "表示名 (任意)",
+    "Tìm Vexel và bật Tự khởi chạy": "Vexel を探して自動起動をオンにしてください",
+    "Tìm Vexel và gạt bật": "Vexel を探してオンにしてください",
+    "Tìm gu âm thanh": "好みのサウンド診断",
+    "Tìm theo hãng hoặc tên cấu hình...": "メーカーまたはプリセット名で検索...",
+    "Tìm và bật mục Vexel Giữ chỉnh âm Harman": "「Vexel Harman調整維持」を探してオンにしてください",
+    "Tùy chỉnh âm thanh": "サウンドカスタマイズ",
+    "Tùy chọn nhà phát triển": "開発者向けオプション",
+    "Tăng nhẹ trầm sâu và độ rõ lời thoại.": "重低音とセリフの明瞭さを適度に強化します。",
+    "Tăng trầm tối đa": "最大低音ブースト",
+    "Tạm dừng": "一時停止",
+    "Tạo caption mới": "新しいキャプションを作成",
+    "Tải chất lượng cao nhất": "最高画質でダウンロード",
+    "Tải chất lượng cao nhất (4K / Gốc)": "最高画質でダウンロード (4K / オリジナル)",
+    "Tải gần đây": "最近のダウンロード",
+    "Tải lại": "再ダウンロード",
+    "Tải ngầm khi chia sẻ video": "動画共有時にバックグラウンドダウンロード",
+    "Tải thêm bài đăng": "さらに投稿を読み込む",
+    "Tải thất bại. Vui lòng kiểm tra kết nối mạng và thử lại.": "ダウンロードに失敗しました。ネットワーク接続を確認して再試行してください。",
+    "Tải video": "動画をダウンロード",
+    "Tải và cài đặt": "ダウンロードしてインストール",
+    "Tải về": "ダウンロード",
+    "Tải xuống Vexel": "Vexel ダウンロード",
+    "Tải xuống hoàn tất": "ダウンロード完了",
+    "Tải xuống ngay": "今すぐダウンロード",
+    "Tất cả": "すべて",
+    "Tất cả hãng": "すべてのメーカー",
+    "Tập trung giọng hát tự nhiên, mở loa lớn không chói.": "自然なボーカルを際立たせ、大音量でも耳障りになりません。",
+    "Tắt": "オフ",
+    "Tắt Admin": "Admin オフ",
+    "Tắt luôn Harman khi hết giờ": "タイマー終了時に Harman もオフにする",
+    "Tắt viền": "枠線オフ",
+    "Tốc độ": "速度",
+    "Tối": "ダーク",
+    "Tối đa 5 ảnh.": "画像は最大5枚までです。",
+    "Tối ưu theo độ tuổi": "年齢に合わせた最適化",
+    "Tự bật khi khởi động lại máy": "端末の再起動時に自動有効化",
+    "Tự cân bằng": "自動バランス",
+    "Tự cân bằng theo âm lượng": "音量連動オートバランス",
+    "Tự khởi chạy (Xiaomi, Vivo, OPPO)": "自動起動 (Xiaomi, Vivo, OPPO)",
+    "Tự kích lại chỉnh âm sau khi mở máy khi đã bật Quyền thông báo và Tự khởi chạy.": "通知アクセスと自動起動が有効な場合、起動後にサウンド調整を自動で再開します。",
+    "Tự mở rộng các mẫu trong series": "同シリーズの機種を自動展開",
+    "Tự nhận diện Nhạc, Video hoặc Giọng nói theo ứng dụng đang phát.": "再生中のアプリに応じて音楽・動画・音声を自動判別します。",
+    "Tự nhận diện link clipboard": "クリップボードのリンクを自動検出",
+    "Tự đổi cấu hình theo thiết bị": "出力デバイスに応じて自動切替",
+    "Tự động": "自動",
+    "Tự động ghi lại hoạt động âm thanh khi bạn chuyển bài. Ngay sau khi chuyển bài bị mất chỉnh âm, hãy bấm nút bên dưới để gửi toàn bộ nhật ký về cho nhà phát triển.": "曲送り時の音声動作を自動記録します。曲変更直後にサウンド調整が切れた場合は、下のボタンから診断ログを開発者へ送信してください。",
+    "Tự động kiểm tra": "自動チェック",
+    "Tự động theo hệ thống": "システム設定に従う",
+    "Tự động và hệ thống": "自動とシステム",
+    "Vexel - Tải hàng loạt xong": "Vexel - 一括ダウンロード完了",
+    "Vexel - Tải nhạc xong": "Vexel - 音声ダウンロード完了",
+    "Vexel - Tải video xong": "Vexel - 動画ダウンロード完了",
+    "Vexel - Tải xong": "Vexel - ダウンロード完了",
+    "Vexel - Đang tải nền": "Vexel - バックグラウンドダウンロード中",
+    "Vexel - Đang xử lý": "Vexel - 処理中",
+    "Vexel Chỉnh âm Harman Kardon": "Vexel Harman Kardon サウンド調整",
+    "Vexel Giữ chỉnh âm Harman": "Vexel Harman 調整維持",
+    "Vexel Shizuku - Đang tìm dịch vụ ghép nối": "Vexel Shizuku - ペアリングサービスを検索中",
+    "Vexel Shizuku tích hợp": "Vexel 内蔵 Shizuku",
+    "Vexel đang tải ngầm...": "Vexel バックグラウンドダウンロード中...",
+    "Vexel • Lỗi tải": "Vexel • ダウンロードエラー",
+    "Vexel • Lỗi tải ngầm": "Vexel • バックグラウンド保存エラー",
+    "Vexel • Tải hoàn tất!": "Vexel • ダウンロード完了！",
+    "Vexel • Tải nhanh": "Vexel • クイックダウンロード",
+    "Vexel • Tải thất bại": "Vexel • ダウンロード失敗",
+    "Vexel • Tải xong!": "Vexel • ダウンロード完了！",
+    "Vexel • Đang tải ngầm": "Vexel • バックグラウンドダウンロード中",
+    "Video này đã được tải trước đó. Chọn chất lượng bên dưới để tải lại.": "この動画はダウンロード済みです。再ダウンロードする画質を選択してください。",
+    "Video vượt quá 50 MB, vui lòng chọn video dưới 50 MB.": "動画が 50 MB を超えています。50 MB 未満の動画を選択してください。",
+    "Viết bình luận...": "コメントを入力...",
+    "Vocal nổi": "ボーカル重視",
+    "Vui lòng đợi trong giây lát": "しばらくお待ちください",
+    "Vuốt để chọn ảnh bìa": "スワイプしてカバー画像を選択",
+    "Ví dụ: Nhạc chill đêm": "例: 夜のリラックスBGM",
+    "Vòng 1/5: Lực trầm sâu": "第1問/5: 重低音の深さ",
+    "Vòng 2/5: Độ ấm thân tiếng": "第2問/5: 中音域の温かみ",
+    "Vòng 3/5: Độ nổi giọng hát": "第3問/5: ボーカルの存在感",
+    "Vòng 4/5: Độ sáng và chi tiết": "第4問/5: 明るさと解像感",
+    "Vòng 5/5: Phong cách tổng thể": "第5問/5: 全体のサウンド傾向",
+    "Về tâm": "中央に戻す",
+    "Vệ sinh & test loa": "スピーカー清掃・テスト",
+    "Vừa xong": "たった今",
+    "Xem phim sáng rõ": "映画クリアモード",
+    "Xem quảng cáo ủng hộ (Miễn phí)": "広告を見て応援 (無料)",
+    "Xem trước hiệu ứng thủy tinh (chạm hoặc vuốt)": "ガラス効果プレビュー (タップまたはスワイプ)",
+    "Xem tất cả": "すべて表示",
+    "Xuất": "書き出し",
+    "Xuất mã": "コードを出力",
+    "Xuất thất bại — thử lại với video MP4 chuẩn.": "書き出しに失敗しました。標準的な MP4 動画で再試行してください。",
+    "Xác minh": "認証",
+    "Xác nhận": "確認",
+    "Xác thực Admin": "Admin 認証",
+    "Xóa": "削除",
+    "Xóa bài": "投稿を削除",
+    "Xóa bài đăng?": "投稿を削除しますか？",
+    "Xóa bình luận": "コメントを削除",
+    "Xóa cấu hình EQ?": "EQ プリセットを削除しますか？",
+    "Xóa khỏi máy": "端末から削除",
+    "Xóa preset": "プリセットを削除",
+    "Xóa tất cả": "すべて削除",
+    "Xóa video hiện tại khỏi danh sách chỉnh sửa": "現在の動画を編集リストから削除",
+    "Xóa đã chọn": "選択項目を削除",
+    "Xử lý thành công": "処理が完了しました",
+    "Xử lý thất bại": "処理に失敗しました",
+    "Xử lý và lưu file mới": "処理して新規ファイルとして保存",
+    "Yêu thích": "お気に入り",
+    "\nĐính kèm: 1 video": "\n添付: 動画 1本",
+    "Đính kèm: 1 video": "添付: 動画 1本",
+    "{brand_tag} : Hashtag hãng (#iphone)": "{brand_tag} : メーカータグ (#iphone)",
+    "{brand} : Tên hãng (iPhone, Samsung, Vivo, Xiaomi)": "{brand} : メーカー名 (iPhone, Samsung, Vivo, Xiaomi)",
+    "{model_tags} : Chuỗi hashtag từng dòng máy": "{model_tags} : 機種別ハッシュタグ一覧",
+    "{models} : Danh sách dòng máy (cách nhau dấu phẩy)": "{models} : 機種名リスト (カンマ区切り)",
+    "{raw} : Giữ nguyên tiêu đề gốc": "{raw} : 元のタイトルをそのまま保持",
+    "Áp dụng": "適用",
+    "Áp dụng & Lưu": "適用して保存",
+    "Áp dụng Thủy tinh quang học cho từng nút": "各ボタンに光学ガラス効果を適用",
+    "Âm gốc": "原音",
+    "Âm lượng": "音量",
+    "Âm sáng (Treble)": "高音 (Treble)",
+    "Âm thanh A": "サウンド A",
+    "Âm thanh B": "サウンド B",
+    "Âm trầm (Bass)": "低音 (Bass)",
+    "Ô Harman Kardon đã có sẵn trên thanh thông báo": "Harman Kardon タイルはすでに通知パネルに追加されています",
+    "Đang bật": "有効",
+    "Đang chuẩn bị gửi...": "送信を準備中...",
+    "Đang chuẩn bị tải video...": "動画ダウンロードを準備中...",
+    "Đang chuẩn bị tải âm thanh...": "音声ダウンロードを準備中...",
+    "Đang chuẩn bị video...": "動画を準備中...",
+    "Đang chạy": "実行中",
+    "Đang chạy quyền Root": "Root 権限で実行中",
+    "Đang chạy trực tiếp qua Root (uid=0)": "Root (uid=0) 経由で直接実行中",
+    "Đang dò cổng ghép nối không dây...": "ワイヤレスペアリングポートを検出中...",
+    "Đang dùng": "使用中",
+    "Đang ghép hình + tiếng không nén...": "映像と非圧縮音声を結合中...",
+    "Đang giảm nhỏ âm lượng từ từ...": "音量を徐々に下げています...",
+    "Đang gửi nội dung góp ý...": "フィードバックを送信中...",
+    "Đang gửi...": "送信中...",
+    "Đang kiểm tra bản cập nhật mới...": "新しいアップデートを確認中...",
+    "Đang kiểm tra...": "確認中...",
+    "Đang kết nối máy chủ cập nhật...": "アップデートサーバーに接続中...",
+    "Đang kết nối máy chủ...": "サーバーに接続中...",
+    "Đang làm mới Gỡ lỗi không dây...": "ワイヤレスデバッグを更新中...",
+    "Đang lọc ồn và chuẩn hóa...": "ノイズ除去と正規化を実行中...",
+    "Đang nghe": "再生中",
+    "Đang phân tích liên kết...": "リンクを解析中...",
+    "Đang quét danh sách video Douyin...": "Douyin 動画リストを取得中...",
+    "Đang trích xuất âm thanh nhẹ (128kbps)...": "軽量音声 (128kbps) を抽出中...",
+    "Đang trích xuất ảnh bìa...": "カバー画像を抽出中...",
+    "Đang tải ngầm nhạc nền MP3...": "MP3 BGM をバックグラウンドダウンロード中...",
+    "Đang tải nhạc nền nhẹ...": "軽量 BGM をダウンロード中...",
+    "Đang tải quảng cáo ủng hộ, vui lòng chờ 2 đến 3 giây...": "応援広告を読み込んでいます。2〜3秒お待ちください...",
+    "Đang tải song song 3 luồng tốc độ cao...": "3スレッド高速並列ダウンロード中...",
+    "Đang tải thêm bài đăng...": "さらに投稿を読み込み中...",
+    "Đang tải video": "動画をダウンロード中",
+    "Đang tải video chất lượng cao...": "高画質動画をダウンロード中...",
+    "Đang tải âm thanh": "音声をダウンロード中",
+    "Đang tải âm thanh gốc...": "オリジナル音声をダウンロード中...",
+    "Đang tải âm thanh...": "音声をダウンロード中...",
+    "Đang tải...": "読み込み中...",
+    "Đang tắt": "無効",
+    "Đang tắt (Âm gốc)": "オフ (原音)",
+    "Đang tự dò cổng Gỡ lỗi không dây...": "ワイヤレスデバッグポートを自動検出中...",
+    "Đang xuất...": "書き出し中...",
+    "Đang xử lý & cắt đoạn video...": "動画をトリミング処理中...",
+    "Đang xử lý video...": "動画を処理中...",
+    "Đang xử lý...": "処理中...",
+    "Đang đo...": "計測中...",
+    "Đang đóng gói Ảnh động chuẩn máy...": "端末規格のライブフォトを作成中...",
+    "Đang đếm ngược": "カウントダウン中",
+    "Đang đọc video gốc...": "元動画を読み込み中...",
+    "Đen": "ブラック",
+    "Đi tới mục cần bật": "設定項目へ移動",
+    "Điều hướng & Bố cục": "ナビゲーションとレイアウト",
+    "Điện tử": "エレクトロニック",
+    "Đã bật quyền Admin": "Admin 権限を有効にしました",
+    "Đã bật thông báo ghép nối. Bật Gỡ lỗi không dây rồi chọn Ghép nối bằng mã và nhập 6 số lên thông báo.": "ペアリング通知を有効にしました。ワイヤレスデバッグを開き、コードでペア設定して通知欄に6桁を入力してください。",
+    "Đã bỏ ghim": "ピン留めを解除しました",
+    "Đã chia sẻ lên cộng đồng": "コミュニティに共有しました",
+    "Đã cấu hình": "設定済み",
+    "Đã dừng": "停止済み",
+    "Đã dừng dịch vụ Shizuku": "Shizuku サービスを停止しました",
+    "Đã ghim bài": "投稿をピン留めしました",
+    "Đã ghép nối và kích hoạt Shizuku tích hợp thành công!": "ペアリングと内蔵 Shizuku の有効化に成功しました！",
+    "Đã ghép nối, bấm Bắt đầu để kích hoạt": "ペアリング完了。「開始」を押して有効化してください",
+    "Đã gửi góp ý, cảm ơn bạn!": "フィードバックを送信しました。ありがとうございます！",
+    "Đã gửi nội dung...": "送信しました...",
+    "Đã gửi xong!": "送信完了！",
+    "Đã hiểu": "了解",
+    "Đã hoàn tất phân tích gu nghe của bạn": "サウンド診断が完了しました",
+    "Đã hủy tải xuống.": "ダウンロードをキャンセルしました。",
+    "Đã hủy xóa tệp.": "ファイル削除をキャンセルしました。",
+    "Đã kiểm tra lại": "再確認しました",
+    "Đã kích hoạt Shizuku thành công!": "Shizuku を有効化しました！",
+    "Đã kích hoạt Shizuku tích hợp!": "内蔵 Shizuku を有効化しました！",
+    "Đã kích hoạt trực tiếp qua Root!": "Root 経由で直接有効化しました！",
+    "Đã kết nối": "接続済み",
+    "Đã lưu mã QR vào DCIM/Vexel!": "QR コードを DCIM/Vexel に保存しました！",
+    "Đã sao chép & lưu vào Thư viện!": "コピーしてライブラリに保存しました！",
+    "Đã sao chép bản dịch!": "翻訳をコピーしました！",
+    "Đã sao chép caption!": "キャプションをコピーしました！",
+    "Đã sao chép tiêu đề!": "タイトルをコピーしました！",
+    "Đã thêm ô Harman Kardon lên thanh thông báo": "Harman Kardon タイルを通知パネルに追加しました",
+    "Đã tùy chỉnh": "カスタム",
+    "Đã tải %.1f MB...": "%.1f MB ダウンロード済み...",
+    "Đã tắt": "無効にしました",
+    "Đã tắt chỉnh âm, đang phát âm thanh gốc": "サウンド調整をオフにしました (原音再生中)",
+    "Đã tắt quyền Admin": "Admin 権限を無効にしました",
+    "Đã xóa bài đăng": "投稿を削除しました",
+    "Đã xóa vĩnh viễn tệp khỏi máy!": "端末からファイルを完全に削除しました！",
+    "Đã xảy ra lỗi khi tải.": "ダウンロード中にエラーが発生しました。",
+    "Đã xử lý xong (lưu tạm trong ứng dụng)": "処理完了 (アプリ内に一時保存)",
+    "Đã áp dụng cấu hình EQ từ mã chia sẻ": "共有コードの EQ プリセットを適用しました",
+    "Đã áp dụng và lưu \"Gu của tôi\"": "「マイスタイル」を適用して保存しました",
+    "Đã đồng bộ cookie trình duyệt!": "ブラウザの Cookie を同期しました！",
+    "Đóng": "閉じる",
+    "Đăng ngay": "今すぐ投稿",
+    "Đăng nhập": "ログイン",
+    "Đăng nhập xác minh": "認証ログイン",
+    "Đăng nhập xác minh Douyin": "Douyin 認証ログイン",
+    "Đẩy nước": "水抜き",
+    "Đẩy nước 165 Hz, test Trái/Phải, quét rè": "165 Hz 水抜き、左右テスト、音割れスイープ",
+    "Đặt lại": "リセット",
+    "Đặt lại 0 dB": "0 dB にリセット",
+    "Đặt tên ngắn cho cấu hình 10 dải tần và Preamp hiện tại để chọn nhanh về sau.": "現在の10バンド EQ と Preamp 設定に短い名前を付けて、あとで素早く選択できるようにします。",
+    "Đặt ảnh bìa": "カバーに設定",
+    "Để sau": "あとで",
+    "Để trống để dùng dịch miễn phí": "空欄で無料翻訳を使用",
+    "Định dạng hệ thống": "システム設定",
+    "Định dạng mặc định": "デフォルト形式",
+    "Đồng quê": "カントリー",
+    "Đổi file": "ファイル変更",
+    "Đổi kiểu xem": "表示切替",
+    "Đổi video (1/1)": "動画を変更 (1/1)",
+    "Độ bo góc thẻ & nút": "カード・ボタンの角丸",
+    "Độ bóng viền gương (Specular)": "エッジ光沢 (Specular)",
+    "Độ dài": "長さ",
+    "Độ dài ảnh động": "ライブフォトの長さ",
+    "Độ dày viền thẻ": "カード枠線の太さ",
+    "Độ khúc xạ viền": "エッジ屈折率",
+    "Độ mờ nền (Blur)": "背景ぼかし (Blur)",
+    "Độ phân giải cao nhất tùy thuộc vào bài đăng (tối đa 4K)": "投稿に応じた最高解像度 (最大 4K)",
+    "Độ phân giải xuất": "書き出し解像度",
+    "Độ sáng nền kính (Từ tối đến sáng)": "ガラス背景の明るさ (暗〜明)",
+    "Độ đậm nhạt màu kính Gradient": "グラデーションガラスの濃さ",
+    "Độ đục kính": "ガラスの不透明度",
+    "Động cơ gốc": "標準エンジン",
+    "Ưu tiên cắt gốc không nén": "無劣化ネイティブトリミングを優先",
+    "ẢNH": "写真",
+    "Ảnh": "写真",
+    "Ảnh bìa": "カバー画像",
+    "Ảnh tĩnh": "静止画",
+    "Ảnh động": "ライブフォト",
+    "Ảnh động Vivo": "Vivo ライブフォト",
+    "Ảnh động Xiaomi": "Xiaomi ライブフォト",
+    "Ảnh động và Tải xuống": "ライブフォトとダウンロード",
+    "ảnh": "枚",
+    "Ấm áp": "ウォーム",
+    "Ẩn nhập mã ghép nối thủ công": "手動ペアリング入力を隠す",
+    "Ốp lưng gọn": "シンプルケース",
+    "Ốp lưng iPhone 17 Pro Max": "iPhone 17 Pro Max ケース",
+    "Ốp lưng quốc tế": "グローバルケース",
+    "Ốp lưng {models} {brand_tag} {model_tags}": "{models} ケース {brand_tag} {model_tags}",
+    "Ốp lưng {models} {model_tags} #phonecase #frostedphonecase #premiumphonecase": "{models} ケース {model_tags} #phonecase #frostedphonecase #premiumphonecase",
+    "Ủng hộ": "応援",
+    "Ủng hộ Yiang": "Yiang を応援",
+    "Ủng hộ Yiang một ly cà phê": "Yiang にコーヒーを一杯奢る",
+    "♪ Chỉ tải nhạc nền MP3": "♪ BGM (MP3) のみダウンロード",
+    "⚠️ Đã tải trước đó — Bấm chọn bên dưới để tải lại": "⚠️ ダウンロード済み — 下から選んで再ダウンロード",
+    "Theo ngôn ngữ máy": "システム言語に従う",
+    "Ngôn ngữ": "言語"
+  },
+  "patterns": [
+    [
+      "^Đang bật (.+)$",
+      "$1 有効"
+    ],
+    [
+      "^Biểu đồ · (.+)$",
+      "グラフ · $1"
+    ],
+    [
+      "^(\\d+) phút$",
+      "$1分"
+    ],
+    [
+      "^(\\d+) giờ$",
+      "$1時間"
+    ],
+    [
+      "^(\\d+) ngày$",
+      "$1日"
+    ],
+    [
+      "^(\\d+(?:[.,]\\d+)?) giây$",
+      "$1秒"
+    ],
+    [
+      "^(\\d+) video, (\\d+) ảnh$",
+      "動画 $1本、写真 $2枚"
+    ],
+    [
+      "^(\\d+) Ảnh động \\((.+)\\)$",
+      "$1枚のライブフォト ($2)"
+    ],
+    [
+      "^(\\d+) ảnh$",
+      "$1枚の写真"
+    ],
+    [
+      "^(\\d+) bài đăng, chạm vào video để tải$",
+      "$1件の投稿、動画をタップしてダウンロード"
+    ],
+    [
+      "^ẢNH \\((\\d+)\\)$",
+      "写真 ($1)"
+    ],
+    [
+      "^Ảnh (\\d+)/(\\d+) · (.+)$",
+      "写真 $1/$2 · $3"
+    ],
+    [
+      "^Ảnh (\\d+)$",
+      "写真 $1"
+    ],
+    [
+      "^Ảnh động (\\d+)/(\\d+): (.+) \\((\\d+)%\\)$",
+      "ライブフォト $1/$2: $3 ($4%)"
+    ],
+    [
+      "^Ảnh động (\\d+) \\((.+)\\)$",
+      "ライブフォト $1 ($2)"
+    ],
+    [
+      "^Chọn Ảnh động để tải \\((\\d+)/(\\d+)\\)$",
+      "ダウンロードするライブフォトを選択 ($1/$2)"
+    ],
+    [
+      "^Chọn Ảnh động \\((\\d+)/(\\d+)\\)$",
+      "ライブフォトを選択 ($1/$2)"
+    ],
+    [
+      "^Chọn ảnh để tải \\((\\d+)/(\\d+)\\)$",
+      "ダウンロードする写真を選択 ($1/$2)"
+    ],
+    [
+      "^Chọn ảnh \\((\\d+)/(\\d+)\\)$",
+      "写真を選択 ($1/$2)"
+    ],
+    [
+      "^Đang chọn \\((\\d+)\\)$",
+      "選択中 ($1)"
+    ],
+    [
+      "^Đã chọn (\\d+)/(\\d+)$",
+      "$1/$2 選択中"
+    ],
+    [
+      "^Lưới \\((\\d+)\\)$",
+      "グリッド ($1)"
+    ],
+    [
+      "^Lịch sử tải xuống \\((\\d+)\\)$",
+      "ダウンロード履歴 ($1)"
+    ],
+    [
+      "^Thêm ảnh \\((\\d+)/(\\d+)\\)$",
+      "画像を追加 ($1/$2)"
+    ],
+    [
+      "^Đã tải siêu tốc (\\d+)/(\\d+) bài đăng, bỏ qua (\\d+) trùng, (\\d+) lỗi$",
+      "超高速ダウンロード完了: $1/$2件 (重複 $3件スキップ、エラー $4件)"
+    ],
+    [
+      "^Đã tải siêu tốc (\\d+)/(\\d+) bài đăng, bỏ qua (\\d+) trùng$",
+      "超高速ダウンロード完了: $1/$2件 (重複 $3件スキップ)"
+    ],
+    [
+      "^Đã tải siêu tốc (\\d+)/(\\d+) bài đăng, (\\d+) lỗi$",
+      "超高速ダウンロード完了: $1/$2件 (エラー $3件)"
+    ],
+    [
+      "^Đã tải siêu tốc (\\d+)/(\\d+) bài đăng$",
+      "超高速ダウンロード完了: $1/$2件"
+    ],
+    [
+      "^Đã tải xong (\\d+)/(\\d+) bài đăng, bỏ qua (\\d+) trùng, (\\d+) lỗi$",
+      "$1/$2件の投稿をダウンロード完了 (重複 $3件スキップ、エラー $4件)"
+    ],
+    [
+      "^Đã tải xong (\\d+)/(\\d+) bài đăng, bỏ qua (\\d+) trùng$",
+      "$1/$2件の投稿をダウンロード完了 (重複 $3件スキップ)"
+    ],
+    [
+      "^Đã tải xong (\\d+)/(\\d+) bài đăng, (\\d+) lỗi$",
+      "$1/$2件の投稿をダウンロード完了 (エラー $3件)"
+    ],
+    [
+      "^Đã tải xong (\\d+)/(\\d+) bài đăng$",
+      "$1/$2件の投稿をダウンロード完了"
+    ],
+    [
+      "^Đang tải song song: đã lưu (\\d+)/(\\d+) \\(bỏ qua (\\d+) trùng\\)\\.\\.\\.$",
+      "並列ダウンロード中: $1/$2 保存済み (重複 $3件スキップ)..."
+    ],
+    [
+      "^Đang tải song song: đã lưu (\\d+)/(\\d+)\\.\\.\\.$",
+      "並列ダウンロード中: $1/$2 保存済み..."
+    ],
+    [
+      "^Đã lưu (\\d+)/(\\d+) \\(bỏ qua (\\d+) trùng\\)$",
+      "$1/$2 保存済み (重複 $3件スキップ)"
+    ],
+    [
+      "^Đã lưu (\\d+)/(\\d+)$",
+      "$1/$2 保存済み"
+    ],
+    [
+      "^Tải song song 3 luồng, (\\d+)/(\\d+) xong$",
+      "3スレッド並列ダウンロード: $1/$2 完了"
+    ],
+    [
+      "^Tải xuống (\\d+) mục đã chọn$",
+      "選択した $1件をダウンロード"
+    ],
+    [
+      "^Tải xuống (\\d+) (.+) đã chọn$",
+      "選択した $1件 ($2) をダウンロード"
+    ],
+    [
+      "^Tải ngầm (\\d+) ảnh đã chọn$",
+      "選択した $1枚をバックグラウンド保存"
+    ],
+    [
+      "^Tải xuống thành công \\((.+)\\)$",
+      "ダウンロード完了 ($1)"
+    ],
+    [
+      "^Vexel - Tải hàng loạt \\((\\d+)/(\\d+)\\)$",
+      "Vexel - 一括ダウンロード ($1/$2)"
+    ],
+    [
+      "^Vexel • Đang tải ngầm \\((\\d+)%\\)$",
+      "Vexel • バックグラウンドダウンロード中 ($1%)"
+    ],
+    [
+      "^Đang tải ngầm (\\d+) ảnh\\.\\.\\.$",
+      "$1枚の画像をバックグラウンド保存中..."
+    ],
+    [
+      "^Đang tải nhanh song song (\\d+) bài đăng\\.\\.\\.$",
+      "$1件の投稿を高速並列ダウンロード中..."
+    ],
+    [
+      "^Đang tải siêu tốc (\\d+) bài đăng từ trang cá nhân\\.\\.\\.$",
+      "プロフィールから $1件の投稿を超高速ダウンロード中..."
+    ],
+    [
+      "^Đang tải song song (\\d+)/(\\d+)\\.\\.\\.$",
+      "並列ダウンロード中 $1/$2..."
+    ],
+    [
+      "^Đang tải ảnh (\\d+)/(\\d+)\\.\\.\\.$",
+      "画像をダウンロード中 $1/$2..."
+    ],
+    [
+      "^Đang tải video (\\d+)% \\((.+)\\)$",
+      "動画を転送中 $1% ($2)"
+    ],
+    [
+      "^Đang tải video (\\d+)%$",
+      "動画を転送中 $1%"
+    ],
+    [
+      "^Đã tải (\\d+(?:[.,]\\d+)?) MB\\.\\.\\.$",
+      "$1 MB ダウンロード済み..."
+    ],
+    [
+      "^Đã tải (\\d+)/(\\d+) \\(lỗi: (.+)\\)$",
+      "$1/$2 ダウンロード済み (エラー: $3)"
+    ],
+    [
+      "^Đã xong (\\d+)/(\\d+) mục\\.\\.\\.$",
+      "$1/$2件 完了..."
+    ],
+    [
+      "^↻ Thử lại (\\d+) mục lỗi$",
+      "↻ エラー $1件を再試行"
+    ],
+    [
+      "^Đang xuất (\\d+) Ảnh động\\.\\.\\.$",
+      "$1枚のライブフォトを書き出し中..."
+    ],
+    [
+      "^Đang xuất Ảnh động\\.\\.\\. (\\d+)%$",
+      "ライブフォトを書き出し中... $1%"
+    ],
+    [
+      "^Đang đóng gói Ảnh động \\((.+)\\) (\\d+)/(\\d+)\\.\\.\\.$",
+      "ライブフォト ($1) を作成中 $2/$3..."
+    ],
+    [
+      "^Đã xuất thành công (\\d+)/(\\d+) Ảnh động vào DCIM/Camera!$",
+      "$1/$2枚のライブフォトを DCIM/Camera に書き出しました！"
+    ],
+    [
+      "^Đã lưu (\\d+)/(\\d+) ảnh vào thư viện\\.$",
+      "$1/$2枚の画像をギャラリーに保存しました。"
+    ],
+    [
+      "^Đã lưu (\\d+) Ảnh động chuẩn (.+) vào (.+)!$",
+      "$1枚の $2 ライブフォトを $3 に保存しました！"
+    ],
+    [
+      "^Đã lưu (\\d+) ảnh vào (.+)!$",
+      "$1枚の画像を $2 に保存しました！"
+    ],
+    [
+      "^Đã lưu nhạc nhẹ \\((.+)\\) vào Music/Vexel!$",
+      "軽量音声 ($1) を Music/Vexel に保存しました！"
+    ],
+    [
+      "^Đã lưu \\((.+)\\) vào (.+)$",
+      "$2 に保存しました ($1)"
+    ],
+    [
+      "^Đã lưu cấu hình \"(.+)\"$",
+      "プリセット「$1」を保存しました"
+    ],
+    [
+      "^Đã lưu vào (.+)$",
+      "$1 に保存しました"
+    ],
+    [
+      "^Đã chọn thư mục lưu: (.+)$",
+      "保存先フォルダを選択しました: $1"
+    ],
+    [
+      "^Đã tách MP3 320k: (.+)$",
+      "MP3 320k 抽出完了: $1"
+    ],
+    [
+      "^Đã xóa (\\d+) tệp khỏi máy!$",
+      "端末から $1個のファイルを削除しました！"
+    ],
+    [
+      "^Đã xóa (\\d+) caption!$",
+      "$1件のキャプションを削除しました！"
+    ],
+    [
+      "^Đã xóa (\\d+) mục lịch sử!$",
+      "$1件の履歴を削除しました！"
+    ],
+    [
+      "^Đang chạy ngầm: (.+)$",
+      "バックグラウンド実行中: $1"
+    ],
+    [
+      "^Đang áp dụng: (.+)$",
+      "適用中: $1"
+    ],
+    [
+      "^Tự động: (.+)$",
+      "自動: $1"
+    ],
+    [
+      "^Tùy chỉnh EQ · (.+)$",
+      "EQ 詳細設定 · $1"
+    ],
+    [
+      "^Đang tùy chỉnh \\((.+)\\)$",
+      "カスタム中 ($1)"
+    ],
+    [
+      "^Cấu hình chuẩn (.+)$",
+      "$1 標準プリセット"
+    ],
+    [
+      "^Cấu hình \"(.+)\" sẽ bị xóa khỏi danh sách chọn nhanh\\.$",
+      "プリセット「$1」をクイック選択リストから削除します。"
+    ],
+    [
+      "^Đã áp dụng \"(.+)\" \\((.+)\\)$",
+      "「$1」($2) を適用しました"
+    ],
+    [
+      "^Chế độ: (.+) · Hãng: (.+)$",
+      "モード: $1 · メーカー: $2"
+    ],
+    [
+      "^Chỉnh số tim · (.+)$",
+      "いいね数を編集 · $1"
+    ],
+    [
+      "^Đã cập nhật (\\d+) tim$",
+      "いいね数を $1 に更新しました"
+    ],
+    [
+      "^Xóa \"(.+)\" khỏi cộng đồng\\.$",
+      "「$1」をコミュニティから削除します。"
+    ],
+    [
+      "^Gu phù hợp: (.+)$",
+      "おすすめの傾向: $1"
+    ],
+    [
+      "^Gần cột EQ: (.+)$",
+      "近い EQ バンド: $1"
+    ],
+    [
+      "^Mã hợp lệ: Preamp (.+), (.+)$",
+      "有効なコード: Preamp $1, $2"
+    ],
+    [
+      "^Đã sao chép mã: (.+)$",
+      "コードをコピーしました: $1"
+    ],
+    [
+      "^Nhớ riêng chế độ cho loa ngoài, tai nghe và Bluetooth \\(đang dùng: (.+)\\)\\.$",
+      "スピーカー・有線イヤホン・Bluetooth ごとにモードを個別記憶 (現在: $1)"
+    ],
+    [
+      "^Âm lượng (\\d+)%: nên hạ dưới 70% để tránh rè loa\\.$",
+      "音量 $1%: 音割れ防止のため70%以下をおすすめします。"
+    ],
+    [
+      "^Trái \\+(.+)$",
+      "左 +$1"
+    ],
+    [
+      "^Phải \\+(.+)$",
+      "右 +$1"
+    ],
+    [
+      "^Còn (.+)$",
+      "残り $1"
+    ],
+    [
+      "^Dừng phát \\(còn (\\d+)s\\)$",
+      "再生停止 (残り $1秒)"
+    ],
+    [
+      "^Đã bật (.+)$",
+      "$1 を有効にしました"
+    ],
+    [
+      "^Đã tắt (.+)$",
+      "$1 を無効にしました"
+    ],
+    [
+      "^Tốc độ: (.+)$",
+      "速度: $1"
+    ],
+    [
+      "^Thời lượng sau chỉnh: (.+)$",
+      "調整後の長さ: $1"
+    ],
+    [
+      "^Vị trí ảnh bìa: (.+)$",
+      "カバー位置: $1"
+    ],
+    [
+      "^Đã đặt ảnh bìa tại (.+)$",
+      "カバーを $1 に設定しました"
+    ],
+    [
+      "^Dịch vụ Shizuku đang hoạt động \\(cổng (\\d+)\\)$",
+      "Shizuku サービス稼働中 (ポート $1)"
+    ],
+    [
+      "^Đã tìm thấy dịch vụ ghép nối \\(Cổng (\\d+)\\)$",
+      "ペアリングサービスを検出 (ポート $1)"
+    ],
+    [
+      "^Đã tìm thấy cổng ghép nối (\\d+)\\. Nhập mã ghép nối 6 số trên thông báo\\.$",
+      "ペアリングポート $1 を検出。通知欄に6桁のコードを入力してください。"
+    ],
+    [
+      "^Đã tìm thấy cổng (\\d+)\\. Nhập mã ghép nối 6 số$",
+      "ポート $1 を検出。6桁のペアリングコードを入力してください"
+    ],
+    [
+      "^Đang ghép nối cổng (\\d+)\\.\\.\\.$",
+      "ポート $1 にペアリング中..."
+    ],
+    [
+      "^Đang kết nối trực tiếp cổng (\\d+)\\.\\.\\.$",
+      "ポート $1 に直接接続中..."
+    ],
+    [
+      "^Đã kết nối trực tiếp cổng (\\d+) thành công!$",
+      "ポート $1 に直接接続しました！"
+    ],
+    [
+      "^Không kết nối được cổng (\\d+)\\. Vui lòng kiểm tra lại 5 số cổng trên màn hình Gỡ lỗi không dây\\.$",
+      "ポート $1 に接続できません。ワイヤレスデバッグ画面の5桁のポート番号を確認してください。"
+    ],
+    [
+      "^Không kết nối được cổng (\\d+)$",
+      "ポート $1 に接続できません"
+    ],
+    [
+      "^Chưa kết nối được \\(kiểm tra Gỡ lỗi không dây\\)$",
+      "未接続 (ワイヤレスデバッグを確認してください)"
+    ],
+    [
+      "^Chưa kết nối được \\((.+)\\)$",
+      "未接続 ($1)"
+    ],
+    [
+      "^Lỗi kết nối cổng (\\d+): (.+)$",
+      "ポート $1 接続エラー: $2"
+    ],
+    [
+      "^Lỗi kết nối: (.+)$",
+      "接続エラー: $1"
+    ],
+    [
+      "^Lỗi ghép nối: (.+)$",
+      "ペアリングエラー: $1"
+    ],
+    [
+      "^Không dừng được: (.+)$",
+      "停止できませんでした: $1"
+    ],
+    [
+      "^Bạn đang dùng phiên bản mới nhất \\(Vexel (.+)\\)!$",
+      "最新バージョン (Vexel $1) をお使いです！"
+    ],
+    [
+      "^Bạn đã xem đủ (\\d+) lượt hôm nay rồi, cảm ơn tấm lòng của bạn\\.$",
+      "本日の視聴上限 ($1回) に達しました。応援ありがとうございます。"
+    ],
+    [
+      "^Bạn đã ủng hộ Yiang (\\d+) lượt$",
+      "Yiang を $1回応援しました"
+    ],
+    [
+      "^Mã hỗ trợ: (.+)$",
+      "サポート ID: $1"
+    ],
+    [
+      "^Video báo lỗi · (.+)$",
+      "不具合報告動画 · $1"
+    ],
+    [
+      "^Đang gửi ảnh (\\d+)/(\\d+) \\((\\d+)%\\)$",
+      "画像を送信中 $1/$2 ($3%)"
+    ],
+    [
+      "^Đang gửi ảnh (\\d+)/(\\d+)\\.\\.\\.$",
+      "画像を送信中 $1/$2..."
+    ],
+    [
+      "^\nĐính kèm: (\\d+) ảnh$",
+      "\n添付: 画像 $1枚"
+    ],
+    [
+      "^Đính kèm: (\\d+) ảnh$",
+      "添付: 画像 $1枚"
+    ],
+    [
+      "^Đã đính kèm 1 video \\((.+)\\)$",
+      "動画 1本を添付 ($1)"
+    ],
+    [
+      "^Đã đính kèm 1 video$",
+      "動画 1本を添付"
+    ],
+    [
+      "^Đã gửi nhật ký chẩn đoán thành công \\((.+)\\)$",
+      "診断ログを送信しました ($1)"
+    ],
+    [
+      "^↩️ Trả lời máy (.+)$",
+      "↩️ 端末 $1 に返信"
+    ],
+    [
+      "^Máy chủ chưa sẵn sàng \\(HTTP (\\d+)\\)$",
+      "サーバー準備中 (HTTP $1)"
+    ],
+    [
+      "^FFmpeg lỗi mã (.+)$",
+      "FFmpeg エラーコード: $1"
+    ],
+    [
+      "^Không mở được trình cài đặt: (.+)$",
+      "インストーラーを開けません: $1"
+    ],
+    [
+      "^Không phát được file: (.+)$",
+      "ファイルを再生できません: $1"
+    ],
+    [
+      "^Không phát được nhạc thử: (.+)$",
+      "テスト音源を再生できません: $1"
+    ],
+    [
+      "^Không phát được quảng cáo \\((.+)\\)$",
+      "広告を再生できません ($1)"
+    ],
+    [
+      "^Không thể tạo mục MediaStore trong (.+)$",
+      "$1 に MediaStore エントリを作成できません"
+    ],
+    [
+      "^Không thể yêu cầu xóa tệp: (.+)$",
+      "ファイルの削除をリクエストできません: $1"
+    ],
+    [
+      "^Không tải được luồng video \\((.+)\\)$",
+      "動画ストリームを読み込めません ($1)"
+    ],
+    [
+      "^Không tải được luồng video$",
+      "動画ストリームを読み込めません"
+    ],
+    [
+      "^Lỗi phát quảng cáo \\((.+)\\)$",
+      "広告再生エラー ($1)"
+    ],
+    [
+      "^Lỗi tải quảng cáo: (.+)$",
+      "広告読み込みエラー: $1"
+    ],
+    [
+      "^Lỗi tải: (.+)$",
+      "ダウンロードエラー: $1"
+    ],
+    [
+      "^Lỗi xử lý: không xác định$",
+      "処理エラー: 不明なエラー"
+    ],
+    [
+      "^Lỗi xử lý: (.+)$",
+      "処理エラー: $1"
+    ],
+    [
+      "^Thử lại: (.+)$",
+      "再試行: $1"
+    ]
+  ]
+}

@@ -1,6 +1,10 @@
 # Lịch sử phiên bản (Changelog)
 
-## 1.0.0 newversion (versionCode 137)
+## 1.0.0 (versionCode 138)
+
+### Đa ngôn ngữ
+- Tự động đổi ngôn ngữ toàn bộ giao diện ứng dụng theo ngôn ngữ hệ thống (hỗ trợ 7 ngôn ngữ: Tiếng Việt, English, 简体中文, 日本語, 한국어, Español, Русский; mặc định tiếng Anh với các ngôn ngữ khác).
+- Thêm tùy chọn chọn ngôn ngữ thủ công ngay trong **Cài đặt -> Ngôn ngữ**.
 
 ### Chỉnh âm & Hệ thống âm thanh
 - Bổ sung chế độ **Harman Kardon** với 3 kịch bản (Thông minh, Nhạc, Video, Giọng nói), EQ 7 dải và cơ chế bù âm theo mức âm lượng.

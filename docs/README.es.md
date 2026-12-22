@@ -2,28 +2,57 @@
 
 [Tiếng Việt](../README.md) · [English](README.en.md) · [中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Español** · [Русский](README.ru.md)
 
-Aplicación Android de código abierto (Kotlin + Jetpack Compose) que reúne ajuste de audio para altavoces (JBL, BOSE, Harman Kardon, Equilibrado), descargador multimedia multiplataforma y empaquetado de Live Photos para Vivo OriginOS y Xiaomi HyperOS.
+![License](https://img.shields.io/badge/License-GPL--3.0-blue.svg)
+![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-green.svg)
+![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF.svg)
+![Release](https://img.shields.io/github/v/release/GiangDio/Vexel?label=Release)
 
-- Descargar último APK: [GitHub Releases](https://github.com/GiangDio/Vexel/releases/latest)
+Vexel es una aplicación Android de código abierto escrita en Kotlin y Jetpack Compose que reúne tres herramientas principales:
+1. Motor de ajuste de audio multietapa `DynamicsProcessing` para altavoces y auriculares (JBL, BOSE, Harman Kardon, Equilibrado), con modo Básico, Shizuku integrado (Depuración inalámbrica) y ejecución directa con Root.
+2. Descargador multimedia multiplataforma (YouTube hasta 4K, TikTok, Douyin, Bilibili, Facebook, Instagram).
+3. Empaquetado nativo de Live Photos compatible con Vivo OriginOS y Xiaomi HyperOS/MIUI, junto con editor multimedia integrado.
+
+- Descarga oficial (APK): [GitHub Releases](https://github.com/GiangDio/Vexel/releases/latest)
 - Registro de cambios: [CHANGELOG.md](../CHANGELOG.md)
-- Privacidad y seguridad: [PRIVACY.md](../PRIVACY.md) · [SECURITY.md](../SECURITY.md) · [CONTRIBUTING.md](../CONTRIBUTING.md)
-- Licencia: [GPL-3.0](../LICENSE)
+- Privacidad y seguridad: [PRIVACY.md](../PRIVACY.md) · [SECURITY.md](../SECURITY.md)
+- Guía de contribución: [CONTRIBUTING.md](../CONTRIBUTING.md)
 
-## Descarga e instalación
+## Comparación de los 3 modos en segundo plano
 
-1. Abre [Releases](https://github.com/GiangDio/Vexel/releases/latest) y descarga `Vexel_v1.0.0_newversion_Release_Signed.apk`.
-2. Instala el APK en Android 8.0+ (se recomienda Android 11+ para todas las funciones de audio).
-3. En **Audio -> Configuración en segundo plano**, elige el modo adecuado:
-   - **Básico:** concede acceso a notificaciones y desactiva la optimización de batería.
-   - **Avanzado (Shizuku integrado):** empareja la depuración inalámbrica desde la app para ejecutar el proceso de audio independiente (`uid=2000`).
-   - **Root:** en dispositivos con Root (Magisk / KernelSU / APatch), inicia directamente con `uid=0` sin activar ADB.
+| Aspecto | Modo Básico | Avanzado (Shizuku integrado) | Modo Root (`uid=0`) |
+|---|---|---|---|
+| Configuración requerida | Acceso a notificaciones + sin restricción de batería | Emparejar Depuración inalámbrica una vez en la app | Dispositivo con Root (Magisk / KernelSU / APatch) |
+| Requiere depuración USB / inalámbrica | No | Solo al iniciar el servicio | No |
+| Se mantiene tras cerrar Vexel de recientes | No (mantener en recientes) | Sí (proceso independiente `uid=2000`) | Sí (proceso independiente `uid=0`) |
+| Compatibilidad Android 11 (p. ej. Mi 10S) | Sí (en la app) | Vuelve a la app si `AudioFlinger` bloquea `uid=2000` | Conecta `DynamicsProcessing` Tier-1 en `uid=0` |
+| Interruptores directos de Opciones de desarrollador / ADB | Abre Ajustes | Cambio directo (`WRITE_SECURE_SETTINGS`) | Cambio directo (`su -c`) |
 
-## Funciones principales
+## Motor de audio (DSP y EQ)
 
-- **Ajuste de audio:** 4 modos (JBL, BOSE, Harman Kardon con 3 escenarios + EQ de 7 bandas, y Equilibrado), EQ detallado de 10 bandas (80 Hz - 20 kHz), Preamp, balance L/R, Dynamic Loudness y perfiles automáticos por dispositivo de salida.
-- **Reproductor de prueba y Comunidad EQ:** 5 pistas integradas + pista de muestra con comparación Antes/Después y test a ciegas; comunidad para compartir códigos (`VXEQ1-...`), filtrar por marca/modo, dar me gusta sincronizado y comentar mostrando el modelo del teléfono.
-- **Utilidades:** visualizador en vivo, temporizador, laboratorio de altavoces, amplificador de audio, widget y acceso rápido en ajustes.
-- **Descargador y Live Photo:** YouTube (hasta 4K con `yt-dlp` + FFmpegKit), TikTok, Douyin, Bilibili, Facebook e Instagram; creación y edición de Live Photos para Vivo OriginOS y Xiaomi HyperOS.
+- **4 modos de sonido:** JBL (graves firmes y voces claras), BOSE (graves profundos y cálidos), Harman Kardon (escenarios Inteligente, Música, Vídeo, Voz + EQ de 7 bandas + compensación de volumen) y Equilibrado.
+- **Ecualizador detallado de 10 bandas (80 Hz - 20 kHz):** Preamp (-4 a +4 dB), balance L/R (-6 a +6 dB), Dynamic Loudness y perfiles automáticos por dispositivo de salida (altavoz, cable, USB DAC, Bluetooth).
+- **Respaldo DSP en 3 niveles:** `DynamicsProcessing` completo (Tier 1) -> Pre-EQ ligero (Tier 2) -> `Equalizer` + `LoudnessEnhancer` (Tier 3).
+- **Reproductor de prueba y Comunidad EQ:** 5 pistas + muestra con comparación Antes/Después y test a ciegas; intercambio de presets `VXEQ1-...`, filtros por marca y modo, me gusta sincronizados y comentarios con el modelo del dispositivo.
+- **Utilidades:** visualizador en vivo, temporizador, laboratorio de altavoces, amplificador de audio, widget y mosaico de Ajustes rápidos.
+
+## Arquitectura del sistema
+
+```mermaid
+flowchart LR
+    UI["Vexel Jetpack Compose UI"] --> Engine["HarmanKardonEngine"]
+    Engine -->|"Root (uid=0) / Shizuku (uid=2000)"| Socket["Loopback 127.0.0.1:19855"]
+    Socket --> Daemon["HarmanDaemonMain (app_process)"]
+    Engine -->|"Modo Básico / Respaldo"| Service["HarmanDspService + KeepAlive"]
+    Daemon --> AF["Android AudioFlinger (Session 0)"]
+    Service --> AF
+    UI --> Hub["HarmanCommunityHubClient"]
+    Hub --> Worker["Cloudflare Worker + STATS_KV"]
+```
+
+## Preguntas frecuentes (FAQ)
+
+- **El efecto se pierde al cambiar de canción:** desactiva los efectos del sistema (Dolby Atmos / Mi Sound) si compiten por la Session 0, o cambia al modo Shizuku / Root.
+- **Dispositivos Xiaomi con Android 11 (Mi 10S):** si tienes Root, usa **Configuración en segundo plano -> Otros métodos -> Ejecutar con Root** para activar Tier-1 en `uid=0`. Sin Root en Android 11, utiliza el modo Básico.
 
 ## Compilar desde el código fuente
 
@@ -35,4 +64,4 @@ cd Vexel
 
 ## Licencia
 
-Distribuido bajo la licencia **GNU General Public License v3.0 (GPL-3.0)**. Consulta [LICENSE](../LICENSE).
+Distribuido bajo la licencia **GNU General Public License v3.0 (GPL-3.0)**. Ver [LICENSE](../LICENSE).
