@@ -1,5 +1,7 @@
 # Vexel
 
+**Tiếng Việt** · [English](docs/README.en.md) · [中文](docs/README.zh.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Español](docs/README.es.md) · [Русский](docs/README.ru.md)
+
 Ứng dụng Android mã nguồn mở (Kotlin + Jetpack Compose) gồm 3 nhóm công cụ chính: chỉnh âm loa ngoài (JBL, BOSE, Harman Kardon, Cân bằng), tải video/âm thanh đa nền tảng và đóng gói ảnh động Live Photo cho Vivo OriginOS / Xiaomi HyperOS.
 
 - Tải bản cài đặt mới nhất (APK): [GitHub Releases](https://github.com/GiangDio/Vexel/releases/latest)
