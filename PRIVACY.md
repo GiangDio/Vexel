@@ -21,7 +21,9 @@ Tài liệu này mô tả chính xác mọi kết nối mạng và dữ liệu �
 4. **Góp ý & Phản hồi 2 chiều:**
    - Khi bạn chủ động bấm gửi trong hộp "Góp ý & Báo lỗi", nội dung mô tả, mã `VX-XXXXXX`, liên kết đang dán (nếu có) và ảnh/video bạn chọn đính kèm sẽ được gửi tới kênh hỗ trợ của nhà phát triển.
    - App định kỳ kiểm tra hộp thư riêng ứng với mã `VX-XXXXXX` để hiển thị thông báo khi nhà phát triển trả lời góp ý của bạn.
-5. **Quảng cáo ủng hộ tự nguyện (`SupportAdManager.kt`):**
+5. **Cộng đồng EQ (`HarmanCommunityHub.kt`):**
+   - Khi người dùng đăng cấu hình EQ, thả tim hoặc bình luận, ứng dụng gửi mã thiết bị ẩn danh `VX-XXXXXX` (để đồng bộ tim và cho phép tự xóa bình luận), tên hiển thị tùy chọn, hãng/model máy (`Build.MANUFACTURER` + `Build.MODEL`) và nội dung người dùng nhập.
+6. **Quảng cáo ủng hộ tự nguyện (`SupportAdManager.kt`):**
    - Tích hợp Start.io SDK (`com.startapp:inapp-sdk`), tắt hoàn toàn quảng cáo tự bật (`RETURN_ADS_ENABLED = false`, `disableSplash()`). Quảng cáo chỉ tải và hiển thị khi người dùng chủ động bấm nút xem ủng hộ.
 
 ## 3. Khi bạn tự build từ mã nguồn

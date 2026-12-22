@@ -1,9 +1,12 @@
 {
   "name": "vexel-tg-bot",
   "main": "worker.js",
-  "compatibility_date": "2026-01-01",
+  "compatibility_date": "2026-12-19",
   "observability": {
-    "enabled": true
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
   },
   "kv_namespaces": [
     {

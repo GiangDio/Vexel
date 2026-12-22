@@ -384,7 +384,7 @@ fun LivePhotoEditorScreen(
             ) {
                 val fmtTag = if (exportCfg.liveFormat == 1) "Xiaomi" else "Vivo"
                 val qTag = if (exportCfg.originalQuality) "Gốc" else exportCfg.resolution
-                Text("$fmtTag • $qTag ▾", color = palette.label, fontSize = 12.sp, fontWeight = FontWeight.Medium)
+                Text("$fmtTag, $qTag", color = palette.label, fontSize = 12.sp, fontWeight = FontWeight.Medium)
             }
             if (activeUri != null) {
                 Spacer(Modifier.width(8.dp))

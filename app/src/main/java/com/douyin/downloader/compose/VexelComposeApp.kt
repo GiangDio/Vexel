@@ -123,6 +123,7 @@ import java.net.URL
 fun VexelAppRoot(
     initialSharedText: String? = null,
     openFeedbackTrigger: Int = 0,
+    openHarmanTrigger: Int = 0,
     onDarkModeChanged: (Boolean) -> Unit = {}
 ) {
     val ctx = LocalContext.current
@@ -177,6 +178,7 @@ fun VexelAppRoot(
         }
 
         // Fast sync daemon first (~2ms over loopback); only attempt Wireless ADB reconnect if daemon isn't alive
+        VexelDiagLogger.init(ctx)
         scope.launch(Dispatchers.IO) {
             VexelEmbeddedShizuku.initState(ctx)
             HarmanKardonEngine.syncStateOnAppLaunch(ctx)
@@ -241,6 +243,12 @@ fun VexelAppRoot(
 
     LaunchedEffect(activeTab) {
         if (activeTab == 0) unreadCompletedCount = 0
+    }
+    LaunchedEffect(openHarmanTrigger) {
+        if (openHarmanTrigger > 0) {
+            activeTab = 3
+            showSettings = false
+        }
     }
 
     var inputUrl by remember { mutableStateOf(initialSharedText ?: "") }
@@ -591,8 +599,8 @@ fun VexelAppRoot(
                                                                 val dtSec = ((now - prevTick) / 1000f).coerceAtLeast(0.05f)
                                                                 val mbps = ((curDl - prevBytes) / (1024f * 1024f)) / dtSec
                                                                 val pct = (curDl.toFloat() / totalBytes.toFloat()).coerceIn(0f, 1f)
-                                                                val speedLine = String.format(java.util.Locale.US, "%.1f / %.1f MB • %.2f MB/s (%d%%)", curDl / (1024f * 1024f), totalBytes / (1024f * 1024f), mbps, (pct * 100).toInt())
-                                                                updateDownloadProgressNotification("Vexel • Đang tải ngầm", speedLine, (pct * 100).toInt())
+                                                                val speedLine = String.format(java.util.Locale.US, "%.1f / %.1f MB, %.2f MB/s (%d%%)", curDl / (1024f * 1024f), totalBytes / (1024f * 1024f), mbps, (pct * 100).toInt())
+                                                                updateDownloadProgressNotification("Vexel - Đang tải nền", speedLine, (pct * 100).toInt())
                                                                 withContext(Dispatchers.Main) {
                                                                     dlProgress = pct
                                                                     dlSpeedText = speedLine
@@ -677,8 +685,8 @@ fun VexelAppRoot(
                                                             val pct = (curDl.toFloat() / totalBytes.toFloat()).coerceIn(0f, 1f)
                                                             val dlMb = curDl / (1024f * 1024f)
                                                             val totMb = totalBytes / (1024f * 1024f)
-                                                            val speedLine = String.format(java.util.Locale.US, "%.1f / %.1f MB • %.2f MB/s (%d%%)", dlMb, totMb, mbps, (pct * 100).toInt())
-                                                            updateDownloadProgressNotification("Vexel • Đang tải ngầm", speedLine, (pct * 100).toInt())
+                                                            val speedLine = String.format(java.util.Locale.US, "%.1f / %.1f MB, %.2f MB/s (%d%%)", dlMb, totMb, mbps, (pct * 100).toInt())
+                                                            updateDownloadProgressNotification("Vexel - Đang tải nền", speedLine, (pct * 100).toInt())
                                                             withContext(Dispatchers.Main) {
                                                                 dlProgress = pct
                                                                 dlSpeedText = speedLine
@@ -736,8 +744,8 @@ fun VexelAppRoot(
                                             val dtSec = ((now - lastTick) / 1000f).coerceAtLeast(0.05f)
                                             val mbps = ((pos - lastBytes) / (1024f * 1024f)) / dtSec
                                             val pct = (pos.toFloat() / totalBytes.toFloat()).coerceIn(0f, 1f)
-                                            val speedLine = String.format(java.util.Locale.US, "%.1f / %.1f MB • %.2f MB/s (%d%%)", pos / (1024f * 1024f), totalBytes / (1024f * 1024f), mbps, (pct * 100).toInt())
-                                            updateDownloadProgressNotification("Vexel • Đang tải ngầm", speedLine, (pct * 100).toInt())
+                                            val speedLine = String.format(java.util.Locale.US, "%.1f / %.1f MB, %.2f MB/s (%d%%)", pos / (1024f * 1024f), totalBytes / (1024f * 1024f), mbps, (pct * 100).toInt())
+                                            updateDownloadProgressNotification("Vexel - Đang tải nền", speedLine, (pct * 100).toInt())
                                             withContext(Dispatchers.Main) {
                                                 dlProgress = pct
                                                 dlSpeedText = speedLine
@@ -786,11 +794,11 @@ fun VexelAppRoot(
                                 val dlMb = downloaded / (1024f * 1024f)
                                 val totMb = if (total > 0) total / (1024f * 1024f) else 0f
                                 val speedLine = if (totMb > 0f) {
-                                    String.format(java.util.Locale.US, "%.1f / %.1f MB • %.2f MB/s (%d%%)", dlMb, totMb, mbps, (pct * 100).toInt())
+                                    String.format(java.util.Locale.US, "%.1f / %.1f MB, %.2f MB/s (%d%%)", dlMb, totMb, mbps, (pct * 100).toInt())
                                 } else {
-                                    String.format(java.util.Locale.US, "%.1f MB • %.2f MB/s", dlMb, mbps)
+                                    String.format(java.util.Locale.US, "%.1f MB, %.2f MB/s", dlMb, mbps)
                                 }
-                                updateDownloadProgressNotification("Vexel • Đang tải ngầm", speedLine, if (totMb > 0f) (pct * 100).toInt() else -1)
+                                updateDownloadProgressNotification("Vexel - Đang tải nền", speedLine, if (totMb > 0f) (pct * 100).toInt() else -1)
                                 withContext(Dispatchers.Main) {
                                     dlProgress = pct
                                     dlSpeedText = speedLine
@@ -871,7 +879,7 @@ fun VexelAppRoot(
                 dlProgress = 0.05f
                 dlSpeedText = "Đang kết nối máy chủ..."
             }
-            updateDownloadProgressNotification("Vexel • Đang tải ngầm", res.title?.take(48) ?: "Đang kết nối máy chủ...", -1, force = true)
+            updateDownloadProgressNotification("Vexel - Đang tải nền", res.title?.take(48) ?: "Đang kết nối máy chủ...", -1, force = true)
         }
         val cookie = CookieManager.getInstance().getCookie("https://www.douyin.com") ?: ""
         val tmpDir = File(ctx.cacheDir, "vexel_dl").apply { mkdirs() }
@@ -930,7 +938,7 @@ fun VexelAppRoot(
                                         val done = savedCountAtom.incrementAndGet()
                                         val gPct = (done * 100) / targetIndices.size.coerceAtLeast(1)
                                         val gMsg = if (isLiveExport) "Đang đóng gói Ảnh động ($brandLabel) $done/${targetIndices.size}..." else "Đang tải ảnh $done/${targetIndices.size}..."
-                                        updateDownloadProgressNotification("Vexel • Đang tải ngầm", gMsg, gPct, force = true)
+                                        updateDownloadProgressNotification("Vexel - Đang tải nền", gMsg, gPct, force = true)
                                         withContext(Dispatchers.Main) {
                                             dlProgress = done.toFloat() / targetIndices.size.coerceAtLeast(1).toFloat()
                                             dlSpeedText = "Đang tải song song $done/${targetIndices.size}..."
@@ -962,7 +970,7 @@ fun VexelAppRoot(
                             statusMsg = if (isLiveExport) "Đã lưu $savedCount Ảnh động chuẩn $brandLabel vào $savedFolder!" else "Đã lưu $savedCount ảnh vào $savedFolder!"
                             if (!isBatchItem) {
                                 isDownloading = false; dlProgress = 1f; dlSpeedText = ""
-                                postVexelNotification("Vexel • Tải xong", statusMsg ?: "")
+                                postVexelNotification("Vexel - Tải xong", statusMsg ?: "")
                             }
                             haptic.performHapticFeedback(HapticFeedbackType.LongPress)
                         }
@@ -985,7 +993,7 @@ fun VexelAppRoot(
                             outFile = outAudioTmp
                         ) { pct, msg ->
                             if (!isBatchItem) {
-                                updateDownloadProgressNotification("Vexel • Đang tải ngầm", msg, (pct * 100).toInt())
+                                updateDownloadProgressNotification("Vexel - Đang tải nền", msg, (pct * 100).toInt())
                                 scope.launch(Dispatchers.Main) {
                                     dlProgress = pct
                                     dlSpeedText = msg
@@ -1034,7 +1042,7 @@ fun VexelAppRoot(
                         withContext(Dispatchers.Main) {
                             if (!isBatchItem) {
                                 isDownloading = false; dlProgress = 1f; dlSpeedText = ""
-                                postVexelNotification("Vexel • Tải nhạc xong", "${res.title ?: safeName} ($sizeMb)")
+                                postVexelNotification("Vexel - Tải nhạc xong", "${res.title ?: safeName} ($sizeMb)")
                             }
                             historyList = updated
                             statusMsg = "Đã lưu nhạc nhẹ ($sizeMb) vào Music/Vexel!"
@@ -1078,7 +1086,7 @@ fun VexelAppRoot(
                         outFile = tmpVideo
                     ) { pct, msg ->
                         if (!isBatchItem) {
-                            updateDownloadProgressNotification("Vexel • Đang tải ngầm", msg, (pct * 100).toInt())
+                            updateDownloadProgressNotification("Vexel - Đang tải nền", msg, (pct * 100).toInt())
                             scope.launch(Dispatchers.Main) {
                                 dlProgress = pct
                                 dlSpeedText = msg
@@ -1099,13 +1107,13 @@ fun VexelAppRoot(
                     val okV = downloadStreamWithProgress(chosenUrl, tmpVidOnly, cookie, reportUiProgress = !isBatchItem)
                     if (!isBatchItem) {
                         withContext(Dispatchers.Main) { statusMsg = "Đang tải âm thanh gốc..." }
-                        updateDownloadProgressNotification("Vexel • Đang tải ngầm", "Đang tải âm thanh gốc...", 95, force = true)
+                        updateDownloadProgressNotification("Vexel - Đang tải nền", "Đang tải âm thanh gốc...", 95, force = true)
                     }
                     val okA = if (okV) downloadStreamWithProgress(res.audioUrl, tmpAudOnly, cookie, reportUiProgress = false) else false
                     if (okV && okA) {
                         if (!isBatchItem) {
                             withContext(Dispatchers.Main) { statusMsg = "Đang ghép hình + tiếng không nén..." }
-                            updateDownloadProgressNotification("Vexel • Đang xử lý", "Đang ghép hình + tiếng không nén...", 98, force = true)
+                            updateDownloadProgressNotification("Vexel - Đang xử lý", "Đang ghép hình + tiếng không nén...", 98, force = true)
                         }
                         val sess = com.arthenica.ffmpegkit.FFmpegKit.execute("-y -i \"${tmpVidOnly.absolutePath}\" -i \"${tmpAudOnly.absolutePath}\" -c copy -movflags +faststart \"${tmpVideo.absolutePath}\"")
                         if (!com.arthenica.ffmpegkit.ReturnCode.isSuccess(sess.returnCode) || !tmpVideo.exists() || tmpVideo.length() < 1024) {
@@ -1149,7 +1157,7 @@ fun VexelAppRoot(
                     lastTranslatedVi = viTrans?.takeIf { it.isNotBlank() }
                     statusMsg = "Đã lưu ($sizeMb) vào $savedFolder"
                     if (activeTab != 0) unreadCompletedCount++
-                    postVexelNotification("Vexel • Tải video xong", "${res.title ?: safeName} ($sizeMb)")
+                    postVexelNotification("Vexel - Tải video xong", "${res.title ?: safeName} ($sizeMb)")
                     haptic.performHapticFeedback(HapticFeedbackType.LongPress)
                 }
                 true
@@ -1280,10 +1288,10 @@ fun VexelAppRoot(
                 failedRetryPosts = emptyList()
                 isDownloading = true
                 dlProgress = 0.05f
-                dlSpeedText = "Tải song song 3 luồng • 0/$total xong"
+                dlSpeedText = "Tải song song 3 luồng, 0/$total xong"
                 statusMsg = "Đang tải nhanh song song $total bài đăng..."
             }
-            updateDownloadProgressNotification("Vexel • Tải hàng loạt (0/$total)", "Đang tải song song 3 luồng tốc độ cao...", 2, force = true)
+            updateDownloadProgressNotification("Vexel - Tải hàng loạt (0/$total)", "Đang tải song song 3 luồng tốc độ cao...", 2, force = true)
             try {
                 coroutineScope {
                     lines.mapIndexed { idx, line ->
@@ -1316,10 +1324,10 @@ fun VexelAppRoot(
                                 val skipNow = skipAtom.get()
                                 val pct = (done.toFloat() / total.coerceAtLeast(1).toFloat()).coerceIn(0f, 1f)
                                 val skipNote = if (skipNow > 0) " (bỏ qua $skipNow trùng)" else ""
-                                updateDownloadProgressNotification("Vexel • Tải hàng loạt ($done/$total)", "Đã lưu $okNow/$total$skipNote", (pct * 100).toInt(), force = true)
+                                updateDownloadProgressNotification("Vexel - Tải hàng loạt ($done/$total)", "Đã lưu $okNow/$total$skipNote", (pct * 100).toInt(), force = true)
                                 withContext(Dispatchers.Main) {
                                     dlProgress = pct
-                                    dlSpeedText = "Tải song song 3 luồng • $done/$total xong"
+                                    dlSpeedText = "Tải song song 3 luồng, $done/$total xong"
                                     statusMsg = "Đang tải song song: đã lưu $okNow/$total$skipNote..."
                                 }
                             } finally {
@@ -1334,8 +1342,8 @@ fun VexelAppRoot(
                 val updated = DownloadHistoryStore.getAll(ctx)
                 val summary = buildString {
                     append("Đã tải xong $okFinal/$total bài đăng")
-                    if (skipFinal > 0) append(" • Bỏ qua $skipFinal trùng")
-                    if (failedList.isNotEmpty()) append(" • ${failedList.size} lỗi")
+                    if (skipFinal > 0) append(", bỏ qua $skipFinal trùng")
+                    if (failedList.isNotEmpty()) append(", ${failedList.size} lỗi")
                 }
                 withContext(Dispatchers.Main) {
                     isDownloading = false
@@ -1344,7 +1352,7 @@ fun VexelAppRoot(
                     historyList = updated
                     failedRetryUrls = failedList
                     statusMsg = summary
-                    postVexelNotification("Vexel • Tải hàng loạt xong", summary)
+                    postVexelNotification("Vexel - Tải hàng loạt xong", summary)
                     haptic.performHapticFeedback(HapticFeedbackType.LongPress)
                 }
             } catch (ce: kotlinx.coroutines.CancellationException) {
@@ -1372,9 +1380,9 @@ fun VexelAppRoot(
         isDownloading = true
         dlProgress = 0.05f
         val total = chosenList.size
-        dlSpeedText = "Tải song song 3 luồng • 0/$total xong"
+        dlSpeedText = "Tải song song 3 luồng, 0/$total xong"
         statusMsg = "Đang tải siêu tốc $total bài đăng từ trang cá nhân..."
-        updateDownloadProgressNotification("Vexel • Tải hàng loạt (0/$total)", "Đang tải song song 3 luồng tốc độ cao...", 2, force = true)
+        updateDownloadProgressNotification("Vexel - Tải hàng loạt (0/$total)", "Đang tải song song 3 luồng tốc độ cao...", 2, force = true)
 
         activeDownloadJob?.cancel()
         failedRetryUrls = emptyList()
@@ -1443,10 +1451,10 @@ fun VexelAppRoot(
                                 val skipNow = skipAtom.get()
                                 val pct = (done.toFloat() / total.coerceAtLeast(1).toFloat()).coerceIn(0f, 1f)
                                 val skipNote = if (skipNow > 0) " (bỏ qua $skipNow trùng)" else ""
-                                updateDownloadProgressNotification("Vexel • Tải hàng loạt ($done/$total)", "Đã lưu $okNow/$total$skipNote", (pct * 100).toInt(), force = true)
+                                updateDownloadProgressNotification("Vexel - Tải hàng loạt ($done/$total)", "Đã lưu $okNow/$total$skipNote", (pct * 100).toInt(), force = true)
                                 withContext(Dispatchers.Main) {
                                     dlProgress = pct
-                                    dlSpeedText = "Tải song song 3 luồng • $done/$total xong"
+                                    dlSpeedText = "Tải song song 3 luồng, $done/$total xong"
                                     statusMsg = "Đang tải song song: đã lưu $okNow/$total$skipNote..."
                                 }
                             } finally {
@@ -1461,8 +1469,8 @@ fun VexelAppRoot(
                 val updated = DownloadHistoryStore.getAll(ctx)
                 val summary = buildString {
                     append("Đã tải siêu tốc $okFinal/$total bài đăng")
-                    if (skipFinal > 0) append(" • Bỏ qua $skipFinal trùng")
-                    if (failedList.isNotEmpty()) append(" • ${failedList.size} lỗi")
+                    if (skipFinal > 0) append(", bỏ qua $skipFinal trùng")
+                    if (failedList.isNotEmpty()) append(", ${failedList.size} lỗi")
                 }
                 withContext(Dispatchers.Main) {
                     isDownloading = false
@@ -1471,7 +1479,7 @@ fun VexelAppRoot(
                     historyList = updated
                     failedRetryPosts = failedList
                     statusMsg = summary
-                    postVexelNotification("Vexel • Tải hàng loạt xong", summary)
+                    postVexelNotification("Vexel - Tải hàng loạt xong", summary)
                     haptic.performHapticFeedback(HapticFeedbackType.LongPress)
                 }
             } catch (ce: kotlinx.coroutines.CancellationException) {
@@ -1655,7 +1663,7 @@ fun VexelAppRoot(
                                         when {
                                             hasUnreadDevReply -> "Phản hồi mới từ nhà phát triển"
                                             hasErrorStatus -> "Gặp lỗi khi tải? Gửi báo lỗi ngay"
-                                            else -> "Góp ý & Báo lỗi"
+                                            else -> "Góp ý và báo lỗi"
                                         },
                                         color = if (hasUnreadDevReply || hasErrorStatus) palette.accent else palette.label,
                                         fontSize = 13.5.sp,
@@ -2158,7 +2166,7 @@ fun VexelAppRoot(
                                             "audio" -> "Nhạc MP3"
                                             else -> "Video"
                                         }
-                                        Text("$typeTag • ${entry.formattedTime()}", color = palette.secondaryLabel, fontSize = 12.sp)
+                                        Text("$typeTag, ${entry.formattedTime()}", color = palette.secondaryLabel, fontSize = 12.sp)
                                     }
                                     if (!historySelectMode) {
                                         Box(
@@ -2476,7 +2484,7 @@ fun VexelAppRoot(
                             .padding(horizontal = 12.dp, vertical = 8.dp)
                     ) {
                         Text(
-                            "⚠️ Video này đã tải trước đó — Bấm chọn bên dưới để tải lại",
+                            "Video này đã được tải trước đó. Chọn chất lượng bên dưới để tải lại.",
                             color = if (palette.isDark) Color(0xFFFFD60A) else Color(0xFFB45309),
                             fontSize = 12.sp,
                             fontWeight = FontWeight.SemiBold
@@ -2572,7 +2580,7 @@ fun VexelAppRoot(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Text(
-                        "☕ Ủng hộ Yiang ly coffee",
+                        "Ủng hộ Yiang một ly cà phê",
                         color = palette.secondaryLabel,
                         fontSize = 13.sp,
                         modifier = Modifier.weight(1f)
@@ -2611,7 +2619,7 @@ fun VexelAppRoot(
                             .padding(horizontal = 12.dp, vertical = 7.dp)
                     ) {
                         Text(
-                            "⚠️ Album này đã tải trước đó — Chọn ảnh để tải lại nếu cần",
+                            "Album này đã được tải trước đó. Chọn ảnh bên dưới để tải lại.",
                             color = if (palette.isDark) Color(0xFFFFD60A) else Color(0xFFB45309),
                             fontSize = 12.sp,
                             fontWeight = FontWeight.SemiBold
@@ -2868,6 +2876,7 @@ fun VexelAppRoot(
             if (showGuide) {
                 AlertDialog(
                     onDismissRequest = { showGuide = false },
+                    shape = RoundedCornerShape(14.dp),
                     containerColor = palette.settingsCard,
                     title = { Text("Hướng dẫn cú pháp biến", color = palette.label, fontWeight = FontWeight.Bold) },
                     text = {
@@ -2981,10 +2990,11 @@ fun VexelAppRoot(
     if (showFeedbackDialog) {
         AlertDialog(
             onDismissRequest = { if (!feedbackSending) showFeedbackDialog = false },
+            shape = RoundedCornerShape(14.dp),
             containerColor = palette.settingsCard,
             title = {
                 Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                    Text("Góp ý & Báo lỗi", color = palette.label, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+                    Text("Góp ý và báo lỗi", color = palette.label, fontSize = 18.sp, fontWeight = FontWeight.Bold)
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.SpaceBetween,
@@ -3048,8 +3058,8 @@ fun VexelAppRoot(
                                     Text(
                                         r.message,
                                         color = palette.label,
-                                        fontSize = 12.5.sp,
-                                        lineHeight = 17.sp
+                                        fontSize = 13.5.sp,
+                                        lineHeight = 20.sp
                                     )
                                     Text(
                                         fmt.format(java.util.Date(r.timestampSec * 1000L)),
@@ -3319,30 +3329,30 @@ fun VexelAppRoot(
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clip(RoundedCornerShape(24.dp))
+                    .clip(RoundedCornerShape(14.dp))
                     .background(palette.settingsCard)
-                    .border(1.dp, palette.divider, RoundedCornerShape(24.dp))
                     .padding(horizontal = 20.dp, vertical = 20.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 Text(
-                    "Ủng hộ Yiang một ly cà phê ☕",
+                    "Ủng hộ Yiang một ly cà phê",
                     color = palette.label,
-                    fontSize = 18.sp,
-                    fontWeight = FontWeight.ExtraBold
+                    fontSize = 17.sp,
+                    fontWeight = FontWeight.Bold
                 )
                 Spacer(Modifier.height(6.dp))
                 Text(
-                    "Cảm ơn bạn đã sử dụng Vexel! Bạn có thể quét mã QR hoặc xem 1 quảng cáo ngắn tự nguyện để tiếp thêm động lực cho Yiang nhé.",
+                    "Cảm ơn bạn đã sử dụng Vexel. Bạn có thể quét mã QR hoặc xem một quảng cáo ngắn tự nguyện để ủng hộ tác giả.",
                     color = palette.secondaryLabel,
-                    fontSize = 12.5.sp,
+                    fontSize = 13.sp,
+                    lineHeight = 19.sp,
                     textAlign = androidx.compose.ui.text.style.TextAlign.Center
                 )
                 var supportCups by remember { mutableStateOf(SupportAdManager.getTotalCups(ctx)) }
                 LaunchedEffect(Unit) { SupportAdManager.preload(ctx) }
                 Spacer(Modifier.height(8.dp))
                 Text(
-                    "Bạn đã mời Yiang: $supportCups ly tinh thần ❤️",
+                    "Bạn đã ủng hộ Yiang $supportCups lượt",
                     color = Color(0xFFFF9F0A),
                     fontSize = 13.sp,
                     fontWeight = FontWeight.Bold
@@ -3359,7 +3369,7 @@ fun VexelAppRoot(
                                 activity = act,
                                 onCompleted = { newTotal ->
                                     supportCups = newTotal
-                                    Toast.makeText(ctx, "Cảm ơn bạn rất nhiều! Đã cộng 1 ly tinh thần ❤️", Toast.LENGTH_LONG).show()
+                                    Toast.makeText(ctx, "Cảm ơn bạn đã ủng hộ Yiang.", Toast.LENGTH_LONG).show()
                                 },
                                 onUnavailable = { msg ->
                                     Toast.makeText(ctx, msg, Toast.LENGTH_SHORT).show()
@@ -3370,7 +3380,7 @@ fun VexelAppRoot(
                     contentAlignment = Alignment.Center
                 ) {
                     Text(
-                        "🎬 Xem quảng cáo ủng hộ (Miễn phí)",
+                        "Xem quảng cáo ủng hộ (Miễn phí)",
                         color = Color.White,
                         fontSize = 14.sp,
                         fontWeight = FontWeight.Bold
@@ -3438,124 +3448,44 @@ fun VexelAppRoot(
         }
     }
 
-    // AUTO-UPDATE DIALOG (Checks vexel_update.json -> Downloads new APK with progress -> Launches Android Installer!)
+    // AUTO-UPDATE DIALOG (Slim-margin dialog with structured feature sections & real in-app UI previews)
     pendingUpdate?.let { upd ->
-        androidx.compose.ui.window.Dialog(
-            onDismissRequest = { if (!updateDownloading && !upd.forceUpdate) pendingUpdate = null }
-        ) {
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clip(RoundedCornerShape(24.dp))
-                    .background(palette.settingsCard)
-                    .border(1.dp, palette.border, RoundedCornerShape(24.dp))
-                    .padding(20.dp),
-                horizontalAlignment = Alignment.CenterHorizontally
-            ) {
-                Box(
-                    modifier = Modifier
-                        .clip(RoundedCornerShape(999.dp))
-                        .background(Color(0xFF0A84FF).copy(alpha = 0.16f))
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                ) {
-                    Text("Cập nhật mới • Vexel ${upd.versionName}", color = Color(0xFF0A84FF), fontSize = 12.sp, fontWeight = FontWeight.Bold)
+        VexelOtaUpdateDialog(
+            upd = upd,
+            palette = palette,
+            downloading = updateDownloading,
+            progress = updateProgress,
+            detailText = updateDetailText,
+            downloadedFile = downloadedUpdateFile,
+            onDismiss = {
+                pendingUpdate = null
+                updateDetailText = ""
+            },
+            onActionClick = {
+                if (updateDownloading) return@VexelOtaUpdateDialog
+                val readyApk = downloadedUpdateFile
+                if (readyApk != null && readyApk.exists()) {
+                    VexelAutoUpdater.installApk(ctx, readyApk)
+                    return@VexelOtaUpdateDialog
                 }
-                Spacer(Modifier.height(10.dp))
-                Text("Đã có phiên bản mới!", color = palette.label, fontSize = 18.sp, fontWeight = FontWeight.ExtraBold)
-                Spacer(Modifier.height(10.dp))
-                Box(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(max = 260.dp)
-                        .clip(RoundedCornerShape(14.dp))
-                        .background(palette.secondaryFill.copy(alpha = 0.6f))
-                        .padding(horizontal = 12.dp, vertical = 10.dp)
-                        .verticalScroll(rememberScrollState())
-                ) {
-                    Text(
-                        upd.changelog,
-                        color = palette.label,
-                        fontSize = 13.sp,
-                        lineHeight = 19.sp,
-                        textAlign = androidx.compose.ui.text.style.TextAlign.Start,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                }
-                if (updateDownloading || updateDetailText.isNotEmpty()) {
-                    Spacer(Modifier.height(14.dp))
-                    LinearProgressIndicator(
-                        progress = { updateProgress.coerceIn(0f, 1f) },
-                        modifier = Modifier.fillMaxWidth().height(6.dp).clip(RoundedCornerShape(999.dp)),
-                        color = Color(0xFF0A84FF),
-                        trackColor = palette.secondaryFill
-                    )
-                    Spacer(Modifier.height(6.dp))
-                    Text(updateDetailText, color = Color(0xFF0A84FF), fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
-                }
-                Spacer(Modifier.height(16.dp))
-                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    if (!upd.forceUpdate && !updateDownloading) {
-                        Box(
-                            modifier = Modifier
-                                .weight(1f)
-                                .clip(RoundedCornerShape(12.dp))
-                                .background(palette.secondaryFill)
-                                .bouncyClick {
-                                    pendingUpdate = null
-                                    updateDetailText = ""
-                                }
-                                .padding(vertical = 12.dp),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Text("Để sau", color = palette.label, fontSize = 14.sp, fontWeight = FontWeight.Bold)
-                        }
+                updateDownloading = true
+                updateProgress = 0.05f
+                updateDetailText = "Đang kết nối máy chủ cập nhật..."
+                scope.launch {
+                    val apkFile = VexelAutoUpdater.downloadApk(ctx, upd.apkUrl) { pct, txt ->
+                        updateProgress = pct
+                        updateDetailText = txt
                     }
-                    Box(
-                        modifier = Modifier
-                            .weight(1.4f)
-                            .clip(RoundedCornerShape(12.dp))
-                            .background(if (updateDownloading) palette.secondaryFill else Color(0xFF0A84FF))
-                            .bouncyClick {
-                                if (updateDownloading) return@bouncyClick
-                                val readyApk = downloadedUpdateFile
-                                if (readyApk != null && readyApk.exists()) {
-                                    VexelAutoUpdater.installApk(ctx, readyApk)
-                                    return@bouncyClick
-                                }
-                                updateDownloading = true
-                                updateProgress = 0.05f
-                                updateDetailText = "Đang kết nối máy chủ cập nhật..."
-                                scope.launch {
-                                    val apkFile = VexelAutoUpdater.downloadApk(ctx, upd.apkUrl) { pct, txt ->
-                                        updateProgress = pct
-                                        updateDetailText = txt
-                                    }
-                                    updateDownloading = false
-                                    if (apkFile != null) {
-                                        downloadedUpdateFile = apkFile
-                                        VexelAutoUpdater.installApk(ctx, apkFile)
-                                    } else {
-                                        updateDetailText = "Tải thất bại — kiểm tra mạng rồi thử lại!"
-                                    }
-                                }
-                            }
-                            .padding(vertical = 12.dp),
-                        contentAlignment = Alignment.Center
-                    ) {
-                        Text(
-                            when {
-                                updateDownloading -> "Đang tải..."
-                                downloadedUpdateFile != null -> "Cài đặt ngay"
-                                else -> "Tải & Cài đặt"
-                            },
-                            color = if (updateDownloading) palette.secondaryLabel else Color.White,
-                            fontSize = 14.sp,
-                            fontWeight = FontWeight.Bold
-                        )
+                    updateDownloading = false
+                    if (apkFile != null) {
+                        downloadedUpdateFile = apkFile
+                        VexelAutoUpdater.installApk(ctx, apkFile)
+                    } else {
+                        updateDetailText = "Tải thất bại. Vui lòng kiểm tra kết nối mạng và thử lại."
                     }
                 }
             }
-        }
+        )
     }
 }
 

@@ -126,7 +126,7 @@ data class GlassConfig(
 }
 
 data class ThemeConfig(
-    val themeMode: Int = AppearanceManager.THEME_SYSTEM, // 0=System, 1=Light, 2=Dark
+    val themeMode: Int = AppearanceManager.THEME_LIGHT, // 0=System, 1=Light, 2=Dark
     val accentArgb: Int = 0xFF1C1917.toInt(),
     val cornerDp: Int = 10,
     val borderStep: Int = 0, // 0 = Tắt viền mặc định

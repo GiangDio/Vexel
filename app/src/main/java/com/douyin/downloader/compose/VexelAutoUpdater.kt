@@ -35,12 +35,19 @@ object VexelAutoUpdater {
         .followSslRedirects(true)
         .build()
 
+    data class UpdateHighlight(
+        val title: String,
+        val desc: String,
+        val preview: String = ""
+    )
+
     data class UpdateInfo(
         val versionCode: Int,
         val versionName: String,
         val changelog: String,
         val apkUrl: String,
-        val forceUpdate: Boolean = false
+        val forceUpdate: Boolean = false,
+        val highlights: List<UpdateHighlight> = emptyList()
     )
 
     fun getCurrentVersionCode(ctx: Context): Int {
@@ -82,11 +89,27 @@ object VexelAutoUpdater {
             val localCode = getCurrentVersionCode(ctx)
             if (remoteCode > localCode && apkUrl.startsWith("http")) {
                 val combinedChangelog = buildMissedChangelog(j, localCode, fallbackChangelog)
-                UpdateInfo(remoteCode, remoteName.ifEmpty { "v$remoteCode" }, combinedChangelog, apkUrl, force)
+                val highlights = parseHighlights(j)
+                UpdateInfo(remoteCode, remoteName.ifEmpty { "v$remoteCode" }, combinedChangelog, apkUrl, force, highlights)
             } else null
         } catch (_: Throwable) {
             null
         }
+    }
+
+    private fun parseHighlights(root: JSONObject): List<UpdateHighlight> {
+        val arr = root.optJSONArray("highlights") ?: return emptyList()
+        val out = mutableListOf<UpdateHighlight>()
+        for (i in 0 until arr.length()) {
+            val o = arr.optJSONObject(i) ?: continue
+            val title = o.optString("title", "").trim()
+            val desc = o.optString("desc", "").trim()
+            val preview = o.optString("preview", "").trim()
+            if (title.isNotEmpty()) {
+                out.add(UpdateHighlight(title = title, desc = desc, preview = preview))
+            }
+        }
+        return out
     }
 
     private fun buildMissedChangelog(root: JSONObject, localCode: Int, fallback: String): String {

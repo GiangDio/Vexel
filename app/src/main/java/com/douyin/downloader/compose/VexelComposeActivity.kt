@@ -2,6 +2,7 @@
 
 import android.content.Intent
 import android.graphics.Color
+import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
@@ -15,6 +16,7 @@ import androidx.compose.runtime.mutableIntStateOf
  */
 class VexelComposeActivity : ComponentActivity() {
     private val openFeedbackTrigger = mutableIntStateOf(0)
+    private val openHarmanTrigger = mutableIntStateOf(0)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -22,15 +24,24 @@ class VexelComposeActivity : ComponentActivity() {
         if (intent?.getBooleanExtra("open_feedback", false) == true) {
             openFeedbackTrigger.intValue += 1
         }
+        if (intent?.getBooleanExtra("open_harman", false) == true) {
+            openHarmanTrigger.intValue += 1
+        }
         val sharedText = if (intent?.action == Intent.ACTION_SEND && intent.type == "text/plain") {
             intent.getStringExtra(Intent.EXTRA_TEXT)
         } else null
 
         enableEdgeToEdge()
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            try {
+                window.decorView.isForceDarkAllowed = false
+            } catch (_: Throwable) {}
+        }
         setContent {
             VexelAppRoot(
                 initialSharedText = sharedText,
                 openFeedbackTrigger = openFeedbackTrigger.intValue,
+                openHarmanTrigger = openHarmanTrigger.intValue,
                 onDarkModeChanged = { isDark ->
                     enableEdgeToEdge(
                         statusBarStyle = if (isDark) SystemBarStyle.dark(Color.TRANSPARENT) else SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT),
@@ -46,6 +57,9 @@ class VexelComposeActivity : ComponentActivity() {
         setIntent(intent)
         if (intent.getBooleanExtra("open_feedback", false)) {
             openFeedbackTrigger.intValue += 1
+        }
+        if (intent.getBooleanExtra("open_harman", false)) {
+            openHarmanTrigger.intValue += 1
         }
     }
 }

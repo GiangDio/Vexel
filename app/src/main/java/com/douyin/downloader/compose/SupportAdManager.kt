@@ -150,7 +150,7 @@ object SupportAdManager {
                             err.contains("UnknownHost", true) || err.contains("Unable to resolve", true) || err.contains("refused", true) ->
                                 "Không kết nối được máy chủ QC (kiểm tra mạng hoặc tắt DNS chặn quảng cáo)."
                             else ->
-                                "Hiện tạm chưa có quảng cáo khả dụng. Cảm ơn tấm lòng của bạn! ❤️"
+                                "Hiện tạm chưa có quảng cáo khả dụng. Cảm ơn tấm lòng của bạn."
                         }
                         mainHandler.post { onFailed?.invoke(friendly) }
                     }
@@ -173,7 +173,7 @@ object SupportAdManager {
             return
         }
         if (!canWatchToday(activity)) {
-            onUnavailable("Bạn đã xem đủ $MAX_DAILY_VIEWS lượt hôm nay rồi, cảm ơn tấm lòng của bạn! ❤️")
+            onUnavailable("Bạn đã xem đủ $MAX_DAILY_VIEWS lượt hôm nay rồi, cảm ơn tấm lòng của bạn.")
             return
         }
 
@@ -185,7 +185,7 @@ object SupportAdManager {
             return
         }
 
-        onUnavailable("Đang tải quảng cáo ủng hộ, vui lòng chờ 2–3 giây...")
+        onUnavailable("Đang tải quảng cáo ủng hộ, vui lòng chờ 2 đến 3 giây...")
         init(activity) {
             loadCascade(
                 activity = activity,
@@ -225,7 +225,7 @@ object SupportAdManager {
                         val total = recordCompletedView(activity)
                         mainHandler.post { onCompleted(total) }
                     } else if (!rewarded) {
-                        mainHandler.post { onUnavailable("Cảm ơn bạn đã ghé ủng hộ Yiang! ❤️") }
+                        mainHandler.post { onUnavailable("Cảm ơn bạn đã ghé ủng hộ Yiang.") }
                     }
                 }
 

@@ -39,6 +39,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -73,6 +74,8 @@ import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.IntOffset
@@ -310,9 +313,25 @@ private fun OriginRow(
             .padding(horizontal = 18.dp, vertical = 16.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
-        Text(text = title, color = palette.label, fontSize = 15.5.sp, modifier = Modifier.weight(1f))
+        Text(
+            text = title,
+            color = palette.label,
+            fontSize = 15.sp,
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.weight(1f)
+        )
         if (summary != null) {
-            Text(text = summary, color = palette.secondaryLabel, fontSize = 14.sp)
+            Spacer(Modifier.width(12.dp))
+            Text(
+                text = summary,
+                color = palette.secondaryLabel,
+                fontSize = 13.5.sp,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+                textAlign = TextAlign.End,
+                modifier = Modifier.widthIn(max = 155.dp)
+            )
             Spacer(Modifier.width(6.dp))
         }
         if (showChevron) {
@@ -389,18 +408,18 @@ private fun SettingsHomePage(
         }
 
         // NHÓM 1: HIỂN THỊ & GIAO DIỆN (Cơ bản: Sáng/Tối + Thủy tinh quang học + Tinh chỉnh sâu)
-        OriginSectionLabel("Hiển thị & Giao diện", palette)
+        OriginSectionLabel("Hiển thị và Giao diện", palette)
         OriginCard(palette) {
             val themeLabel = when (themeConfig.themeMode) {
                 AppearanceManager.THEME_LIGHT -> "Sáng"
                 AppearanceManager.THEME_DARK -> "Tối"
                 else -> "Tự động"
             }
-            OriginRow("Giao diện (Sáng / Tối)", themeLabel, palette, onClick = onOpenAppearance)
+            OriginRow("Giao diện", themeLabel, palette, onClick = onOpenAppearance)
             HorizontalDivider(Modifier.padding(horizontal = 18.dp), thickness = 0.7.dp, color = palette.divider)
-            OriginRow("Thủy tinh quang học", if (glassConfig.enabled) "Bật • GPU" else "Tắt", palette, onClick = onOpenGlass)
+            OriginRow("Thủy tinh quang học", if (glassConfig.enabled) "Đang bật" else "Tắt", palette, onClick = onOpenGlass)
             HorizontalDivider(Modifier.padding(horizontal = 18.dp), thickness = 0.7.dp, color = palette.divider)
-            OriginRow("Tinh chỉnh sâu", "Màu nhấn, bo góc, viền, Dock", palette, onClick = onOpenAdvancedUi)
+            OriginRow("Tinh chỉnh sâu", "Màu, bo góc, Dock", palette, onClick = onOpenAdvancedUi)
             if (!themeConfig.showCaptionTab) {
                 HorizontalDivider(Modifier.padding(horizontal = 18.dp), thickness = 0.7.dp, color = palette.divider)
                 OriginRow("Caption tùy chỉnh", "Mở", palette, onClick = onOpenCaption)
@@ -408,9 +427,9 @@ private fun SettingsHomePage(
         }
 
         // NHÓM 2: VIDEO TO (LIVE PHOTO) & TẢI XUỐNG (Đủ 1:1 bản v13.1.0!)
-        OriginSectionLabel("Ảnh động (Motion Photo) & Tải xuống", palette)
+        OriginSectionLabel("Ảnh động và Tải xuống", palette)
         OriginCard(palette) {
-            OriginRow("Chất lượng tải mặc định", extraPrefs.qualityLabel(), palette) {
+            OriginRow("Chất lượng tải", extraPrefs.qualityLabel(), palette) {
                 val next = (extraPrefs.defaultQuality + 1) % 4
                 onExtraPrefsUpdate(extraPrefs.copy(defaultQuality = next))
             }
@@ -421,8 +440,8 @@ private fun SettingsHomePage(
             }
             HorizontalDivider(Modifier.padding(horizontal = 18.dp), thickness = 0.7.dp, color = palette.divider)
             OriginRow(
-                "Độ dài Ảnh động mặc định",
-                if (extraPrefs.defaultLiveDuration == 0) "Toàn bộ (Siêu dài)" else "${extraPrefs.defaultLiveDuration} giây",
+                "Độ dài ảnh động",
+                if (extraPrefs.defaultLiveDuration == 0) "Toàn bộ" else "${extraPrefs.defaultLiveDuration} giây",
                 palette
             ) {
                 val opts = listOf(5, 15, 30, 60, 0)
@@ -443,16 +462,16 @@ private fun SettingsHomePage(
             }
             HorizontalDivider(Modifier.padding(horizontal = 18.dp), thickness = 0.7.dp, color = palette.divider)
             OriginRow(
-                "Gemini API Key (Dịch nâng cao)",
+                "Khóa dịch Gemini",
                 if (extraPrefs.geminiApiKey.isBlank()) "Mặc định" else "Đã cấu hình",
                 palette
             ) { showGeminiDialog = true }
         }
 
         // NHÓM 3: HỆ THỐNG & TÀI KHOẢN
-        OriginSectionLabel("Hệ thống & Tài khoản", palette)
+        OriginSectionLabel("Hệ thống và Tài khoản", palette)
         OriginCard(palette) {
-            OriginRow("Chạy ngầm & Thông báo", "Cấp quyền", palette) {
+            OriginRow("Chạy nền và Thông báo", "Cấp quyền", palette) {
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                     notifLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
                 } else {
@@ -472,11 +491,11 @@ private fun SettingsHomePage(
                 }
             }
             HorizontalDivider(Modifier.padding(horizontal = 18.dp), thickness = 0.7.dp, color = palette.divider)
-            OriginRow("Ủng hộ Yiang ly coffee ☕", "QR & Quảng cáo tự nguyện", palette, onClick = onOpenSupport)
+            OriginRow("Ủng hộ Yiang", "Mã QR, quảng cáo", palette, onClick = onOpenSupport)
             HorizontalDivider(Modifier.padding(horizontal = 18.dp), thickness = 0.7.dp, color = palette.divider)
             OriginRow("Kiểm tra cập nhật", "Tự động kiểm tra", palette, onClick = onCheckUpdate)
             HorizontalDivider(Modifier.padding(horizontal = 18.dp), thickness = 0.7.dp, color = palette.divider)
-            OriginRow("Phiên bản", "Vexel 16.0.3 (Chính thức)", palette, showChevron = false) {}
+            OriginRow("Phiên bản", "Vexel ${VexelAutoUpdater.getCurrentVersionName(ctx)}", palette, showChevron = false) {}
         }
 
         Spacer(Modifier.height(110.dp))
@@ -486,6 +505,7 @@ private fun SettingsHomePage(
         var keyDraft by remember { mutableStateOf(extraPrefs.geminiApiKey) }
         AlertDialog(
             onDismissRequest = { showGeminiDialog = false },
+            shape = RoundedCornerShape(14.dp),
             containerColor = palette.settingsCard,
             title = { Text("Gemini API Key", color = palette.label, fontWeight = FontWeight.Bold) },
             text = {
@@ -760,8 +780,8 @@ private fun LiquidGlassStudioSubPage(
                             )
                     ) {
                         Column(modifier = Modifier.fillMaxSize().padding(14.dp)) {
-                            Text("THỦY TINH QUANG HỌC • CHẠM & VUỐT TRÊN DOCK", color = Color.White, fontSize = 12.5.sp, fontWeight = FontWeight.Bold)
-                            Text("Giữ & kéo ngang thanh Dock để xem giọt kính phồng to & khúc xạ RGB", color = Color.White.copy(alpha = 0.75f), fontSize = 11.sp)
+                            Text("Xem trước hiệu ứng thủy tinh (chạm hoặc vuốt)", color = Color.White, fontSize = 12.5.sp, fontWeight = FontWeight.Bold)
+                            Text("Giữ và kéo ngang thanh Dock để xem hiệu ứng giọt kính", color = Color.White.copy(alpha = 0.75f), fontSize = 11.sp)
                             Spacer(Modifier.height(14.dp))
                             Row(modifier = Modifier.fillMaxWidth().weight(1f), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                                 listOf(Color(0xFF00F2EA), Color(0xFFFF0050), Color(0xFFFBBF24), Color(0xFF34D399)).forEach { col ->
@@ -898,7 +918,7 @@ private fun LiquidGlassStudioSubPage(
                 } else if (glassConfig.tintMode == LiquidGlassManager.TINT_WHITE) {
                     Spacer(Modifier.height(12.dp))
                     Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                        Text("Độ sáng nền kính (Đen → Trắng)", color = palette.secondaryLabel, fontSize = 13.sp, modifier = Modifier.weight(1f))
+                        Text("Độ sáng nền kính (Từ tối đến sáng)", color = palette.secondaryLabel, fontSize = 13.sp, modifier = Modifier.weight(1f))
                         Text("${glassConfig.tintLum}%", color = palette.secondaryLabel, fontSize = 13.sp)
                     }
                     Spacer(Modifier.height(6.dp))

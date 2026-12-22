@@ -5,8 +5,14 @@ import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.app.Service
+import android.Manifest
+import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
+import android.service.quicksettings.TileService
+import android.net.ConnectivityManager
+import android.net.NetworkCapabilities
 import android.net.nsd.NsdManager
 import android.net.nsd.NsdServiceInfo
 import android.os.Build
@@ -46,12 +52,18 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 import java.util.TimeZone
+import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.TimeoutException
 
 data class EmbeddedShizukuState(
     val isPaired: Boolean = false,
     val isConnected: Boolean = false,
     val isPairingServiceRunning: Boolean = false,
     val detectedPairingPort: Int? = null,
+    val activeMethod: String = "Chưa bật",
+    val connectionType: String = "—",
+    val uidLabel: String = "—",
     val statusText: String = "Chưa kích hoạt"
 )
 
@@ -182,6 +194,17 @@ class VexelAdbConnectionManager private constructor(ctx: Context) : AbsAdbConnec
 
         fun peekInstance(): VexelAdbConnectionManager? = instance
 
+        fun resetInstance() {
+            synchronized(this) {
+                val old = instance
+                instance = null
+                if (old != null) {
+                    runCatching { old.disconnect() }
+                    runCatching { old.close() }
+                }
+            }
+        }
+
         fun getInstance(ctx: Context): VexelAdbConnectionManager {
             return instance ?: synchronized(this) {
                 instance ?: run {
@@ -197,6 +220,7 @@ class VexelAdbConnectionManager private constructor(ctx: Context) : AbsAdbConnec
 object VexelEmbeddedShizuku {
     private const val PREF = "vexel_embedded_shizuku"
     private const val KEY_PAIRED = "is_paired"
+    private const val KEY_LAST_PORT = "last_connect_port"
 
     private val _state = MutableStateFlow(EmbeddedShizukuState())
     val state: StateFlow<EmbeddedShizukuState> = _state.asStateFlow()
@@ -219,6 +243,7 @@ object VexelEmbeddedShizuku {
             "cmd appops set $pkg RUN_ANY_IN_BACKGROUND allow; " +
             "cmd appops set $pkg BOOT_COMPLETED allow; " +
             "cmd appops set $pkg START_FOREGROUND allow; " +
+            "pm grant $pkg android.permission.WRITE_SECURE_SETTINGS; " +
             "am set-standby-bucket $pkg active"
         val out = execShell(ctx, cmd)
         if (out != null) {
@@ -240,9 +265,12 @@ object VexelEmbeddedShizuku {
         _state.value = _state.value.copy(
             isPaired = paired,
             isConnected = connected,
+            activeMethod = if (connected) "Gỡ lỗi không dây" else "Chưa bật",
+            connectionType = if (connected) "adb" else "—",
+            uidLabel = if (connected) "2000 (shell)" else "—",
             statusText = when {
-                connected -> "Shizuku tích hợp đang chạy (Shell đa luồng)"
-                paired -> "Đã ghép nối · Bấm Bắt đầu để kích hoạt"
+                connected -> "Dịch vụ Shizuku đang hoạt động"
+                paired -> "Đã ghép nối, bấm Bắt đầu để kích hoạt"
                 else -> "Chưa ghép nối Gỡ lỗi không dây"
             }
         )
@@ -252,12 +280,80 @@ object VexelEmbeddedShizuku {
         ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE).edit().putBoolean(KEY_PAIRED, paired).apply()
     }
 
+    private fun saveLastConnectPort(ctx: Context, port: Int) {
+        if (port in 1..65535) {
+            ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE).edit().putInt(KEY_LAST_PORT, port).apply()
+        }
+    }
+
+    private fun getLastConnectPort(ctx: Context): Int {
+        return ctx.getSharedPreferences(PREF, Context.MODE_PRIVATE).getInt(KEY_LAST_PORT, -1)
+    }
+
+    /**
+     * Direct NsdManager scan for `_adb-tls-connect._tcp.` as a reliable fallback/supplement
+     * to AbsAdbConnectionManager.autoConnect (especially after disconnect/restart).
+     */
+    private suspend fun discoverConnectPortViaNsd(ctx: Context, timeoutMs: Long): Int? {
+        val mgr = ctx.applicationContext.getSystemService(Context.NSD_SERVICE) as? NsdManager ?: return null
+        val found = java.util.concurrent.atomic.AtomicInteger(-1)
+        val listener = object : NsdManager.DiscoveryListener {
+            override fun onDiscoveryStarted(regType: String) {}
+            override fun onServiceFound(service: NsdServiceInfo) {
+                try {
+                    @Suppress("DEPRECATION")
+                    mgr.resolveService(service, object : NsdManager.ResolveListener {
+                        override fun onResolveFailed(serviceInfo: NsdServiceInfo, errorCode: Int) {}
+                        override fun onServiceResolved(serviceInfo: NsdServiceInfo) {
+                            val p = serviceInfo.port
+                            if (p in 1..65535) found.set(p)
+                        }
+                    })
+                } catch (_: Throwable) {}
+            }
+            override fun onServiceLost(service: NsdServiceInfo) {}
+            override fun onDiscoveryStopped(serviceType: String) {}
+            override fun onStartDiscoveryFailed(serviceType: String, errorCode: Int) {}
+            override fun onStopDiscoveryFailed(serviceType: String, errorCode: Int) {}
+        }
+        return try {
+            mgr.discoverServices("_adb-tls-connect._tcp.", NsdManager.PROTOCOL_DNS_SD, listener)
+            val deadline = System.currentTimeMillis() + timeoutMs
+            while (System.currentTimeMillis() < deadline) {
+                val p = found.get()
+                if (p in 1..65535) break
+                delay(120L)
+            }
+            found.get().takeIf { it in 1..65535 }
+        } catch (_: Throwable) {
+            null
+        } finally {
+            runCatching { mgr.stopServiceDiscovery(listener) }
+        }
+    }
+
     fun updatePairingServiceState(running: Boolean, port: Int? = _state.value.detectedPairingPort, msg: String? = null) {
         _state.value = _state.value.copy(
             isPairingServiceRunning = running,
             detectedPairingPort = if (running) port else null,
             statusText = msg ?: _state.value.statusText
         )
+    }
+
+    private fun isWifiConnected(ctx: Context): Boolean {
+        return try {
+            val cm = ctx.getSystemService(Context.CONNECTIVITY_SERVICE) as? ConnectivityManager ?: return false
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                val net = cm.activeNetwork ?: return false
+                val caps = cm.getNetworkCapabilities(net) ?: return false
+                caps.hasTransport(NetworkCapabilities.TRANSPORT_WIFI)
+            } else {
+                @Suppress("DEPRECATION")
+                cm.activeNetworkInfo?.type == ConnectivityManager.TYPE_WIFI
+            }
+        } catch (_: Throwable) {
+            false
+        }
     }
 
     suspend fun pairAndConnect(ctx: Context, host: String, port: Int, pairingCode: String): Pair<Boolean, String> = withContext(Dispatchers.IO) {
@@ -272,11 +368,18 @@ object VexelEmbeddedShizuku {
                 val ok = mgr.pair(host, port, cleanCode)
                 if (ok) {
                     markPaired(ctx, true)
-                    _state.value = _state.value.copy(isPaired = true, statusText = "Ghép nối thành công! Đang kết nối Shell...")
+                    stopPairingService(ctx)
+                    VexelDiagLogger.log(ctx, "SHIZUKU_PAIR", "ok port=$port")
+                    _state.value = _state.value.copy(
+                        isPaired = true,
+                        isPairingServiceRunning = false,
+                        detectedPairingPort = null,
+                        statusText = "Ghép nối thành công! Đang kết nối..."
+                    )
                     true to ""
                 } else {
-                    _state.value = _state.value.copy(statusText = "Ghép nối thất bại — kiểm tra lại mã 6 số & cổng.")
-                    false to "Ghép nối thất bại — mã 6 số hoặc cổng chưa đúng."
+                    _state.value = _state.value.copy(statusText = "Ghép nối thất bại. Kiểm tra lại mã 6 số và cổng.")
+                    false to "Ghép nối thất bại. Vui lòng kiểm tra lại mã 6 số và cổng."
                 }
             } catch (t: Throwable) {
                 val msg = t.message ?: t.javaClass.simpleName
@@ -289,46 +392,150 @@ object VexelEmbeddedShizuku {
         if (connRes.first) {
             true to "Đã ghép nối và kích hoạt Shizuku tích hợp thành công!"
         } else {
-            true to "Ghép nối xong! Hãy bật Gỡ lỗi không dây rồi bấm Bắt đầu."
+            true to "Ghép nối xong! Hãy tắt/bật lại Gỡ lỗi không dây 1 lần hoặc nhập 5 số cổng kết nối ở dưới."
         }
+    }
+
+    private fun readSystemPropInt(key: String, def: Int = -1): Int {
+        return try {
+            val sp = Class.forName("android.os.SystemProperties")
+            val m = sp.getMethod("getInt", String::class.java, Int::class.javaPrimitiveType)
+            (m.invoke(null, key, def) as? Int) ?: def
+        } catch (_: Throwable) {
+            def
+        }
+    }
+
+    private fun tryEnableWirelessDebuggingSetting(ctx: Context): Boolean {
+        return try {
+            val wasOn = Settings.Global.getInt(ctx.contentResolver, "adb_wifi_enabled", 0) != 0
+            Settings.Global.putInt(ctx.contentResolver, "adb_wifi_enabled", 1)
+            !wasOn // true if we just turned it from OFF -> ON
+        } catch (_: Throwable) {
+            false
+        }
+    }
+
+    private suspend fun tryConnectCandidatePort(mgr: VexelAdbConnectionManager, port: Int): Boolean {
+        if (port !in 1..65535) return false
+        return runCatching { mgr.connect("127.0.0.1", port) && mgr.isConnected }.getOrDefault(false)
     }
 
     suspend fun connectAuto(ctx: Context): Pair<Boolean, String> = withContext(Dispatchers.IO) {
         connectMutex.withLock {
             try {
+                if (!isWifiConnected(ctx)) {
+                    _state.value = _state.value.copy(
+                        isConnected = false,
+                        activeMethod = "Chưa bật",
+                        connectionType = "—",
+                        uidLabel = "—",
+                        statusText = "Chưa bật Wi-Fi. Hãy bật Wi-Fi và Gỡ lỗi không dây rồi thử lại."
+                    )
+                    return@withLock false to "Hãy bật Wi-Fi và Gỡ lỗi không dây trước khi bấm Bắt đầu."
+                }
+                val justTurnedOnWifiDebug = tryEnableWirelessDebuggingSetting(ctx)
                 _state.value = _state.value.copy(statusText = "Đang tự dò cổng Gỡ lỗi không dây...")
+                if (justTurnedOnWifiDebug) {
+                    delay(850L)
+                }
+
                 val mgr = VexelAdbConnectionManager.getInstance(ctx)
                 if (mgr.isConnected) {
-                    markPaired(ctx, true)
-                    HarmanKardonEngine.ensureDaemonStandby(ctx)
-                    _state.value = _state.value.copy(
-                        isPaired = true,
-                        isConnected = true,
-                        statusText = "Shizuku tích hợp đang chạy (Shell đa luồng)"
-                    )
-                    return@withLock true to "Shizuku tích hợp đã sẵn sàng!"
-                }
-                val ok = mgr.autoConnect(ctx.applicationContext, 6000L)
-                if (ok && mgr.isConnected) {
                     markPaired(ctx, true)
                     applyBackgroundWhitelistViaShell(ctx)
                     HarmanKardonEngine.ensureDaemonStandby(ctx)
                     _state.value = _state.value.copy(
                         isPaired = true,
                         isConnected = true,
-                        statusText = "Hỗ trợ nâng cao đang bật"
+                        activeMethod = "Gỡ lỗi không dây",
+                        connectionType = "adb",
+                        uidLabel = "2000 (shell)",
+                        statusText = "Dịch vụ Shizuku đang hoạt động"
                     )
-                    true to "Đã kích hoạt hỗ trợ nâng cao thành công!"
+                    return@withLock true to "Shizuku tích hợp đã sẵn sàng!"
+                }
+
+                var ok = false
+                var connectedPort = -1
+
+                // Step 1: Fast-path try saved last working port + system property ports
+                val fastCandidates = listOf(
+                    readSystemPropInt("service.adb.tls.port", -1),
+                    getLastConnectPort(ctx),
+                    readSystemPropInt("service.adb.tcp.port", -1)
+                ).filter { it in 1..65535 }.distinct()
+
+                for (p in fastCandidates) {
+                    if (tryConnectCandidatePort(mgr, p)) {
+                        ok = true
+                        connectedPort = p
+                        break
+                    }
+                }
+
+                // Step 2: Direct NsdManager scan for _adb-tls-connect._tcp.
+                if (!ok) {
+                    val nsdPort = discoverConnectPortViaNsd(ctx, 3200L)
+                    if (nsdPort != null && tryConnectCandidatePort(mgr, nsdPort)) {
+                        ok = true
+                        connectedPort = nsdPort
+                    }
+                }
+
+                // Step 3: AbsAdbConnectionManager built-in autoConnect
+                if (!ok) {
+                    ok = runCatching { mgr.autoConnect(ctx.applicationContext, 4500L) && mgr.isConnected }.getOrDefault(false)
+                }
+
+                // Step 4: If still not found and we hold WRITE_SECURE_SETTINGS, nudge adb_wifi_enabled 0 -> 1 to force fresh mDNS broadcast
+                if (!ok && hasWriteSecureSettings(ctx)) {
+                    _state.value = _state.value.copy(statusText = "Đang làm mới Gỡ lỗi không dây...")
+                    runCatching { Settings.Global.putInt(ctx.contentResolver, "adb_wifi_enabled", 0) }
+                    delay(450L)
+                    runCatching { Settings.Global.putInt(ctx.contentResolver, "adb_wifi_enabled", 1) }
+                    delay(900L)
+                    val nsdPort2 = discoverConnectPortViaNsd(ctx, 3500L)
+                    if (nsdPort2 != null && tryConnectCandidatePort(mgr, nsdPort2)) {
+                        ok = true
+                        connectedPort = nsdPort2
+                    } else {
+                        ok = runCatching { mgr.autoConnect(ctx.applicationContext, 4000L) && mgr.isConnected }.getOrDefault(false)
+                    }
+                }
+
+                if (ok && mgr.isConnected) {
+                    if (connectedPort in 1..65535) saveLastConnectPort(ctx, connectedPort)
+                    markPaired(ctx, true)
+                    applyBackgroundWhitelistViaShell(ctx)
+                    HarmanKardonEngine.ensureDaemonStandby(ctx)
+                    VexelDiagLogger.log(ctx, "SHIZUKU_AUTO_CONN", "ok port=$connectedPort")
+                    _state.value = _state.value.copy(
+                        isPaired = true,
+                        isConnected = true,
+                        activeMethod = "Gỡ lỗi không dây",
+                        connectionType = "adb",
+                        uidLabel = "2000 (shell)",
+                        statusText = "Dịch vụ Shizuku đang hoạt động"
+                    )
+                    true to "Đã kích hoạt Shizuku thành công!"
                 } else {
                     _state.value = _state.value.copy(
                         isConnected = false,
-                        statusText = "Không tìm thấy Gỡ lỗi không dây — hãy bật trong Tùy chọn nhà phát triển"
+                        activeMethod = "Chưa bật",
+                        connectionType = "—",
+                        uidLabel = "—",
+                        statusText = "Không tự tìm thấy cổng. Bật Gỡ lỗi không dây hoặc nhập cổng 5 số."
                     )
-                    false to "Chưa bật Gỡ lỗi không dây hoặc chưa ghép nối."
+                    false to "Không tự tìm thấy cổng. Hãy mở Gỡ lỗi không dây hoặc nhập cổng 5 số."
                 }
             } catch (t: Throwable) {
+                VexelAdbConnectionManager.resetInstance()
                 _state.value = _state.value.copy(
                     isConnected = false,
+                    activeMethod = "Chưa bật",
+                    connectionType = "—",
+                    uidLabel = "—",
                     statusText = "Chưa kết nối được (${t.message ?: "kiểm tra Gỡ lỗi không dây"})"
                 )
                 false to "Lỗi kết nối: ${t.message ?: t.javaClass.simpleName}"
@@ -336,7 +543,253 @@ object VexelEmbeddedShizuku {
         }
     }
 
+    private val redactedSwitchCache = java.util.concurrent.ConcurrentHashMap<String, Boolean>()
+
+    fun hasWriteSecureSettings(ctx: Context): Boolean {
+        return try {
+            ctx.checkSelfPermission(Manifest.permission.WRITE_SECURE_SETTINGS) == PackageManager.PERMISSION_GRANTED
+        } catch (_: Throwable) {
+            false
+        }
+    }
+
+    private fun isRedactedOnSdk37(key: String): Boolean {
+        return Build.VERSION.SDK_INT >= 37 && key in setOf(
+            "development_settings_enabled",
+            Settings.Global.ADB_ENABLED,
+            "adb_wifi_enabled"
+        )
+    }
+
+    fun readDebugSwitch(ctx: Context, key: String): Boolean {
+        if (isRedactedOnSdk37(key)) {
+            redactedSwitchCache[key]?.let { return it }
+            val shVal = if (isReady(ctx)) {
+                runCatching { execShell(ctx, "settings get global $key")?.trim() }.getOrNull()
+            } else null
+            if (shVal == "1") return true
+            if (shVal == "0") return false
+            return true
+        }
+        return try {
+            Settings.Global.getInt(ctx.contentResolver, key, 0) != 0
+        } catch (_: Throwable) {
+            false
+        }
+    }
+
+    /**
+     * Exact Shizuku-Next LabSwitch toggle:
+     * 1) Writes Settings.Global directly via WRITE_SECURE_SETTINGS (works even with Shizuku/ADB stopped!).
+     * 2) Falls back to shell `settings put global` (+ auto-grants WRITE_SECURE_SETTINGS for future offline toggles).
+     * Returns Triple(writtenOk, newState, needsSettingsFallback).
+     */
+    suspend fun toggleDebugSwitch(ctx: Context, key: String, targetOn: Boolean): Triple<Boolean, Boolean, Boolean> =
+        withContext(Dispatchers.IO) {
+            val intVal = if (targetOn) 1 else 0
+            val directOk = runCatching {
+                Settings.Global.putInt(ctx.contentResolver, key, intVal)
+            }.isSuccess
+
+            if (directOk) {
+                if (isRedactedOnSdk37(key)) {
+                    redactedSwitchCache[key] = targetOn
+                    return@withContext Triple(true, targetOn, false)
+                }
+                val verified = runCatching {
+                    Settings.Global.getInt(ctx.contentResolver, key, 0) != 0
+                }.getOrDefault(targetOn)
+                return@withContext Triple(true, verified, false)
+            }
+
+            if (isReady(ctx)) {
+                val pkg = ctx.packageName
+                val shellOut = execShell(
+                    ctx,
+                    "settings put global $key $intVal; pm grant $pkg android.permission.WRITE_SECURE_SETTINGS; settings get global $key"
+                )
+                if (shellOut != null) {
+                    val trimmed = shellOut.lines().lastOrNull { it.trim() == "0" || it.trim() == "1" }?.trim()
+                    val finalState = when (trimmed) {
+                        "1" -> true
+                        "0" -> false
+                        else -> targetOn
+                    }
+                    if (isRedactedOnSdk37(key)) redactedSwitchCache[key] = finalState
+                    return@withContext Triple(true, finalState, false)
+                }
+            }
+
+            Triple(false, readDebugSwitch(ctx, key), true)
+        }
+
+    suspend fun disconnect(ctx: Context): Pair<Boolean, String> = withContext(Dispatchers.IO) {
+        connectMutex.withLock {
+            try {
+                stopPairingService(ctx)
+                val wasRoot = rootModeActive
+                rootModeActive = false
+                // Stop HarmanDaemonMain cleanly via socket STOP command (and pkill fallback if still alive)
+                runCatching { HarmanKardonEngine.sendDaemonCommand("STOP") }
+                if (wasRoot) {
+                    runCatching { execSuCommand("pkill -f HarmanDaemonMain") }
+                } else if (VexelAdbConnectionManager.peekInstance()?.isConnected == true) {
+                    runCatching { execShell(ctx, "pkill -f HarmanDaemonMain") }
+                }
+                VexelAdbConnectionManager.resetInstance()
+                _state.value = _state.value.copy(
+                    isConnected = false,
+                    isPairingServiceRunning = false,
+                    detectedPairingPort = null,
+                    activeMethod = "Chưa bật",
+                    connectionType = "—",
+                    uidLabel = "—",
+                    statusText = "Đã dừng dịch vụ Shizuku"
+                )
+                runCatching { HarmanKardonEngine.refreshShizukuStatus(ctx) }
+                true to "Đã dừng dịch vụ Shizuku"
+            } catch (t: Throwable) {
+                false to "Không dừng được: ${t.message ?: t.javaClass.simpleName}"
+            }
+        }
+    }
+
+    suspend fun restart(ctx: Context): Pair<Boolean, String> {
+        val wasRoot = rootModeActive
+        disconnect(ctx)
+        delay(350L)
+        val res = if (wasRoot) startWithRoot(ctx) else connectAuto(ctx)
+        if (res.first) {
+            runCatching { HarmanKardonEngine.refreshShizukuStatus(ctx) }
+        }
+        return res
+    }
+
+    @Volatile
+    private var rootModeActive: Boolean = false
+    private val shellExecPool = Executors.newCachedThreadPool()
+
+    fun isRootActive(): Boolean = rootModeActive
+
+    fun markRootRunningFromDaemon() {
+        rootModeActive = true
+        val cur = _state.value
+        if (!cur.isConnected || cur.activeMethod != "Root") {
+            _state.value = cur.copy(
+                isPaired = true,
+                isConnected = true,
+                activeMethod = "Root",
+                connectionType = "root",
+                uidLabel = "0 (root)",
+                statusText = "Đang chạy quyền Root"
+            )
+        }
+    }
+
+    fun execSuCommand(command: String, timeoutMs: Long = 4500L): String? {
+        return try {
+            val proc = Runtime.getRuntime().exec(arrayOf("su", "-c", command))
+            val outFuture = shellExecPool.submit<String> {
+                runCatching { proc.inputStream.bufferedReader().use { it.readText() } }.getOrDefault("")
+            }
+            val finished = proc.waitFor(timeoutMs, TimeUnit.MILLISECONDS)
+            if (!finished) {
+                runCatching { proc.destroyForcibly() }
+                outFuture.cancel(true)
+                return null
+            }
+            val out = runCatching { outFuture.get(500L, TimeUnit.MILLISECONDS) }.getOrDefault("")
+            if (proc.exitValue() == 0) out else out.ifBlank { null }
+        } catch (_: Throwable) {
+            null
+        }
+    }
+
+    suspend fun startWithRoot(ctx: Context): Pair<Boolean, String> = withContext(Dispatchers.IO) {
+        try {
+            val idOut = execSuCommand("id", 5000L)
+            if (idOut != null && idOut.contains("uid=0")) {
+                val pkg = ctx.packageName
+                val setupCmd = "dumpsys deviceidle whitelist +$pkg >/dev/null 2>&1; " +
+                    "cmd appops set $pkg RUN_IN_BACKGROUND allow >/dev/null 2>&1; " +
+                    "cmd appops set $pkg RUN_ANY_IN_BACKGROUND allow >/dev/null 2>&1; " +
+                    "pm grant $pkg android.permission.WRITE_SECURE_SETTINGS >/dev/null 2>&1; true"
+                runCatching { execSuCommand(setupCmd, 4500L) }
+                rootModeActive = true
+                markPaired(ctx, true)
+                val targetMode = HarmanPrefs.getMode(ctx)
+                val daemonOk = HarmanKardonEngine.startIndependentDaemonViaRoot(ctx, targetMode)
+                if (daemonOk) {
+                    stopPairingService(ctx)
+                    _state.value = _state.value.copy(
+                        isPaired = true,
+                        isConnected = true,
+                        isPairingServiceRunning = false,
+                        detectedPairingPort = null,
+                        activeMethod = "Root",
+                        connectionType = "root",
+                        uidLabel = "0 (root)",
+                        statusText = "Đang chạy trực tiếp qua Root (uid=0)"
+                    )
+                    runCatching { HarmanKardonEngine.refreshShizukuStatus(ctx) }
+                    return@withContext true to "Đã kích hoạt trực tiếp qua Root!"
+                }
+                rootModeActive = false
+                return@withContext false to "Máy có Root nhưng không khởi chạy được bộ xử lý âm thanh."
+            }
+            false to "Thiết bị chưa có quyền Root hoặc bạn đã từ chối."
+        } catch (_: Throwable) {
+            false to "Thiết bị chưa Root."
+        }
+    }
+
+    suspend fun connectDirect(ctx: Context, host: String = "127.0.0.1", port: Int): Pair<Boolean, String> = withContext(Dispatchers.IO) {
+        if (port !in 1..65535) {
+            return@withContext false to "Cổng kết nối không hợp lệ (1-65535)."
+        }
+        connectMutex.withLock {
+            try {
+                _state.value = _state.value.copy(statusText = "Đang kết nối trực tiếp cổng $port...")
+                val mgr = VexelAdbConnectionManager.getInstance(ctx)
+                val ok = mgr.connect(host, port)
+                if (ok && mgr.isConnected) {
+                    saveLastConnectPort(ctx, port)
+                    markPaired(ctx, true)
+                    applyBackgroundWhitelistViaShell(ctx)
+                    HarmanKardonEngine.ensureDaemonStandby(ctx)
+                    stopPairingService(ctx)
+                    VexelDiagLogger.log(ctx, "SHIZUKU_DIRECT_CONN", "ok port=$port")
+                    _state.value = _state.value.copy(
+                        isPaired = true,
+                        isConnected = true,
+                        isPairingServiceRunning = false,
+                        detectedPairingPort = null,
+                        activeMethod = "Gỡ lỗi không dây",
+                        connectionType = "adb",
+                        uidLabel = "2000 (shell)",
+                        statusText = "Dịch vụ Shizuku đang hoạt động (cổng $port)"
+                    )
+                    true to "Đã kết nối trực tiếp cổng $port thành công!"
+                } else {
+                    _state.value = _state.value.copy(
+                        isConnected = false,
+                        statusText = "Không kết nối được cổng $port"
+                    )
+                    false to "Không kết nối được cổng $port. Vui lòng kiểm tra lại 5 số cổng trên màn hình Gỡ lỗi không dây."
+                }
+            } catch (t: Throwable) {
+                VexelErrorReporter.reportError(ctx, "SHIZUKU_CONN_ERR", "Direct connect port=$port failed: ${t.message}", t)
+                _state.value = _state.value.copy(
+                    isConnected = false,
+                    statusText = "Lỗi kết nối cổng $port: ${t.message ?: t.javaClass.simpleName}"
+                )
+                false to "Lỗi kết nối cổng $port: ${t.message ?: t.javaClass.simpleName}"
+            }
+        }
+    }
+
     fun isReady(ctx: Context): Boolean {
+        if (rootModeActive) return true
         return try {
             VexelAdbConnectionManager.peekInstance()?.isConnected == true
         } catch (_: Throwable) {
@@ -345,33 +798,53 @@ object VexelEmbeddedShizuku {
     }
 
     /**
-     * Execute a shell command via the embedded Wireless ADB connection (uid=2000).
-     * Runs synchronously; call from background thread.
+     * Execute a shell command via Root (if active) or embedded Wireless ADB (uid=2000) with a hard timeout
+     * so a stale/half-open AdbStream can NEVER deadlock execLock or modeMutex.
      */
     fun execShell(ctx: Context, command: String): String? {
+        if (rootModeActive) {
+            return execSuCommand(command, 4500L)
+        }
         synchronized(execLock) {
-            return try {
-                val mgr = VexelAdbConnectionManager.getInstance(ctx)
-                if (!mgr.isConnected) {
-                    val reconnected = try {
-                        mgr.autoConnect(ctx.applicationContext, 2500L)
-                    } catch (_: Throwable) {
-                        false
+            val streamHolder = arrayOfNulls<io.github.muntashirakon.adb.AdbStream>(1)
+            val future = shellExecPool.submit<String?> {
+                try {
+                    val mgr = VexelAdbConnectionManager.getInstance(ctx)
+                    if (!mgr.isConnected) {
+                        val reconnected = try {
+                            mgr.autoConnect(ctx.applicationContext, 2500L)
+                        } catch (_: Throwable) {
+                            false
+                        }
+                        if (!reconnected || !mgr.isConnected) {
+                            _state.value = _state.value.copy(isConnected = false)
+                            return@submit null
+                        }
+                        _state.value = _state.value.copy(
+                            isConnected = true,
+                            statusText = "Shizuku tích hợp đang chạy (Shell đa luồng)"
+                        )
                     }
-                    if (!reconnected || !mgr.isConnected) {
-                        _state.value = _state.value.copy(isConnected = false)
-                        return null
-                    }
-                    _state.value = _state.value.copy(
-                        isConnected = true,
-                        statusText = "Shizuku tích hợp đang chạy (Shell đa luồng)"
-                    )
+                    val stream = mgr.openStream("shell:$command")
+                    streamHolder[0] = stream
+                    val out = stream.openInputStream().bufferedReader().use { it.readText() }
+                    try { stream.close() } catch (_: Throwable) {}
+                    out
+                } catch (_: Throwable) {
+                    null
                 }
-                val stream = mgr.openStream("shell:$command")
-                val out = stream.openInputStream().bufferedReader().use { it.readText() }
-                try { stream.close() } catch (_: Throwable) {}
-                out
+            }
+            return try {
+                future.get(4500L, TimeUnit.MILLISECONDS)
+            } catch (_: TimeoutException) {
+                future.cancel(true)
+                runCatching { streamHolder[0]?.close() }
+                runCatching { VexelAdbConnectionManager.resetInstance() }
+                _state.value = _state.value.copy(isConnected = false)
+                null
             } catch (_: Throwable) {
+                future.cancel(true)
+                runCatching { streamHolder[0]?.close() }
                 null
             }
         }
@@ -389,6 +862,48 @@ object VexelEmbeddedShizuku {
                 return
             } catch (_: Throwable) {}
         }
+    }
+
+    /** Opens Developer Options scrolled & highlighted straight to USB Debugging (Shizuku-Next pattern). */
+    fun openUsbDebuggingSettings(ctx: Context) {
+        val intent = Intent(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS).apply {
+            putExtra(":settings:fragment_args_key", "enable_adb")
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_NO_HISTORY or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+        }
+        try {
+            ctx.startActivity(intent)
+        } catch (_: Throwable) {
+            openDeveloperSettings(ctx)
+        }
+    }
+
+    /** Opens Wireless Debugging screen directly via QS Tile preference intent, falling back to highlighted toggle (Shizuku-Next pattern). */
+    fun openWirelessDebuggingSettings(ctx: Context) {
+        val brand = Build.BRAND.lowercase(Locale.US)
+        val isXiaomi = brand in setOf("xiaomi", "redmi", "poco")
+        val highlightIntent = Intent(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS).apply {
+            putExtra(":settings:fragment_args_key", "toggle_adb_wireless")
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_NO_HISTORY or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+        }
+        val tileIntent = Intent(TileService.ACTION_QS_TILE_PREFERENCES).apply {
+            setPackage("com.android.settings")
+            putExtra(
+                Intent.EXTRA_COMPONENT_NAME,
+                ComponentName(
+                    "com.android.settings",
+                    "com.android.settings.development.qstile.DevelopmentTiles\$WirelessDebugging"
+                )
+            )
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_NO_HISTORY or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+        }
+        val ordered = if (isXiaomi) listOf(tileIntent, highlightIntent) else listOf(tileIntent, highlightIntent)
+        for (itn in ordered) {
+            try {
+                ctx.startActivity(itn)
+                return
+            } catch (_: Throwable) {}
+        }
+        openDeveloperSettings(ctx)
     }
 
     fun startPairingService(ctx: Context) {
@@ -470,8 +985,8 @@ class VexelPairingService : Service() {
             }
             else -> {
                 val n = buildInfoNotification(
-                    "Vexel Shizuku · Đang dò dịch vụ ghép nối",
-                    "Vào Gỡ lỗi không dây -> chọn \"Ghép nối thiết bị bằng mã ghép nối\""
+                    "Vexel Shizuku - Đang tìm dịch vụ ghép nối",
+                    "Mở Gỡ lỗi không dây, sau đó chọn Ghép nối thiết bị bằng mã ghép nối"
                 )
                 try {
                     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
@@ -528,9 +1043,9 @@ class VexelPairingService : Service() {
                                 VexelEmbeddedShizuku.updatePairingServiceState(
                                     running = true,
                                     port = p,
-                                    msg = "Đã tìm thấy cổng ghép nối $p — nhập mã 6 số trên thông báo!"
+                                    msg = "Đã tìm thấy cổng ghép nối $p. Nhập mã ghép nối 6 số trên thông báo."
                                 )
-                                updateNotif(buildPairingInputNotification(p, "Đã tìm thấy cổng $p · Nhập mã ghép nối 6 số"))
+                                updateNotif(buildPairingInputNotification(p, "Đã tìm thấy cổng $p. Nhập mã ghép nối 6 số"))
                             }
                         }
                     })

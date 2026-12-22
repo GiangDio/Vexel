@@ -29,7 +29,7 @@ object AppearanceManager {
 
     private fun p(ctx: Context) = ctx.getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE)
 
-    fun getThemeMode(ctx: Context) = p(ctx).getInt("theme_mode", THEME_SYSTEM)
+    fun getThemeMode(ctx: Context) = p(ctx).getInt("theme_mode", THEME_LIGHT)
     fun setThemeMode(ctx: Context, mode: Int) = p(ctx).edit().putInt("theme_mode", mode).apply()
 
     fun getRawAccentColor(ctx: Context) = p(ctx).getInt("accent_color", 0xFF0A84FF.toInt())

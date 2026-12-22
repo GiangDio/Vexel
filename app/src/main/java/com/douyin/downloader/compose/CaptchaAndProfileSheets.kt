@@ -308,7 +308,7 @@ fun ProfileGridScreen(
             Column(modifier = Modifier.weight(1f)) {
                 Text(title, color = palette.label, fontSize = 16.5.sp, fontWeight = FontWeight.Bold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                 Text(
-                    if (videos.isNotEmpty()) "${videos.size} bài đăng • Chạm video để tải" else "Đang quét danh sách video Douyin...",
+                    if (videos.isNotEmpty()) "${videos.size} bài đăng, chạm vào video để tải" else "Đang quét danh sách video Douyin...",
                     color = palette.secondaryLabel,
                     fontSize = 11.5.sp
                 )
@@ -394,7 +394,7 @@ fun ProfileGridScreen(
                 }
                 Spacer(Modifier.weight(1f))
                 Text(
-                    "${videos.count { it.mediaType == "video" }} video • ${videos.count { it.mediaType != "video" }} ảnh/live",
+                    "${videos.count { it.mediaType == "video" }} video, ${videos.count { it.mediaType != "video" }} ảnh",
                     color = palette.secondaryLabel,
                     fontSize = 11.sp
                 )
@@ -562,12 +562,12 @@ fun ProfileGridScreen(
                                     // Top-left media type badge (LIVE / ẢNH / VIDEO + duration)
                                     val (badgeText, badgeBg, badgeFg) = when (v.mediaType) {
                                         "live_photo" -> Triple(
-                                            if (v.imageCount > 1) "LIVE · ${v.imageCount}" else "LIVE",
+                                            if (v.imageCount > 1) "LIVE (${v.imageCount})" else "LIVE",
                                             Color(0xFF1A1600).copy(alpha = 0.82f),
                                             Color(0xFFFFD60A)
                                         )
                                         "photo" -> Triple(
-                                            if (v.imageCount > 1) "ẢNH · ${v.imageCount}" else "ẢNH",
+                                            if (v.imageCount > 1) "ẢNH (${v.imageCount})" else "ẢNH",
                                             Color(0xFF0A84FF).copy(alpha = 0.88f),
                                             Color.White
                                         )
